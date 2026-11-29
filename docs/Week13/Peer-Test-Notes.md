@@ -41,7 +41,7 @@
   - Quality assurance and verification documentation.
 
 - **Current area map link:**
-  - [AI Use and Code Ownership Audit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/main/docs/Week10/ai-use-and-code-ownership-audit.md)
+  - [AI Use and Code Ownership Audit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/95322c49ce1497b9656a317a1c53c54e2f97d28e/docs/Week13/Ai-use-audit-ownership.md)
   - [Week 13 Architecture Sketch](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/main/docs/Week13/Architecture-Sketch.md)
   - [Project README](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/main/README.md)
 
