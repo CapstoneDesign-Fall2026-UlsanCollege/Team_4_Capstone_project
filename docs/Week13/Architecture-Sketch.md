@@ -111,7 +111,7 @@ This project uses:
 
 **Current ownership reference:**
 
-[AI Use and Code Ownership Audit](../Week12/ai-use-and-code-ownership-audit.md)
+[AI Use and Code Ownership Audit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/95322c49ce1497b9656a317a1c53c54e2f97d28e/docs/Week13/Ai-use-audit-ownership.md)
 
 This audit remains the team's current area map. The Architecture Sketch does not establish a separate list of code owners.
 
@@ -172,7 +172,7 @@ Separate test results must not be treated as proof that the entire system is rea
 
 - [CampusVibes GitHub Repository](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project)
 - [CampusVibes Deployed Website](https://campusvibe-theta.vercel.app/)
-- [Code Ownership and QA Audit](../Week12/ai-use-and-code-ownership-audit.md)
+- [Code Ownership and QA Audit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/95322c49ce1497b9656a317a1c53c54e2f97d28e/docs/Week13/Ai-use-audit-ownership.md)
 
 ### Authentication
 
