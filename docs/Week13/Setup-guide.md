@@ -193,7 +193,7 @@ Any confusion, unsuccessful steps, or documentation gaps identified during the t
 
 ### Current area map and documentation
 
-- [AI Use and Code Ownership Audit](../Week10/ai-use-and-code-ownership-audit.md)
+- [AI Use and Code Ownership Audit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/95322c49ce1497b9656a317a1c53c54e2f97d28e/docs/Week13/Ai-use-audit-ownership.md)
 - [Project README](../../README.md)
 - [Feature Verification Records](../../frontend/react-app/verification/)
 - [Team Documentation](../)
@@ -258,7 +258,7 @@ If a check fails, review the relevant code area, existing verification records, 
 | Prachi | [prachi2061](https://github.com/prachi2061) |
 | Tulsey | [tulseyy8848](https://github.com/tulseyy8848) |
 
-Consult the current [AI Use and Code Ownership Audit](../Week10/ai-use-and-code-ownership-audit.md) for area-specific primary and backup contacts.
+Consult the current [AI Use and Code Ownership Audit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/95322c49ce1497b9656a317a1c53c54e2f97d28e/docs/Week13/Ai-use-audit-ownership.md) for area-specific primary and backup contacts.
 
 All team members can refer to the shared repository, documentation, verification records, and GitHub issues.
 
