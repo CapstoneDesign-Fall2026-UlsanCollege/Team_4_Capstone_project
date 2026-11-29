@@ -1,7 +1,7 @@
 # Setup Guide
 
 **Project:** CampusVibes — Team 4  
-**Last updated:** November 26, 2026  
+**Last updated:** November 29, 2026 
 **Course:** Capstone Design — Fall 2026  
 **Institution:** Ulsan College  
 
@@ -43,11 +43,29 @@ Guest-mode setup does not require private API keys or exclusive access to a team
 ### Option 1 — View the live application
 
 1. Open [CampusVibes](https://campusvibe-theta.vercel.app/).
-2. Select **Explore Events** to access the guest demo/ signup.
-3. Browse available events using Discover.
-4. Search or filter events by category or interest.
+2. Select **Explore Events** to access the guest demo without creating an account.
+3. Navigate to Discover to browse available sample events.
+4. Search for events using keywords or apply category and date filters.
 5. Open an event to view its details.
-6. Register or log in to access authenticated features.
+6. If no matching events appear, clear the filters or select All dates or Past events.
+7. Register or log in using your own student account to access authenticated features.
+8. Complete email verification if required.
+9. Access the Dashboard, published event listings, Saved Events, and personal RSVP planning.
+
+### Guest and authenticated event availability
+
+During the independent handoff trial on November 28, 2026:
+
+| Access mode | Observed event availability |
+|---|---|
+| Guest mode | 9 sample events |
+| Authenticated student mode | 24 events, including 15 published campus events and 9 sample events |
+
+Event availability may change depending on authentication status, selected filters, available data, and deployment conditions.
+
+These counts represent observations from the tested session and are not guaranteed permanent event totals.
+
+The observed published event availability does not establish complete Firestore integration or database security verification.
 
 ### Option 2 — Run the project locally
 
@@ -99,20 +117,24 @@ The production build output is located in:
 
 ### Manual verification
 
-| Test ID | Test | Expected result |
-|---|---|---|
-| W13-01 | Open application | CampusVibes loads successfully. |
-| W13-02 | Guest access | Discover opens without requiring login. |
-| W13-03 | Event search | Relevant sample events are displayed. |
-| W13-04 | Category filters | Events are filtered correctly. |
-| W13-05 | Event details | Selected event information is displayed. |
-| W13-06 | Empty search | An appropriate no-results state is displayed. |
-| W13-07 | Login | Valid credentials open the authenticated application. |
-| W13-08 | Dashboard | Dashboard and navigation work correctly. |
-| W13-09 | Mobile layout | Main controls remain accessible and readable. |
-| W13-10 | Page refresh | Application reloads without unexpected errors. |
+The following checks provide a basic starting point for new users and maintainers.
 
-These are proposed verification checks. Actual results must be recorded after execution.
+| Check ID | Test | Expected result |
+|---|---|---|
+| SG-01 | Open application | CampusVibes loads successfully. |
+| SG-02 | Guest access | Discover opens without requiring login. |
+| SG-03 | Event search | Relevant events are displayed. |
+| SG-04 | Category filters | Events are filtered correctly. |
+| SG-05 | Event details | Selected event information is displayed. |
+| SG-06 | Empty search | An appropriate no-results state is displayed. |
+| SG-07 | Login | Valid credentials open the authenticated application. |
+| SG-08 | Dashboard | Dashboard and navigation work correctly. |
+| SG-09 | Mobile layout | Main controls remain accessible and readable. |
+| SG-10 | Page refresh | Application reloads without unexpected errors. |
+
+These are general setup verification checks and must not be confused with the 22 independent Week 13 manual test cases.
+
+The actual independent reviewer results are documented in [Issue #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211).
 
 ### Automated verification
 
@@ -176,19 +198,57 @@ The Google Sign-In readiness check verifies provider-page availability and popup
 
 ### Week 13 independent handoff verification
 
-We will check the setup instructions by asking a student outside Team 4 to independently view or run CampusVibes using the README, setup guide, and current area map without relying on a single area steward.
+An outside student from Team 5 reviewed the CampusVibes documentation and performed manual testing using the live application.
 
 | Verification item | Details |
 |---|---|
-| Check | Independent setup, viewing, and documentation handoff |
-| Expected result | The reviewer can access the application, follow the setup instructions, locate relevant code areas, and identify appropriate verification commands. |
-| Actual result | Pending independent handoff trial. |
-| Reviewer | Pending |
-| Testing date | Pending |
-| Proof | Peer Test Notes and screenshots to be linked after the trial. |
+| Check | Independent live application viewing and documentation handoff |
+| Expected result | The reviewer can understand and access CampusVibes, locate relevant code areas, identify testing commands, and locate backup support contacts. |
+| Actual result | The reviewer accessed the live application and reported successful completion of documentation, guest, authenticated student, architecture, and code ownership checks. |
+| Reviewer | Oli J.N. Taj (`jn-oli`) — Team 5 |
+| Testing date | November 28, 2026 |
+| Operating system | Windows 11 |
+| Browser | Google Chrome |
+| Environment | Live deployment |
+| Manual testing result | 22/22 reported PASS |
+| Reported failures | 0 |
+| Local development execution | NOT RUN |
+| Automated test execution | NOT RUN |
+| Reviewer assistance details | Refer to the final reviewer confirmation in Issue #211. |
+| Peer Test Notes | Submitted through PR #212. |
+| PR merge status | Pending confirmation of Vercel authorization and merge. |
 
-Any confusion, unsuccessful steps, or documentation gaps identified during the trial will be recorded and addressed.
+#### Independent verification results
 
+| Testing area | Total checks | Reported PASS |
+|---|---:|---:|
+| Documentation and Setup | 3 | 3 |
+| Guest Core Journey | 4 | 4 |
+| Architecture and Code Ownership | 5 | 5 |
+| Authenticated Student Journey | 10 | 10 |
+| **Total** | **22** | **22** |
+
+#### Evidence
+
+- [Independent Manual Testing — Issue #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211)
+- [Documentation, Guest Testing and Architecture Evidence](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211#issuecomment-7223314214)
+- [Authenticated Student Journey Evidence](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211#issuecomment-7224085540)
+- [Independent Peer Test Notes — PR #212](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/212)
+
+#### Documentation improvements following the trial
+
+The independent handoff trial identified opportunities to improve the documentation:
+
+- Clarify the difference between guest sample events and authenticated published event listings.
+- Explain how to browse past events and clear filters when no matching events are displayed.
+- Distinguish live application verification from local development and automated test execution.
+- Maintain clear links to architecture documentation, testing commands, and shared support contacts.
+
+The Setup Guide has been updated to address these observations.
+
+Independent retesting of the corrected documentation remains pending.
+
+This trial does not establish complete production Firestore verification, database security verification, or full MVP approval.
 ## Where to find code areas and checks
 
 ### Current area map and documentation
@@ -199,7 +259,10 @@ Any confusion, unsuccessful steps, or documentation gaps identified during the t
 - [Team Documentation](../)
 - [GitHub Issues](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues)
 - [GitHub Pull Requests](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pulls)
-
+- [Week 13 Architecture Sketch](Architecture-Sketch.md)
+- [Independent Handoff Verification — Issue #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211)
+- [Independent Peer Test Notes — PR #212](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/212)
+  
 ### Code boundaries
 
 | Area | Code location | Verification |
@@ -222,7 +285,8 @@ The application contains several connected areas that a new maintainer should un
 
 | Cross-area connection | Description |
 |---|---|
-| Discover → Event catalog | Discover reads the code-based sample event catalog in `frontend/events.json`. |
+| Discover → Event catalog | Guest mode uses the code-based sample event catalog in `frontend/events.json`. |
+| Discover → Published event data | During the independent authenticated trial, the reviewer observed 15 published events alongside 9 sample events. Complete production Firestore verification remains a separate release requirement. |
 | Frontend → Firebase | Authentication and account/shared data depend on Firebase Authentication and Firestore. |
 | Frontend → Backend | Server-side integrations are accessed through `/api/assistant` and `/api/feed-photo`. |
 | Backend → Gemini | Optional online AI conversations depend on Gemini configuration. |
@@ -268,15 +332,19 @@ The basic setup and guest verification process should not depend on one student'
 
 | Problem or limitation | Proposed severity | Workaround or plan |
 |---|---|---|
-| Live production Firestore event loading remains unverified in the current README. | Major | Use the documented sample event catalog within the approved demo scope. |
+| Complete production Firestore event loading verification remains outstanding, although published events were observed during authenticated peer testing. | Major — release verification gap | Retain the approved sample-event fallback until production verification requirements are satisfied. |
 | Gemini availability depends on provider configuration. | Minor | Use the local Assistant fallback. |
 | Photo uploads require Cloudinary configuration. | Minor | Use text-only community posts when photo services are unavailable. |
 | Google authentication depends on Firebase-authorized domains. | Major if unavailable | Verify provider and domain configuration; use email/password authentication as an alternative where available. |
 | Event suggestion approval does not automatically publish events. | Minor | Treat suggestions as a separate review workflow. |
 | Sample event locations may not have verified coordinates. | Minor | Confirm or correct the destination before requesting map directions. |
-| Independent Week 13 handoff verification is pending. | Pending assessment | Conduct an outside-student trial and document the results. |
+| Date and category filters may return no matching events. | Minor — usability observation | Clear filters or browse past events using the documented controls. |
+| Independent local development setup was not executed during the peer trial. | Verification gap | Perform a separate local setup trial if required. |
+| Peer Test Notes integration and corrected documentation retest remain outstanding. | Documentation follow-up | Complete PR #212 and arrange independent retesting of the updated documentation. |
 
-These limitations and proposed severity classifications must be checked against the team's frozen MVP and latest verification records.
+The independent live application handoff trial recorded 22/22 reported PASS results with no reported functional failures.
+
+These observations do not establish full MVP approval or complete production readiness.
 
 ## Frozen MVP and final-demo protection
 
@@ -310,7 +378,16 @@ This setup guide supports the existing CampusVibes application and does not intr
 
 The existing screenshots demonstrate the local guest interface. The mobile screenshot represents a browser viewport rather than physical-device verification.
 
-New Week 13 handoff screenshots will be added after independent testing.
+### Week 13 independent handoff evidence
+
+Independent reviewer screenshots and manual testing results were submitted by Oli J.N. Taj (`jn-oli`) from Team 5.
+
+- [Independent Manual Testing — Issue #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211)
+- [Documentation and Guest Testing Evidence](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211#issuecomment-7223314214)
+- [Authenticated Student Testing Evidence](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211#issuecomment-7224085540)
+- [Independent Peer Test Notes — PR #212](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/212)
+
+The screenshots document the independent live application trial conducted on November 28, 2026.
 
 ## Week 13 Handoff Status
 
@@ -325,13 +402,19 @@ New Week 13 handoff screenshots will be added after independent testing.
 - [x] Known limitations documented.
 - [x] Shared support contacts documented.
 - [ ] Documentation reviewed against the latest frozen MVP records.
-- [ ] Independent setup or viewing trial completed.
-- [ ] Outside reviewer locates the area map and relevant checks.
-- [ ] Independent screenshot evidence collected.
-- [ ] Peer Test Notes completed and linked.
-- [ ] Documentation improved using independent feedback.
-- [ ] Roadmap risks or fallbacks reviewed.
-- [ ] Documentation pull request submitted.
+- [x] Independent live application viewing trial performed.
+- [x] Outside reviewer located the area map and relevant checks.
+- [x] Independent screenshot evidence collected and linked.
+- [x] Independent manual testing results recorded — 22/22 reported PASS.
+- [x] Peer Test Notes prepared and submitted through PR #212.
+- [x] Independent reviewer contribution submitted through a separate fork and branch.
+- [x] Documentation PR #212 reviewed and approved by DevyanaCT.
+- [ ] Vercel deployment authorization confirmed.
+- [ ] Peer Test Notes PR #212 merged.
+- [x] Setup Guide updated using independent review observations.
+- [ ] Setup Guide improvement PR submitted.
+- [ ] Corrected documentation independently retested.
+- [ ] Roadmap risks or fallbacks reviewed against the frozen final-demo promise.
 - [ ] Weekly Report updated with evidence links.
 
 ## Completion criteria
@@ -345,9 +428,16 @@ The handoff results, observed difficulties, documentation improvements, and supp
 ---
 
 ---
+---
 
-**Prepared by:** Devyana (`DevyanaCT`)  
+**Prepared and updated by:** Devyana (`DevyanaCT`)  
+**Independent Reviewer:** Oli J.N. Taj (`jn-oli`) — Team 5  
 **Team:** Team 4 — CampusVibes  
 **Week:** 13 — Documentation, Setup, and Handoff Proof  
-**Date:** November 26, 2026  
-**Status:** Setup Guide Draft — Independent Handoff Verification Pending
+**Originally prepared:** November 26, 2026  
+**Independent testing date:** November 28, 2026  
+**Last updated:** November 29, 2026  
+**Manual Verification:** 22/22 Reported PASS  
+**Evidence:** Issue #211  
+**Independent Peer Test Notes:** PR #212  
+**Status:** Setup Guide Updated — Independent Live Handoff Trial Performed; Documentation Follow-up and Retest Pending.
