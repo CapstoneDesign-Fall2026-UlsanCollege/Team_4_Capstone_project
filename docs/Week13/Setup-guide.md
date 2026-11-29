@@ -409,10 +409,12 @@ The screenshots document the independent live application trial conducted on Nov
 - [x] Peer Test Notes prepared and submitted through PR #212.
 - [x] Independent reviewer contribution submitted through a separate fork and branch.
 - [x] Documentation PR #212 reviewed and approved by DevyanaCT.
-- [ ] Vercel deployment authorization confirmed.
-- [ ] Peer Test Notes PR #212 merged.
+- [x] Peer Test Notes prepared and submitted through PR #212.
+- [x] Independent reviewer contribution submitted through a separate fork and branch.
+- [x] Documentation PR #212 reviewed and approved by DevyanaCT.
+- [x] Peer Test Notes PR #212 merged.
 - [x] Setup Guide updated using independent review observations.
-- [ ] Setup Guide improvement PR submitted.
+- [x] Setup Guide improvement PR submitted.
 - [ ] Corrected documentation independently retested.
 - [ ] Roadmap risks or fallbacks reviewed against the frozen final-demo promise.
 - [ ] Weekly Report updated with evidence links.
