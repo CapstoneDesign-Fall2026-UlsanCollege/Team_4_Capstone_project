@@ -54,6 +54,7 @@ If it is not linked, it does not count.
 | Peer Test Notes | [Week 13 Peer Test Notes](./Peer-Test-Notes.md) |
 | Week 13 Architecture Sketch | [Architecture Sketch](./Architecture-Sketch.md) |
 | Week 13 Setup Guide | [Setup Guide](./Setup-guide.md) — improved following independent peer review |
+| Week 13 Setup guide Update PR | [Document update PR](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/commit/636e07195cd7c00124047a5f26e6c5a625355362)
 | Project Readme | [Readme](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/636e07195cd7c00124047a5f26e6c5a625355362/README.md)
 
 ## Individual contribution entries — one row per student
