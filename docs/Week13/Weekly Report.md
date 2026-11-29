@@ -56,6 +56,8 @@ If it is not linked, it does not count.
 | Week 13 Setup Guide | [Setup Guide](./Setup-guide.md) — improved following independent peer review |
 | Week 13 Setup guide Update PR | [Document update PR](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/commit/636e07195cd7c00124047a5f26e6c5a625355362)
 | Project Readme | [Readme](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/636e07195cd7c00124047a5f26e6c5a625355362/README.md)
+| Existing Final Road Map | [Final Road Map MVP Freeze](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/ad14fe0190448487b20b320839ee76e5e89f9259/docs/Week11/MVP-Freeze-Final-Road%20Map.md) |
+
 
 ## Individual contribution entries — one row per student
 
