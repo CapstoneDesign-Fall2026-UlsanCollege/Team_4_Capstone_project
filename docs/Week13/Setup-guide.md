@@ -216,7 +216,7 @@ An outside student from Team 5 reviewed the CampusVibes documentation and perfor
 | Automated test execution | NOT RUN |
 | Reviewer assistance details | Refer to the final reviewer confirmation in Issue #211. |
 | Peer Test Notes | Submitted through PR #212. |
-| PR merge status | Pending confirmation of Vercel authorization and merge. |
+| PR merge status | MERGED — Independent Peer Test Notes PR #212 has been merged into the original Team 4 repository. |
 
 #### Independent verification results
 
@@ -340,11 +340,23 @@ The basic setup and guest verification process should not depend on one student'
 | Sample event locations may not have verified coordinates. | Minor | Confirm or correct the destination before requesting map directions. |
 | Date and category filters may return no matching events. | Minor — usability observation | Clear filters or browse past events using the documented controls. |
 | Independent local development setup was not executed during the peer trial. | Verification gap | Perform a separate local setup trial if required. |
-| Peer Test Notes integration and corrected documentation retest remain outstanding. | Documentation follow-up | Complete PR #212 and arrange independent retesting of the updated documentation. |
+| Corrected README and Setup Guide have not yet been independently retested. | Documentation follow-up | Peer Test Notes PR #212 is merged. External reviewer `jn-oli` has been contacted to retest the corrected documentation. Record the result in Issue #211 once received. |
 
 The independent live application handoff trial recorded 22/22 reported PASS results with no reported functional failures.
 
 These observations do not establish full MVP approval or complete production readiness.
+
+### November 30 — Firestore QA Handoff Decision
+
+The implementation-owner review recorded in [Issue #206](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/206#issuecomment-7268816421) accepted the existing 18 automated Firestore cases for the local emulator handoff scope.
+
+An additional duplicate manual run is not required for that bounded handoff.
+
+The separate manual terminal-error callback and actual Retry-button activation/recovery scenarios remain **NOT RUN manually**, not PASS.
+
+Production-provider failure verification and unconditional MVP approval remain separate decisions tracked in Issue #177.
+
+No new application changes or manual test execution are claimed by this documentation update.
 
 ## Frozen MVP and final-demo protection
 
@@ -417,7 +429,7 @@ The screenshots document the independent live application trial conducted on Nov
 - [x] Setup Guide improvement PR submitted.
 - [ ] Corrected documentation independently retested.
 - [ ] Roadmap risks or fallbacks reviewed against the frozen final-demo promise.
-- [ ] Weekly Report updated with evidence links.
+- [x] Weekly Report updated with evidence links.
 
 ## Completion criteria
 
