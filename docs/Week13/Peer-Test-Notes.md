@@ -176,8 +176,17 @@ The observations above are documentation improvement opportunities and verificat
   The main remaining documentation improvement is clarifying the difference between guest sample event listings and authenticated published event listings.
 
   Additional guidance for date filters and empty search results would improve the experience for new users.
+ 
+The README clarification was merged in [PR #213](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/213).
 
-  The README clarification was merged in [PR #213](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/213). The Setup Guide follow-up and an independent reread/retest of corrected documentation remain pending.
+The Setup Guide was subsequently improved following the independent reviewer feedback.
+
+On November 30, 2026, external reviewer `jn-oli` completed the independent documentation retest and reported **8/8 PASS, 0 FAIL**.
+
+The reviewer confirmed that the corrected README and Setup Guide resolved the earlier documentation concerns. No assistance from Team 4 was required, and no remaining documentation issues were reported.
+
+This retest is separate from the original November 28 handoff trial (22/22 reported PASS).
+
 
 ## Manual Testing Summary
 
@@ -211,7 +220,8 @@ The live alias was tested; the exact deployed commit SHA and browser version wer
 
 - README documentation improvement: [PR #213 — merged](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/213). Setup Guide improvement remains pending.
 
-- Corrected Documentation Retest: Pending, if applicable.
+- **Corrected Documentation Retest — November 30:** COMPLETED — 8/8 PASS, 0 FAIL, reported by external reviewer `jn-oli`. No assistance required; no remaining documentation concerns observed. [Evidence Issue](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214)
+.
 
 ## Frozen Final-Demo Promise and Risk Review
 
@@ -238,12 +248,59 @@ This independent handoff trial does not automatically upgrade the project's froz
 - [x] Record reported manual test results.
 - [x] Link screenshot evidence in GitHub.
 - [x] Link the final reviewer feedback and confirmed no-assistance statement.
-- [ ] Ask the reviewer to reread these documentation corrections.
+- [x] Ask the reviewer to reread these documentation corrections.
 - [x] Update README based on confirmed feedback — PR #213.
-- [ ] Update Setup Guide based on confirmed feedback.
+- [x] Update Setup Guide based on confirmed feedback.
 - [x] Merge the README documentation improvement PR — #213; remaining guide work stays separate.
-- [ ] Independently retest corrected documentation, if applicable.
-- [ ] Link the completed handoff records in the Week 13 Weekly Report.
+- [x] Independently retest corrected documentation, if applicable.
+- [x] Link the completed handoff records in the Week 13 Weekly Report.
+
+
+## November 30 — Independent Documentation Retest
+
+**Reviewer:** Oli J.N. Taj (`jn-oli`) — Team 5  
+**Coordinator:** `DevyanaCT` — Team 4  
+**Retest Date:** November 30, 2026  
+**Environment:** Windows 11 / Google Chrome  
+**Result:** 8/8 PASS, 0 FAIL — Reviewer-reported  
+**Status:** COMPLETED
+
+### Retest Results
+
+| Check | Result |
+|---|---|
+| Updated README instructions are clear | PASS |
+| Updated Setup Guide instructions are clear | PASS |
+| Guest mode can be accessed using the documentation | PASS |
+| Sample and published campus events are clearly explained | PASS |
+| Date-filter instructions are understandable | PASS |
+| Empty-search recovery instructions work as documented | PASS |
+| Architecture, testing commands and backup contacts are easy to locate | PASS |
+| Previous documentation concerns are resolved | PASS |
+
+### Independent Reviewer Feedback
+
+The reviewer independently followed the corrected CampusVibes README and Setup Guide.
+
+The documentation improvements clarified the distinction between guest sample listings and authenticated published campus events, date-filter instructions, and empty-search recovery.
+
+**Assistance required:** None.
+
+**Remaining documentation issues:** None observed.
+
+**Previous documentation concerns:** Resolved within the tested scope.
+
+### Evidence
+
+- Original independent handoff: [Issue #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211)
+- Corrected documentation retest: [Reviewer retest report](PASTE_RETEST_ISSUE_OR_COMMENT_URL_HERE)
+
+**Independent documentation retest: PASS — 8/8.**
+
+The corrected README and Setup Guide were successfully verified by the external reviewer within the documented handoff scope.
+
+The November 30 retest is separate from the November 28 original trial (22/22 reported PASS). Neither result constitutes full production security verification or unconditional MVP approval.
+
 
 ## Conclusion
 
@@ -264,4 +321,5 @@ The final documentation improvement and follow-up verification will strengthen t
 **Testing Date:** November 28, 2026<br>
 **Manual Testing Status:** 22/22 Reported PASS<br>
 **Handoff Trial:** Performed — live application and documentation scope<br>
-**Documentation Follow-up:** README updated; Setup Guide and independent reread/retest pending
+**Documentation Follow-up:** COMPLETED — README and Setup Guide improved; independent documentation retest completed November 30, 2026, with 8/8 PASS, 0 FAIL reported by `jn-oli`. No assistance required and no remaining documentation concerns observed.
+
