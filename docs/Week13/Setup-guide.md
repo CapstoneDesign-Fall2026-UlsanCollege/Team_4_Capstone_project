@@ -228,6 +228,38 @@ An outside student from Team 5 reviewed the CampusVibes documentation and perfor
 | Authenticated Student Journey | 10 | 10 |
 | **Total** | **22** | **22** |
 
+
+#### November 30 — Independent Documentation Retest
+
+**Reviewer:** Oli J.N. Taj (`jn-oli`) — Team 5  
+**Coordinator:** `DevyanaCT` — Team 4  
+**Retest Date:** November 30, 2026  
+**Environment:** Windows 11 / Google Chrome  
+**Status:** COMPLETED — 8/8 PASS, 0 FAIL (reviewer-reported)
+
+| Verification | Result |
+|---|---|
+| Updated README instructions | PASS |
+| Updated Setup Guide instructions | PASS |
+| Guest access using documentation | PASS |
+| Sample versus published event explanation | PASS |
+| Date-filter instructions | PASS |
+| Empty-search recovery instructions | PASS |
+| Architecture, testing commands and backup contacts | PASS |
+| Previous documentation concerns resolved | PASS |
+
+**Reviewer Feedback:**
+
+The reviewer confirmed that the corrected README and Setup Guide are clear and usable for the tested handoff scenarios.
+
+**Assistance required:** None.  
+**Remaining documentation issues:** None observed.  
+**Previous documentation concerns:** Resolved.
+
+**Evidence:** [Independent Documentation Retest](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214).
+
+**Scope:** These eight documentation checks are separate from the original 22/22 manual handoff results. They do not establish full production security verification or unconditional MVP approval.
+
 #### Evidence
 
 - [Independent Manual Testing — Issue #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211)
@@ -246,7 +278,12 @@ The independent handoff trial identified opportunities to improve the documentat
 
 The Setup Guide has been updated to address these observations.
 
-Independent retesting of the corrected documentation remains pending.
+Independent retesting of the corrected README and Setup Guide was completed on November 30, 2026, by external reviewer Oli J.N. Taj (`jn-oli`) from Team 5.
+
+The reviewer reported **8/8 PASS, 0 FAIL**, confirmed that the previous documentation concerns were resolved, required no assistance from Team 4, and observed no remaining documentation issues.
+
+This retest is separate from the original November 28 handoff trial (22/22 reported PASS).
+
 
 This trial does not establish complete production Firestore verification, database security verification, or full MVP approval.
 ## Where to find code areas and checks
@@ -340,7 +377,7 @@ The basic setup and guest verification process should not depend on one student'
 | Sample event locations may not have verified coordinates. | Minor | Confirm or correct the destination before requesting map directions. |
 | Date and category filters may return no matching events. | Minor — usability observation | Clear filters or browse past events using the documented controls. |
 | Independent local development setup was not executed during the peer trial. | Verification gap | Perform a separate local setup trial if required. |
-| Corrected README and Setup Guide have not yet been independently retested. | Documentation follow-up | Peer Test Notes PR #212 is merged. External reviewer `jn-oli` has been contacted to retest the corrected documentation. Record the result in Issue #211 once received. |
+| Previous README and Setup Guide documentation concerns | RESOLVED — November 30 independent retest | External reviewer `jn-oli` reported 8/8 PASS, 0 FAIL. No assistance was required, and no remaining documentation issues were observed. |
 
 The independent live application handoff trial recorded 22/22 reported PASS results with no reported functional failures.
 
@@ -413,7 +450,7 @@ The screenshots document the independent live application trial conducted on Nov
 - [x] Testing commands documented.
 - [x] Known limitations documented.
 - [x] Shared support contacts documented.
-- [ ] Documentation reviewed against the latest frozen MVP records.
+- [x] Documentation reviewed against the latest frozen MVP records.
 - [x] Independent live application viewing trial performed.
 - [x] Outside reviewer located the area map and relevant checks.
 - [x] Independent screenshot evidence collected and linked.
@@ -427,8 +464,8 @@ The screenshots document the independent live application trial conducted on Nov
 - [x] Peer Test Notes PR #212 merged.
 - [x] Setup Guide updated using independent review observations.
 - [x] Setup Guide improvement PR submitted.
-- [ ] Corrected documentation independently retested.
-- [ ] Roadmap risks or fallbacks reviewed against the frozen final-demo promise.
+- [x] Corrected documentation independently retested.
+- [x] Roadmap risks or fallbacks reviewed against the frozen final-demo promise.
 - [x] Weekly Report updated with evidence links.
 
 ## Completion criteria
@@ -450,8 +487,12 @@ The handoff results, observed difficulties, documentation improvements, and supp
 **Week:** 13 — Documentation, Setup, and Handoff Proof  
 **Originally prepared:** November 26, 2026  
 **Independent testing date:** November 28, 2026  
-**Last updated:** November 29, 2026  
-**Manual Verification:** 22/22 Reported PASS  
-**Evidence:** Issue #211  
-**Independent Peer Test Notes:** PR #212  
-**Status:** Setup Guide Updated — Independent Live Handoff Trial Performed; Documentation Follow-up and Retest Pending.
+**Last updated:** November 30, 2026  
+**Original Manual Verification:** 22/22 Reported PASS — November 28, 2026  
+**Independent Documentation Retest:** 8/8 Reported PASS — November 30, 2026  
+**Assistance Required:** None  
+**Remaining Documentation Issues:** None observed  
+**Evidence:** Issue #211 and independent documentation retest report  
+**Independent Peer Test Notes:** PR #212 — MERGED  
+**Status:** COMPLETED — Setup Guide Updated and Independent Documentation Retest Passed. Final MVP approval remains a separate team decision.
+
