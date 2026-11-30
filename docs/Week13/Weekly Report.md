@@ -3,8 +3,8 @@
 
 **Team:** Team 4 — CampusVibes  
 **Week:** 13 — Documentation, Setup, and Handoff Proof  
-**Date:** November 29, 2026  
-**Status:** IN PROGRESS — Independent handoff trial completed with 22/22 reported manual PASS results. Peer Test Notes merged, Setup Guide improved, Project Readme improved and documentation improvement PR submitted. Independent documentation retest and final MVP approval remain pending.
+**Date:** November 30, 2026  
+**Status:** WEEK 13 DOCUMENTATION HANDOFF COMPLETED — Original independent handoff trial: 22/22 PASS (November 28). Corrected-documentation retest: 8/8 PASS (November 30). Both results were reported by external reviewer `jn-oli`. Final MVP release approval remains a separate team decision.
 
 Use one shared report per team in Weeks 2-3, 5-14, and 16. Do not create a separate Weekly Report for each student. Weeks 1, 4, and 15 have special reports. Each student must add their own contribution entry and evidence to the team's report.
 
@@ -30,10 +30,10 @@ The team aims to demonstrate that a student outside Team 4 can understand and ac
 - [x] Review and approve Peer Test Notes PR #212.
 - [x] Merge Peer Test Notes into the original CampusVibes repository.
 - [x] Improve the Setup Guide and Project Readme based on independent reviewer observations.
-- [ ] Conduct an independent retest of the corrected documentation.
-- [ ] Confirm final reviewer feedback and assistance details, if not already recorded.
+- [x] Conduct an independent retest of the corrected documentation.
+- [x] Confirm final reviewer feedback and assistance details, if not already recorded.
 - [x] Review the final feature list against the frozen MVP scope.
-- [ ] Review roadmap risks and fallbacks against handoff findings.
+- [x] Review roadmap risks and fallbacks against handoff findings.
 
 ## Evidence links
 
@@ -49,6 +49,7 @@ If it is not linked, it does not count.
 | Current codebase area map / ownership audit (link; update if changed) | [Week 13 AI Use and Code Ownership Audit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/636e07195cd7c00124047a5f26e6c5a625355362/docs/Week13/Ai-use-audit-ownership.md)— retain existing stewardship boundaries unless the team approves changes |
 | Independent Handoff Issue | [Issue #211 — Independent Reviewer Manual Testing](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211) |
 | Guest and Documentation Evidence | [Independent Guest, Architecture and Code Ownership Screenshots](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211#issuecomment-7223314214) |
+| Independent Retest after Documentation Improvement | [Issue #214](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214)
 | Authenticated Testing Evidence | [Independent Authenticated Student Journey Screenshots](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211#issuecomment-7224085540) |
 | Independent Peer Test Notes PR | [PR #212 — Independent Peer Test Notes and Handoff Trial](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/212) — MERGED |
 | Peer Test Notes | [Week 13 Peer Test Notes](./Peer-Test-Notes.md) |
@@ -65,12 +66,11 @@ Keep this section inside the single shared team report. Each student must enter 
 
 | Student | What they did | Evidence link |
 |---|---|---|
-| `DevyanaCT` | **Week 13 — Documentation, Independent Handoff Coordination, and QA Review:** Prepared the original Week 13 Setup Guide, including live and local access instructions, software requirements, verification commands, code boundaries, cross-area dependencies, known limitations, and shared support contacts. Supported the independent handoff trial conducted by Oli J.N. Taj (`jn-oli`) from Team 5, Setup Guide improvements based on peer review were completed and submitted by a Team 4 teammate. Carried forward Week 12 Firestore QA (**18 automated PASS, 0 FAIL**), RSVP QA (**12 PASS, 0 FAIL**), and Trip Planner verification within their documented scopes. Independent retesting of corrected documentation remains pending. The 22 independent manual checks were performed by `jn-oli` and are not claimed as personal test execution by DevyanaCT.  | [Setup Guide](./Setup-guide.md), [Independent Handoff Issue #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211) [Firestore QA #166](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166), [RSVP QA #193](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/193), [Trip Planner QA #197](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/197) |
+| `DevyanaCT` | **Week 13 — Documentation, Independent Handoff Coordination, and QA Review:** Prepared the original Week 13 Setup Guide with live and local access instructions, software requirements, testing commands, code boundaries, known limitations, and shared support contacts. Coordinated the independent handoff trial conducted by external reviewer Oli J.N. Taj (`jn-oli`) from Team 5, who reported **22/22 manual PASS** on November 28. Reviewed and updated the README, Setup Guide, Week 13 documentation, and final-demo risk/fallback records. A Team 4 teammate submitted the Setup Guide improvements following peer feedback. On November 30, `jn-oli` completed the independent corrected-documentation retest, reporting **8/8 PASS, 0 FAIL** with no assistance required and no remaining documentation concerns. Carried forward Week 12 Firestore automation (**18 PASS, 0 FAIL**), RSVP QA (**12 PASS, 0 FAIL**), and Trip Planner verification within their recorded scopes. The November 30 Firestore owner decision accepted the automated checks for the bounded local emulator handoff, while separate manual terminal-error and Retry-click checks remain **NOT RUN manually**. The original 22 checks and new 8 retest checks were performed by `jn-oli`, not personally by `DevyanaCT`. | [Setup Guide](./Setup-guide.md), [Firestore Decision #206](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/206#issuecomment-7268816421), [RSVP QA #193](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/193), [Trip Planner QA #197](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/197) |
 | `ujjalpoudel75` | **Prior evidence for Week 13 handoff:** Completed Week 12 Google Sign-In retesting with **6 PASS, 0 reported FAIL**, updated Discover/navigation regression checks, and core integration documentation. Week 13 personal contribution and final-demo checks await confirmation. | [Google QA #167](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/167), [Handoff #177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177) |
 | `tulseyy8848` | **Week 13 — Local Setup, Build Verification, Smoke Testing, and Handoff Review:** Set up and verified the local development environment using Node.js 24.22.3 and npm 11.19.1. Installed dependencies, successfully completed the production build, and ran the Playwright browser smoke suite with **118 PASS, 0 FAIL, and 0 skipped tests**. Ran `npm audit fix` and confirmed **0 reported vulnerabilities**; the resulting local change was limited to `package-lock.json`, with no application source-code changes. Independently checked the live application's homepage, guest access, Discover page, event search, category filtering, and event details. Reviewed the Week 13 Setup Guide against the actual local verification process. Carried forward my separate Week 12 Google Sign-In retest evidence of **6 PASS, 0 FAIL**. These contributions do not claim the independent Team 5 review results or documentation PRs completed by other teammates. | [Local Setup and Handoff Issue #118](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/118), [Google Authentication and Handoff Issue #177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177), [Week 13 Setup Guide](./Setup-guide.md) |
 | `prachi2061` | **Prior evidence and Week 13 coordination:** Delivered and documented Week 12 UI, navigation, dashboard, RSVP, and event-planner improvements and associated regression checks. Final release conditions, outstanding requirement decisions, and handoff approvals remain to be reviewed. New Week 13 contributions await owner confirmation. | [MVP Handoff #177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177), [PR #200](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/200), [PR #203](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/203) |
 
-**November 30 — README and Feature Documentation Review:** Reviewed the CampusVibes README feature list against available Week 12 and Week 13 QA evidence. Updated the Firestore verification-status note to reflect the November 30 owner acceptance decision in Issue #206. The existing 18 automated Firestore cases were accepted for the bounded local emulator handoff; separate manual terminal-error callback and Retry-click scenarios remain NOT RUN manually  [Issue #206 — November 30 Acceptance Decision](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/206#issuecomment-7268816421). Confirmed that documented guest, authentication, event-discovery, RSVP, and Trip Planner features retain their recorded evidence and limitations. Features without independent live verification are not claimed as newly tested. The corrected documentation has been sent to external reviewer `jn-oli` for retesting; the retest result is pending.
 
 ## Week 13 — Independent Handoff Verification Summary
 
@@ -120,7 +120,28 @@ Following the independent handoff trial, a Team 4 teammate improved the Setup Gu
 | Screenshot evidence | Linked |
 | Peer Test Notes | Completed and merged |
 | Setup Guide and Readme improvements | Completed |
-| Corrected documentation retest | Pending |
+| Corrected documentation retest | COMPLETED — November 30; 8/8 PASS, 0 FAIL, reported by external reviewer `jn-oli`; no assistance required and no remaining concerns observed |
+
+
+### November 30 — Corrected Documentation Retest
+
+**Independent Reviewer:** Oli J.N. Taj (`jn-oli`) — Team 5  
+**Coordinator:** `DevyanaCT` — Team 4  
+**Result:** 8/8 PASS, 0 FAIL — Reviewer-reported  
+**Assistance Required:** None  
+**Remaining Documentation Issues:** None observed  
+**Status:** COMPLETED
+
+The independent reviewer followed the corrected README and Setup Guide and verified the documentation improvements concerning guest and authenticated event availability, date filters, empty-search recovery, and handoff information.
+
+The reviewer confirmed that the previously identified documentation concerns were resolved within the tested scope.
+
+This retest is separate from the original November 28 independent handoff trial (22/22 reported PASS).
+
+**Evidence:** [Independent Documentation Retest](PASTE_RETEST_ISSUE_OR_COMMENT_URL_HERE)
+
+**Scope limitation:** These results demonstrate documentation handoff readiness within the tested scenarios. They do not constitute complete production security verification or unconditional MVP approval.
+
 
 ### Verification boundaries
 
@@ -144,12 +165,12 @@ The independent handoff results do not change the frozen MVP scope or automatica
 
 | Blocker/risk | Owner | Next action |
 |---|---|---|
-| Search/category settings reset after browser refresh; expected persistence behavior remains unconfirmed. | `DevyanaCT` — QA; `prachi2061` — implementation confirmation | Confirm whether reset or persistence is the approved requirement; assign final PASS/FAIL only after that decision. |
-| Firestore automated terminal-error and Retry verification passed, but separate manual terminal-error callback and Retry-button activation were not performed. | `DevyanaCT` / `prachi2061` | Decide whether existing automated evidence is sufficient or additional manual testing is required. |
+| Search/category refresh behavior | `prachi2061` / QA | Requirement confirmed November 24 in Issue #206: search clears on reload; category returns to saved sign-up interest when available, otherwise All. |
+| Firestore manual terminal-error and Retry-click limitations | `DevyanaCT` / `prachi2061` | November 30 owner decision accepted 18 automated tests for the bounded local emulator handoff. Manual terminal-error and Retry-click checks remain NOT RUN manually; production-provider failure acceptance remains separate. |
+| Corrected documentation retest | `jn-oli` / `DevyanaCT` | COMPLETED — November 30; 8/8 PASS, 0 FAIL, reported by `jn-oli`; no assistance required and no remaining documentation concerns observed. |
 | Event Trip Planner Google Maps route coverage and theme-switcher limitations. | `DevyanaCT` — QA; frontend implementation owner | Preserve documented limitations and retest only if relevant implementation changes occur. |
 | Final MVP approval has not been recorded as unconditional. | `prachi2061` / Team 4 | Review verification results, remaining risks, and approval conditions. |
 | Presentation-device readiness and full rehearsal are not yet confirmed. | Team 4 | Test final-demo setup and complete team rehearsal. |
-| Corrected documentation has not yet been independently retested. | `jn-oli` / Team 4 | Ask the independent reviewer to follow the improved documentation and confirm that the identified confusion has been resolved. |
 | Published campus events were observed during authenticated peer testing, but complete production Firestore verification remains separate. | `prachi2061` / QA team | Review the observation against the frozen final-demo scope and retain the approved sample-event fallback until release conditions are satisfied. |
 
 ## Decision record
@@ -160,7 +181,7 @@ Record only decisions that change scope, approach, ownership, or the next plan.
 |---|---|---|---|
 | Preserve the November 18 frozen MVP scope and keep newer stretch-feature checks separate. | Prevent unverified newer functionality from being treated as part of the originally approved frozen candidate. | `prachi2061` / Team 4 | [MVP Handoff #177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177) |
 | Carry forward completed Week 12 QA evidence without repeating PASS claims as new Week 13 executions. | Existing Firestore, RSVP, Trip Planner, and authentication results are documented; new execution must be recorded separately. | QA team | [Firestore #166](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166), [RSVP #193](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/193), [Trip Planner #197](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/197) |
-| Keep Firestore manual Retry and search/filter persistence disposition pending until owner review. | Avoid assigning unsupported PASS/FAIL statuses or treating incomplete manual checks as completed. | `DevyanaCT` / `prachi2061` | [Issue #166](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166) |
+| Accept bounded Firestore automation and confirm search/filter refresh behavior while preserving manual test limitations. | The November 24 implementation-owner review confirmed the intended refresh behavior. The November 30 owner decision accepted 18 automated Firestore cases for local emulator handoff, but manual terminal-error and Retry-click scenarios remain NOT RUN manually. | `prachi2061` / `DevyanaCT` | [Issue #206](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/206) |
 | Conduct independent handoff verification with a student outside Team 4. | Demonstrate that a new user can understand and access CampusVibes using shared documentation. | Team 4 / `jn-oli` | [Issue #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211) |
 | Accept the independent Peer Test Notes through a fork, separate branch, and pull request. | Preserve independent reviewer ownership and traceable GitHub contribution evidence. | `jn-oli` / Team 4 | [Merged PR #212](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/212) |
 | Improve the Setup Guide following the independent handoff trial. | Address peer review observations without changing existing application functionality. | Documentation PR author / Team 4 | [Setup Guide](./Setup-guide.md) |
@@ -169,13 +190,14 @@ Record only decisions that change scope, approach, ownership, or the next plan.
 
 ## Next week's bridge task
 
-- Conduct independent retesting of the corrected documentation.
-- Record whether the documentation improvements resolved the reviewer observations.
-- Confirm the final feature list against the frozen MVP scope.
-- Review handoff-related roadmap risks and fallbacks.
-- Confirm the search/filter refresh requirement with the UI implementation owner.
-- Resolve or formally accept the remaining Firestore manual verification limitations.
+
+- [x] Conduct independent retesting of the corrected documentation — 8/8 PASS, reported by `jn-oli`.
+- [x] Record that the documentation improvements resolved the reviewer's previous concerns.
+- [x] Review the final feature list against the frozen MVP scope.
+- [x] Review handoff-related roadmap risks and fallbacks.
+- [x] Confirm search/filter refresh behavior with the implementation owner — Issue #206.
+- [x] Record the November 30 bounded Firestore automation acceptance decision while retaining manual NOT RUN limitations.
+- [x] Synchronize GitHub evidence, ownership records, roadmap, and shared Weekly Report.
 - Confirm final presentation-device readiness.
 - Complete the final team demonstration rehearsal.
-- Synchronize GitHub evidence, ownership records, roadmap, and shared Weekly Report.
 - Record the team's final MVP approval decision before claiming unconditional release readiness.
