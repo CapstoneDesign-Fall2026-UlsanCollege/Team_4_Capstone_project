@@ -484,16 +484,44 @@ Conditional approval does not mean every remaining test has passed.
 
 ## 8. Known Risks and Remaining Blockers
 
+
 | Risk / Limitation | Impact | Responsible Member / Action |
 |---|---|---|
-| Google authentication follow-up | Targeted Week 12 Google retests passed; final whole-MVP approval remains separate | `prachi2061` — Review final evidence and release conditions |
-| Firestore remaining limitations | Local automated 18 PASS, manual permission-denied UI PASS; manual Retry click/terminal callback not performed | `DevyanaCT` / `prachi2061` — Record formal acceptance or further testing decision |
-| Session refresh outcomes pending | Final candidate session persistence not fully verified | `ujjalpoudel75` — Confirm login and logout refresh |
-| Search/category resets after refresh | Expected persistence behavior not decided | Team / QA — Confirm requirement |
-| Five high-severity npm dependency findings | Security impact not yet assessed | Coordinator / Implementation Owner — Review findings |
-| Source explanation pending | Required human ownership evidence remains open | `prachi2061` — Complete source explain-back |
-| Screenshot/evidence privacy review | Public evidence may expose sensitive details | Respective owners — Review and redact |
-| Final demo rehearsal pending | Presentation-device readiness not established | Team 4 — Complete rehearsal |
+| Google authentication final approval | Targeted Week 12 Google Sign-In retests passed, but complete MVP approval remains separate. | `prachi2061` / Team 4 — Review final release evidence. |
+| Firestore production verification | The 18 automated Firestore cases were accepted for the local emulator handoff on November 30. Manual terminal-error callback and actual Retry-click scenarios remain NOT RUN manually. | `DevyanaCT` — Maintain accurate QA documentation; `prachi2061` / Team 4 — Record final production acceptance or limitations in Issue #177. |
+| Session persistence | Targeted Week 12 refresh and logout-session tests passed. Broader final release readiness remains a separate decision. | `ujjalpoudel75` / Team 4 — Preserve evidence and confirm any additional release requirements. |
+| Search/category behavior after refresh | Requirement confirmed November 24: search clears on reload; category returns to the saved sign-up interest when available, otherwise All. This behavior is intentional. | `prachi2061` — Requirement confirmed; no new application patch required. |
+| Dependency security findings | Earlier dependency vulnerabilities require a documented final disposition. | Implementation coordinator — Confirm the current dependency audit and any accepted risks. |
+| Source explanation and ownership | Required human ownership evidence may still need final confirmation. | `prachi2061` — Complete or link the applicable source explanation. |
+| Screenshot and evidence privacy | Public evidence must not expose credentials or sensitive information. | Respective owners — Review public screenshots and links. |
+| Independent documentation retest | Corrected README and Setup Guide have been sent to external reviewer `jn-oli`; retest result pending. | `DevyanaCT` / `jn-oli` — Record the retest result in Issue #211. |
+| Final demo rehearsal and team approval | Documentation and QA handoffs do not establish unconditional MVP release readiness. | Team 4 — Complete final demonstration checks and record approval in Issue #177. |
+
+
+### November 30 — Week 13 Handoff and QA Decision Update
+
+**Documentation coordinator:** `DevyanaCT`
+
+- [x] Reviewed CampusVibes README against available QA and handoff evidence.
+- [x] Updated the README Firestore verification-status note.
+- [x] Updated the Week 13 Setup Guide.
+- [x] Updated the shared Week 13 Weekly Report.
+- [x] Recorded the documentation follow-up in Issue #211.
+- [x] Requested an independent documentation retest from `jn-oli`.
+- [ ] Receive and record the corrected-documentation retest result.
+
+**Firestore acceptance:** The November 30 owner decision accepted the previously reported 18 automated Firestore cases for the bounded local emulator handoff. Separate manual terminal-error callback and actual Retry-click scenarios remain NOT RUN manually.
+
+**Search/filter decision:** The November 24 implementation-owner review confirmed that search clears after refresh and category returns to the saved sign-up interest when available, otherwise All.
+
+**Independent reviewer evidence:** On November 28, external reviewer `jn-oli` reported 22/22 manual PASS results. These results belong to the external reviewer and are not claimed as personal testing by `DevyanaCT`.
+
+**References:**
+- [Firestore and Search/Filter QA — Issue #206](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/206)
+- [November 30 Firestore Acceptance Decision](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/206#issuecomment-7268816421)
+- [Independent Handoff and Documentation Retest — Issue #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211)
+
+**Release boundary:** These documentation and local QA decisions do not change the original November 18 frozen MVP candidate or establish unconditional final approval.
 
 ### Approved-Fallback Boundaries
 
