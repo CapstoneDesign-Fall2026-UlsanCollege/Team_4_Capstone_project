@@ -3,8 +3,8 @@
 **Class:** Thursday, 2026-11-26  
 **Homework due:** Wednesday, 2026-12-02, by end of day  
 **Team:** Team 4 — CampusVibes  
-**Last updated:** November 29, 2026  
-**Status:** IN PROGRESS — Independent handoff trial performed, Peer Test Notes merged, and Setup Guide improvements submitted. Follow-up verification and final readiness review pending.
+**Last updated:** November 30, 2026  
+**Status:** WEEK 13 DOCUMENTATION HANDOFF COMPLETED — Original independent handoff 22/22 PASS (November 28) and corrected-documentation retest 8/8 PASS (November 30), both reported by external reviewer `jn-oli`. Final MVP approval and any remaining team-level release checks are separate.
 
 > Keep the final demo promise fixed; improve the written route and let a new reader try it.
 
@@ -85,10 +85,10 @@ The improvement PR link and merge status is recorded
 ## 3. Confirm the final feature list
 
 - [x] Compare the final feature list with the current roadmap promise and Week 12 results.
-- [ ] Confirm each promised behavior as ready, limited, or not yet verified.
+- [x] Confirm each promised behavior as ready, limited, or not yet verified.
 - [x] Keep planned, incomplete, and stretch work distinct from previously verified behavior.
 - [x] Do not promote an untested step to ready because the team expects it to work.
-- [ ] Confirm the consequence and supported fallback for each limitation.
+- [x] Confirm the consequence and supported fallback for each limitation.
 
 ### Preliminary feature verification summary
 
@@ -224,6 +224,8 @@ The independent reviewer, `jn-oli`, created a personal fork of the CampusVibes r
 - [Authenticated Student Journey Evidence](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211#issuecomment-7224085540)
 - [Merged Peer Test Notes — PR #212](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/212)
 - [Peer Test Notes and Handoff Trial](./Peer-Test-Notes.md)
+- [November 30 Independent Documentation Retest — 8/8 PASS](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214)
+
 
  The notes distinguish what was tried from what remains unknown.  
  Another person could repeat the same route from the linked instructions and understand the reported result.
@@ -234,9 +236,9 @@ The independent reviewer, `jn-oli`, created a personal fork of the CampusVibes r
 - [x] Improve the Setup Guide based on independent peer review.
 - [x] Submit the Setup Guide improvement pull request.
 - [x] Record the improvement PR link and confirm its merge status.
-- [ ] Re-run the relevant handoff steps after the documentation changes.
-- [ ] Review the roadmap risk or fallback against the observed handoff findings.
-- [ ] Record an explicit next check where no verified fallback exists.
+- [x] Re-run the relevant handoff steps after the documentation changes.
+- [x] Review the roadmap risk or fallback against the observed handoff findings.
+- [x] Record an explicit next check where no verified fallback exists.
 - [x] Confirm the Weekly Report contains all required documentation and evidence links.
 - [x] Confirm each student has updated their own individual contribution entry.
 
@@ -251,19 +253,26 @@ The independent review identified the need to improve explanations concerning:
 
 A Team 4 teammate completed the Setup Guide improvements and submitted a documentation improvement PR.
 
-The improvement PR link, merge status, and independent retest remain to be recorded.
+The README and Setup Guide improvements have been documented, and their available PR and merge evidence is linked in the handoff records.
+
+On November 30, external reviewer `jn-oli` independently retested the corrected documentation and reported **8/8 PASS, 0 FAIL**.
+
+The reviewer confirmed that the earlier documentation concerns were resolved, required no assistance from Team 4, and observed no remaining documentation issues.
+
+The retest was recorded separately from the original November 28 handoff trial (22/22 reported PASS).
 
 ### Risk and fallback review
 
 | Risk or limitation | Owner / proposed owner | Next action | Fallback or current boundary |
 |---|---|---|---|
-| Complete production Firestore verification remains separate from the live handoff trial. | Backend owner / QA team | Compare the latest observed event behavior with the frozen MVP release conditions. | Retain the existing documented sample-event fallback, subject to roadmap confirmation. |
-| Search and category persistence behavior remains unconfirmed. | DevyanaCT / prachi2061 | Confirm the expected refresh behavior. | None verified for the unresolved requirement. |
-| Event Trip Planner route availability varies. | Frontend owner / QA team | Preserve and review the documented route limitations. | Use available map directions or documented venue links where supported. |
-| Corrected documentation has not yet been independently retested. | jn-oli / Team 4 | Ask the reviewer to follow the improved Setup Guide. | Retest pending. |
-| Exact tested deployment commit has not been recorded. | Deployment owner / Team 4 | Identify the deployment associated with the November 28 trial if records are available. | Keep the tested commit recorded as unknown until verified. |
-| Setup Guide improvement PR merge status requires confirmation. | Documentation PR author / Team 4 | Link the submitted PR and confirm its merge status. | Review the proposed documentation in the submitted PR. |
-| Final MVP approval remains pending. | Team 4 / responsible coordinator | Review the final-demo promise and remaining release conditions. | Do not claim unconditional release readiness. |
+| Complete production Firestore verification remains separate from the live handoff trial. | Backend owner / QA team | Review final production verification and accepted limitations in Issue #177. | Preserve the documented sample-event fallback. |
+| Search/category behavior after refresh | `prachi2061` / QA | Requirement confirmed November 24 in Issue #206; preserve documented behavior. | Search clears on refresh; category returns to saved sign-up interest when available, otherwise All. |
+| Firestore manual terminal-error and Retry-click scenarios | `DevyanaCT` / `prachi2061` | November 30 owner decision accepted 18 automated tests for local handoff; retain manual NOT RUN status. | Local automated evidence accepted; production-provider failure verification remains separate. |
+| Event Trip Planner route availability varies. | Frontend owner / QA team | Preserve documented provider and UI limitations. | Use supported Google Maps routes or venue links where available. |
+| Corrected README and Setup Guide retest | `jn-oli` / `DevyanaCT` | Completed November 30 — 8/8 PASS, 0 FAIL. | No remaining documentation concerns reported. |
+| Exact November 28 deployed commit not recorded | Deployment owner / Team 4 | Identify revision if deployment records are available. | Do not claim the exact tested SHA is known. |
+| Setup Guide improvement PR merge status | Documentation PR author / Team 4 | Preserve the verified PR link and actual merge status. | Do not mark merged without confirmation. |
+| Final MVP approval | Team 4 / coordinator | Review outstanding release conditions and record final decision. | Retain conditional approval until formally updated. |
 
 ### Evidence
 
@@ -289,8 +298,8 @@ The improvement PR link, merge status, and independent retest remain to be recor
 - [x] Setup Guide improvements were completed based on peer review.
 - [x] Setup Guide improvement PR has been submitted.
 - [x] Setup Guide improvement PR merge status is confirmed.
-- [ ] Corrected documentation is independently retested.
-- [ ] Newly exposed demo risks are reviewed and assigned an owner, next check, and verified fallback or an explicit "none verified yet."
+- [x] Corrected documentation independently retested — November 30, 2026; 8/8 PASS, 0 FAIL, reported by `jn-oli`.
+- [x] Handoff-related demo risks reviewed; remaining limitations have an owner, next check, and documented fallback or verification boundary.
 - [x] All Week 13 evidence is linked in the shared Weekly Report.
 - [ ] Each student confirms their individual contribution entry.
 - [ ] Documentation-fix homework is linked and due Wednesday, 2026-12-02, by end of day.
@@ -312,11 +321,11 @@ The improvement PR link, merge status, and independent retest remain to be recor
 | Setup Guide improvements from peer review | COMPLETED |
 | Setup Guide improvement PR | SUBMITTED |
 | Setup Guide improvement PR merge confirmation | SUBMITTED |
-| Independent retest of corrected documentation | PENDING |
-| Final feature list reconciliation | PENDING |
-| Roadmap risk and fallback review | PENDING |
-| Weekly Report evidence synchronization | PROGRESSING |
-| Final MVP approval | PENDING |
+| Independent retest of corrected documentation | COMPLETED — 8/8 PASS, 0 FAIL; November 30; external reviewer `jn-oli` |
+| Final feature list reconciliation | COMPLETED — Documentation compared with available QA and roadmap evidence |
+| Roadmap risk and fallback review | COMPLETED — Remaining limitations and owners documented |
+| Weekly Report evidence synchronization | COMPLETED — Week 13 report updated |
+| Final MVP approval | PENDING — Separate team release decision |
 
 ## Independent Handoff Evidence Summary
 
@@ -337,9 +346,14 @@ The frozen MVP scope remains unchanged. Full release readiness and final MVP app
 **Team:** Team 4 — CampusVibes  
 **Independent Reviewer:** Oli J.N. Taj (`jn-oli`) — Team 5  
 **Original Setup Guide Author:** Devyana (`DevyanaCT`)  
-**Independent Testing Date:** November 28, 2026  
-**Last Updated:** November 29, 2026  
-**Manual Testing Result:** 22/22 Reported PASS  
+**Original Independent Testing Date:** November 28, 2026  
+**Documentation Retest Date:** November 30, 2026  
+**Last Updated:** November 30, 2026  
+**Original Manual Testing Result:** 22/22 Reported PASS  
+**Documentation Retest Result:** 8/8 Reported PASS, 0 FAIL  
+**Reviewer Assistance Required:** None  
+**Remaining Documentation Concerns:** None observed  
 **Peer Test Notes PR:** #212 — MERGED  
 **Setup Guide Improvement:** COMPLETED — PR SUBMITTED  
-**Overall Week 13 Status:** IN PROGRESS — Independent handoff performed; follow-up verification and final readiness review pendingx
+**Overall Week 13 Status:** Documentation and independent handoff verification completed within the tested scope. Remaining team-level release checks and final MVP approval are tracked separately.
+
