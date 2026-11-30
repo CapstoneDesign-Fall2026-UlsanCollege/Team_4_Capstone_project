@@ -225,9 +225,8 @@ Feature-specific [verification records](frontend/react-app/verification/) contai
 
 - **Candidate authentication:** November 23 manual retests by `ujjalpoudel75` and `tulseyy8848` each reported six passing Google sign-in/session checks on candidate `e5f1888`. See the [QA checklist](docs/Week12/QA-Checklist.md) and [peer notes](docs/Week12/Peer-Test-Notes.md) for the exact revision, steps and evidence limitations.
 - **Outside-team handoff:** On November 28, `jn-oli` from Team 5 reported 22 passing documentation, guest and authenticated manual checks on the live website, including observed published-event listings. The [final reviewer feedback](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211#issuecomment-7224367502) records that no team assistance was needed. Local installation and automated suites were not run during that trial; an exact deployed SHA and browser version were not recorded.
-- **Remaining checks:** Manual Firestore terminal-error/Retry verification remains tracked in [#206](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/206). The actual final team approval decision remains tracked in [#177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177). Published-event display observations do not certify every database/security/error path or approve the full MVP.
+- **Remaining checks:** The November 30 owner review in [Issue #206](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/206#issuecomment-7268816421) accepted the existing 18 automated Firestore cases for the local emulator handoff scope. A duplicate manual run is not required for that bounded handoff. Separate manual terminal-error callback and actual Retry-click scenarios remain **NOT RUN manually**, not PASS. Production-provider failure handling and unconditional final MVP approval remain separate decisions tracked in [Issue #177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177).
 
-## Deployment
 
 The current Vercel project uses:
 
