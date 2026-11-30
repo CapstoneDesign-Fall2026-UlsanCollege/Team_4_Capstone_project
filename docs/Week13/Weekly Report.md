@@ -32,7 +32,7 @@ The team aims to demonstrate that a student outside Team 4 can understand and ac
 - [x] Improve the Setup Guide and Project Readme based on independent reviewer observations.
 - [ ] Conduct an independent retest of the corrected documentation.
 - [ ] Confirm final reviewer feedback and assistance details, if not already recorded.
-- [ ] Review the final feature list against the frozen MVP scope.
+- [x] Review the final feature list against the frozen MVP scope.
 - [ ] Review roadmap risks and fallbacks against handoff findings.
 
 ## Evidence links
