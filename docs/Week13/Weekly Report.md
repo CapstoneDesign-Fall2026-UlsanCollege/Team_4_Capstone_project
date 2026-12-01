@@ -71,6 +71,55 @@ Keep this section inside the single shared team report. Each student must enter 
 | `tulseyy8848` | **Week 13 — Local Setup, Build Verification, Smoke Testing, and Handoff Review:** Set up and verified the local development environment using Node.js 24.22.3 and npm 11.19.1. Installed dependencies, successfully completed the production build, and ran the Playwright browser smoke suite with **118 PASS, 0 FAIL, and 0 skipped tests**. Ran `npm audit fix` and confirmed **0 reported vulnerabilities**; the resulting local change was limited to `package-lock.json`, with no application source-code changes. Independently checked the live application's homepage, guest access, Discover page, event search, category filtering, and event details. Reviewed the Week 13 Setup Guide against the actual local verification process. Carried forward my separate Week 12 Google Sign-In retest evidence of **6 PASS, 0 FAIL**. These contributions do not claim the independent Team 5 review results or documentation PRs completed by other teammates. | [Local Setup and Handoff Issue #118](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/118), [Google Authentication and Handoff Issue #177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177), [Week 13 Setup Guide](./Setup-guide.md) |
 | `prachi2061` | **Prior evidence and Week 13 coordination:** Delivered and documented Week 12 UI, navigation, dashboard, RSVP, and event-planner improvements and associated regression checks. Final release conditions, outstanding requirement decisions, and handoff approvals remain to be reviewed. New Week 13 contributions await owner confirmation. | [MVP Handoff #177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177), [PR #200](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/200), [PR #203](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/203) |
 
+### December 2, 2026 — Personal Live Demo Verification
+
+**Tester:** `tulseyy8848`  
+**Environment:** CampusVibes Vercel demo deployment, Google Chrome, authenticated demo session (`Alex`).
+
+**Dashboard and navigation**
+- Dashboard opened successfully and displayed the welcome section, weekly calendar, and summary cards.
+- Dashboard showed 9 events curated, 1 saved item, and 0 ideas drafted.
+- Browse Events, View Full Calendar, and Saved by You navigation were opened successfully.
+- Campus Vibe-Feed opened successfully; detailed feed-content verification was not recorded.
+- Profile was visible.
+- Clubs page was not available in the observed navigation.
+
+**Discover and filter observations**
+- Discover page opened successfully.
+- Searching `open mic` displayed 0 matching events in the observed view.
+- Selecting All dates displayed 2 of 9 events.
+- Sample listings displayed 2 events.
+- Published events displayed 0 events.
+- Tech, Arts, and Music category filters each displayed 2 events.
+- Searching `music` while Music category was selected displayed 2 events.
+- Event details were not verified because no event card was available to open in the observed Discover view.
+
+**Saved items and notifications**
+- Saved page displayed the sample event `HackNight: Build-a-Thon`.
+- Notifications panel opened and displayed 0 unread recent notifications and an empty state.
+
+**Theme and refresh observations**
+- Theme toggle changed the interface to Dark mode.
+- Dark mode remained after browser refresh.
+- During the Discover refresh test, the application redirected to the login page.
+- Selecting Explore Events reopened Discover; the previously selected search and Music filter were still visible afterward.
+- This observation is recorded separately and does not establish full authenticated-session persistence.
+
+**Limitations and boundaries**
+- This was a demo deployment session, not a complete production or Firestore verification.
+- Published event availability and event details were not fully verified.
+- The observed demo session showed sample data; results are limited to the pages and filters tested.
+- These checks are my own observations and do not replace independent reviewer results or final Team 4 MVP approval.
+
+**Evidence files to add**
+- `docs/Week13/Evidence/week13-live-dashboard.png`
+- `docs/Week13/Evidence/week13-live-saved-notifications.png`
+- `docs/Week13/Evidence/week13-live-theme-persistence.png`
+- `docs/Week13/Evidence/week13-live-discover-search.png`
+- `docs/Week13/Evidence/week13-live-all-dates-filter.png`
+
+Tester: `tulseyy8848`
+
 
 ## Week 13 — Independent Handoff Verification Summary
 
