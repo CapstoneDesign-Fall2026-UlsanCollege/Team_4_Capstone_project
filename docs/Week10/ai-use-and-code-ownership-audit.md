@@ -115,3 +115,34 @@ Prachi's [Week 11 MVP checklist](../Week11/MVP-Verification-Checklist.md) and [c
 Codex compared official course requirements and existing receipts, prepared documentation, and checked links, unchanged application files and preservation of other students' rows. No new runtime check, genuine login, peer request/test, role acceptance or team approval is claimed. Prachi's personal confirmation/explanation and the remaining candidate-specific handoff are tracked in [#177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177), due November 18 EOD KST. Supporting Friends/privacy work retains its original automated evidence and does not enlarge the core-demo promise.
 
 In the requested priority-guide follow-up, Codex replaced the conflicting Critical/High/Medium/Low body with the course website's P0–P3 definitions, conditional examples from existing CampusVibes features, and separate severity/evidence requirements in the [Week 11 priority guide](<../Week11/Issue priority file.md>). Source comparison, link checks and an additional AI-agent review cover documentation only; they are not an independent human test or a new priority decision for an existing issue.
+
+## December 2, 2026 — Week 13 independent verification evidence
+
+**Student:** `tulseyy8848`
+
+**Roadmap slice:** Week 13 — Final Handoff and Demo Readiness. Build/setup verification, repeatable smoke testing, documentation and handoff evidence.
+
+**Related tracking:** Issues #177 and #118; evidence contribution submitted in [PR #216](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/216).
+
+**Area steward / backup:** `tulseyy8848` — build/setup verification and testing evidence. Proposed backup: `prachi2061`; consultation and acceptance are not confirmed.
+
+### Verification performed
+
+- **Method and executor:** Local Playwright smoke suite and local npm audit, executed by `tulseyy8848`.
+- **Environment:** Windows PowerShell, Node.js v24.22.3, Playwright Chromium 159.0.8154.6.
+- **Date:** December 2, 2026.
+- **Smoke test result:** PASS — 118 passed, 0 failed.
+- **Local npm audit result:** PASS — saved audit JSON reports 0 vulnerabilities.
+- **Evidence:** `docs/Week13/Evidence/week13-smoke-final.txt` and `docs/Week13/Evidence/13-audit-zero-vulnerabilities.json`.
+- **Initial failure and recovery:** The first smoke run could not launch because the Playwright Chromium executable was missing. Chromium was installed and the full suite was rerun successfully.
+- **Boundary:** These are local results. They do not establish live deployment behavior, independent teammate verification, or final MVP approval. GitHub separately reported 6 vulnerabilities on the default branch; the local audit result does not resolve that finding.
+
+### AI-use disclosure for this contribution
+
+ChatGPT assisted with test troubleshooting, explanations of PowerShell/Git commands, and preparation of the PR description and this audit addendum. It guided the Chromium installation and smoke-test rerun. `tulseyy8848` executed the commands, inspected the results, and saved the evidence files. No application implementation or test code was generated for this contribution. The human executor is responsible for explaining the recorded commands and results.
+
+### Review and next checks
+
+PR #216 was opened with the two evidence files. GitHub reported successful checks and a ready Vercel preview, but no human reviewer approval is recorded yet. Independent teammate review, live behavior checks, final demo rehearsal, and final team MVP approval remain pending with the relevant team members.
+
+This entry records only `tulseyy8848`'s Week 13 contribution and does not change another student's ownership declaration or verification result.
