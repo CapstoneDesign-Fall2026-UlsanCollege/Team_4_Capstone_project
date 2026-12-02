@@ -183,6 +183,9 @@ function showPage(page, record = true, keepEventDialog = false){
     else link.removeAttribute("aria-current");
   });
   if (record) recordNavigationRoute("community", page);
+  if (page === 'discover') {
+    document.querySelectorAll('#page-discover .discover-main, #page-discover .discover-sidebar').forEach(panel => panel.scrollTo({top: 0, behavior: 'instant'}));
+  }
   window.scrollTo({top: 0, behavior: "instant"});
 }
 
