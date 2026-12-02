@@ -355,7 +355,7 @@ export default function App() {
   return (
     <>
       <ThemeToggle />
-      <div ref={mountRef} />
+      <div className="campus-shell" ref={mountRef} />
       {catalogTarget && feedUser && createPortal(<div className={`event-catalog-status ${catalogStatus.error ? 'is-error' : ''}`} role={catalogStatus.error ? 'alert' : 'status'} aria-live="polite"><span>{catalogStatusText(catalogStatus,feedUser.id === 'demo')}</span>{feedUser.id !== 'demo' && (catalogStatus.error || catalogStatus.cached) && <button type="button" onClick={()=>retryCatalog.current?.()}>Retry shared events</button>}</div>,catalogTarget)}
       {notificationsTarget && feedUser && createPortal(<Notifications key={feedUser.id} user={feedUser} onOpen={followNotification} />, notificationsTarget)}
       {syncTarget && account && createPortal(<div className={`account-sync-status ${accountStatus.error ? 'is-error' : ''}`} role="status" aria-live="polite"><span>{accountStatus.error ? <RetryIcon size={15} /> : !accountStatus.ready || accountStatus.pending ? <LoaderCircle size={15} /> : <CloudCheck size={15} />}{accountStatus.error || (!accountStatus.ready ? 'Loading your account...' : accountStatus.pending ? 'Syncing changes. Keep this page open.' : 'Saved to your account')}</span>{accountStatus.error && <button type="button" title="Retry account sync" aria-label="Retry account sync" onClick={()=>account.retry()}><RetryIcon size={15} /></button>}</div>,syncTarget)}
