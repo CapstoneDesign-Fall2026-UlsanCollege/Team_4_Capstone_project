@@ -1,0 +1,282 @@
+
+# AI Use and Code Ownership Audit
+
+**Team:** Team 4 — CampusVibes  
+**Course:** Capstone Design — Fall 2026  
+**Week / Sprint / Date:** Weeks 14–16 — Final Demo Preparation and Handoff / December 5, 2026  
+**Original Audit:** Week 10 — November 4, 2026  
+**Current Status:** PARTIALLY COMPLETE — Documented code ownership and QA evidence available; final team confirmations, rehearsal, and release approval pending.
+
+> AI can help, but the team owns the code and documentation it submits. Each student contributes a roadmap slice and helps steward a codebase area.
+
+Follow course and assignment rules on whether AI use is permitted. Record permitted use accurately; do not use this audit as permission to use AI for otherwise restricted tasks.
+
+Keep this document as the team's current codebase ownership reference across sprints. Update it when code responsibilities, stewards, backups, or verification checks change. Weekly Reports should link to this audit instead of copying the full area map.
+
+---
+
+## 1. AI Use Notes
+
+Record AI assistance honestly. AI-generated suggestions, code, tests, and documentation remain the responsibility of the students who review and submit them.
+
+| PR / commit / file | AI used? | What AI helped with | What the team reviewed or changed | Review/test evidence |
+|---|---|---|---|---|
+| [PR #135 — Google Sign-In Domain](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/135) | Yes — Codex | Firebase domain diagnosis, authentication configuration, browser readiness script, and technical explanation | Provider configuration and popup recovery tested; real-account authentication subsequently received separate Week 12 verification | [Authentication #167](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/167) |
+| [PR #132 — Event Destination Prefill](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/132) | Yes — Codex | Generated or edited map-related code, tests, and explanation | Destination prefill, journey-link behavior, and regression coverage documented; later Trip Planner manual QA completed separately | [Trip Planner #197](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/197) |
+| [PR #136](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/136) and [PR #137](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/137) | Yes — Codex | Documentation, browser automation, link checks, and roadmap handoff | Existing results were recorded with expected/actual behavior and limitations | Original Week 9–10 evidence |
+| [PR #145 — Light/Dark Theme Toggle](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/145) — `DevyanaCT` | Yes — ChatGPT | Assisted with dedicated Playwright test generation, source-code explanation, troubleshooting, and documentation | DevyanaCT reviewed theme code and ran tests. Prachi independently reviewed and approved the PR | 80 Playwright PASS; dedicated theme-toggle test PASS |
+| Firestore verification — `DevyanaCT` | Yes — ChatGPT-assisted guidance | Assisted with understanding Firestore requests, test procedures, troubleshooting, and documentation | DevyanaCT independently performed and documented verification. No production Firestore records were modified during isolated local Emulator testing | [Firestore #166](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166) |
+| Week 10 Core QA — `ujjalpoudel75` | Yes — ChatGPT | Helped understand testing requirements, Playwright results, and authentication behavior | Ujjal independently performed manual and automated checks and investigated a timeout | [Core QA #138](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/138) |
+| Local Setup and Testing — `tulseyy8848` | Yes — ChatGPT | Helped understand requirements and organize testing documentation | Tulasa independently started the development server and verified application behavior | [Setup #118](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/118) |
+| Week 10 Ownership Audit and implementation documentation | Yes — Codex | Source inspection, documentation drafting, evidence validation, and audit organization | Technical evidence documented; individual human explanation and ownership confirmation must remain distinct from automated verification | [Ownership Audit #139](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/139) |
+| Week 13–15 documentation — `DevyanaCT` | Yes — ChatGPT | Assisted with preparing and updating Setup Guide content, audit summaries, QA reports, final-demo script, and readiness checklists | Drafts organized from existing evidence; responsible students must verify correctness and confirm submitted versions | [Handoff #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211), [Retest #214](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214) |
+| Other AI-assisted application changes | Individual confirmation required | Each student must disclose their own additional AI-assisted files or PRs | Human review, explain-back, and testing must be linked to the relevant changes | To be completed by individual contributors |
+
+### AI Use Clarification
+
+- AI assistance does not replace student understanding or responsibility.
+- Every member is responsible for verifying their own submitted work.
+- Code-generation assistance and documentation assistance must be recorded accurately.
+- Automated test results do not automatically establish successful manual verification.
+- Existing historical AI disclosures are retained; they are not assumed to cover every later change.
+- No new runtime test is claimed merely because this audit has been updated.
+
+---
+
+## 2. Codebase Area Map
+
+This is the current working handoff map based on documented team responsibilities.
+
+Area stewardship means maintaining understanding, repeatable checks, and handoff information. It does not create exclusive file ownership.
+
+| Area | Repository boundary / responsibility | Steward(s) matched to current strengths | Backup / learning partner | Health, documentation, or review check | Evidence link |
+|---|---|---|---|---|---|
+| Frontend authentication and navigation | `frontend/react-app/src/App.jsx`, `frontend/apps.js`, `frontend/index.html`; Google Sign-In, session handling, Dashboard, and navigation | `prachi2061` — implementation and integration | `ujjalpoudel75` — previously accepted backup | Trace authentication handlers, test login, session persistence, popup recovery, and logout | [#139](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/139), [#167](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/167) |
+| Backend and provider APIs | `backend/api/`, `backend/src/`, `frontend/react-app/api/`, and Vite API integration | `prachi2061` — implementation coordination | `ujjalpoudel75` — previously accepted backup for bounded QA support | Backend tests, provider error handling, validation, and API documentation | [#139](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/139) |
+| Firestore data and privacy | `backend/firebase/`, `account-store.js`, `shared-feed-store.js`, Firestore published-event access and security rules | `prachi2061` — implementation; `DevyanaCT` — independent QA | `ujjalpoudel75` — previous QA backup; final boundary confirmation pending | 40 security-rules PASS, 18 automated QA PASS, manual permission-denied UI PASS; production recovery separate | [#166](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166) |
+| UI, theme, and accessibility | `ThemeToggle.jsx`, `theme.js`, `theme.css`, responsive frontend styles and accessibility checks | `DevyanaCT` — theme implementation and UI/UX verification | `prachi2061` — independent reviewer of PR #145 | Theme switching, persistence, accessible labels, keyboard testing, and mobile layout | [PR #145](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/145) |
+| QA and core integration | `frontend/react-app/tests/`, `backend/tests/`, automated/manual regression evidence | `ujjalpoudel75` — core QA; `DevyanaCT` — Firestore and feature QA | `DevyanaCT` — previously accepted backup for core QA | Login → Dashboard → Discover → Search/Filter → Details → Refresh → Logout | [#138](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/138) |
+| RSVP and Event Trip Planner | Event RSVP lifecycle, `frontend/react-app/src/event-maps.js`, journey links, route-provider interactions | Implementation owner to confirm; `DevyanaCT` — independent QA and regression review | Team 4 — backup to confirm | RSVP 12 PASS; Trip Planner verification within documented limits | [#193](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/193), [#197](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/197) |
+| Build, local setup, and deployment | Root `package.json`, Vite configuration, local setup, production build, and deployment | `tulseyy8848` — local setup/build; `prachi2061` — release coordination | `DevyanaCT` — independent local backup reviewer | 118 smoke tests PASS; independent backup verification; final-demo device check pending | [#118](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/118) |
+| Documentation and independent handoff | README, Setup Guide, Architecture Sketch, ownership audit, Peer Test Notes, Final Demo Roadmap | `DevyanaCT` — documentation preparation and handoff coordination | Internal Team 4 backup to confirm; `jn-oli` — external reviewer only | Independent CampusVibes handoff 22/22 PASS and corrected-documentation retest 8/8 PASS | [#211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211), [#214](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214) |
+
+### Area Map Maintenance
+
+The original Week 10 audit identified the principal source locations and proposed stewardship assignments.
+
+Later evidence established additional QA, setup, and documentation responsibilities. The current map records these contributions without assuming exclusive implementation ownership.
+
+Final internal backup acceptance and personal source explanations must be confirmed by the relevant team members.
+
+---
+
+## 3. Individual Slice and Stewardship Check
+
+Each student records a roadmap-aligned contribution and a primary codebase area. Existing evidence is summarized below; final personal confirmation remains the student's responsibility.
+
+| Student | Roadmap slice / code or document entry point | Primary area and support | Explanation status | Check and evidence | Next owned step |
+|---|---|---|---|---|---|
+| `DevyanaCT` | Light/Dark Theme Toggle implementation (`108d8b6`), `ThemeToggle.jsx`, `theme.js`, `theme.css`, dedicated Playwright test in PR #145; Firestore published-event verification, RSVP/Trip Planner QA, Setup Guide, documentation and independent handoff | Primary: UI/UX, Theme, Accessibility, Firestore QA and documentation. Independent PR reviewer: `prachi2061` | **COMPLETED — Theme source explanation documented in Week 10.** Final Weeks 14–16 ownership and explain-back confirmation remains pending. | Theme: 80 Playwright PASS and dedicated test PASS. Firestore: 40 rules PASS, 18 automated PASS, manual permission-denied UI PASS. RSVP: 12 PASS. Trip Planner: PASS within documented limits. Independent CampusVibes handoff by `jn-oli`: 22/22 PASS and 8/8 retest PASS. Personally reviewed Team 5 SSC: 18/18 PASS and 28 screenshots. | Finalize personal evidence links and documentation; participate in final rehearsal; confirm any remaining source-explanation requirements. |
+| `ujjalpoudel75` | Authentication and core regression QA; Login → Dashboard → Discover/Search → Details; Google popup and session verification | Primary: QA and Core Integration. Backup: `DevyanaCT` — accepted for bounded core QA support | Historical source-level explain-back pending final confirmation | Previous Playwright rerun 80 PASS; Week 12 Google Sign-In 6 PASS; core regression and December 2 individual rehearsal/device checks documented | Confirm personal final-demo contribution and selected-build verification |
+| `tulseyy8848` | Local setup, Vite configuration, production build, independent testing and backup handoff | Primary: Build, Local Setup and Handoff | Previously documented understanding of setup process; final individual confirmation pending | 118 Playwright smoke PASS; independent Google Sign-In 6 PASS; local dependency work and backup evidence recorded | Confirm final backup SHA, selected-demo environment, and personal contribution evidence |
+| `prachi2061` | `handleGoogleLogin`, frontend auth integration, backend/API and Firestore coordination, frozen MVP and release management | Primary: Frontend Authentication, Provider Integration and Release Coordination | Codex-assisted source trace prepared; formal personal explain-back confirmation pending | Candidate build and automated checks documented; local Firestore handoff accepted November 30; coordinator reviewed final release conditions December 2 | Record candidate-specific security/ownership disposition and final team APPROVE or HOLD decision |
+
+### DevyanaCT — Updated Verification Summary
+
+| Verification | Result | Evidence |
+|---|---|---|
+| Theme Toggle implementation and dedicated test | PASS | [PR #145](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/145) |
+| Playwright theme/regression verification | 80 PASS | [Ownership #139](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/139) |
+| Firestore security rules | 40 PASS, 0 FAIL | [Firestore #166](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166) |
+| Published-event field comparison | 8 PASS, 0 FAIL | [Firestore #166](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166) |
+| Firestore independent automation | 18 PASS, 0 FAIL | [Automated QA Evidence](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166#issuecomment-7003471002) |
+| Manual permission-denied UI | PASS | [Firestore #166](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166) |
+| RSVP lifecycle | 12 PASS, 0 FAIL | [RSVP #193](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/193) |
+| Event Trip Planner | PASS within limitations | [Trip Planner #197](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/197) |
+| Independent local backup | PASS within tested scope | [Backup #118](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/118) |
+| External CampusVibes handoff, coordinated by DevyanaCT | 22/22 PASS — performed by `jn-oli` | [Handoff #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211) |
+| Corrected-documentation retest, coordinated by DevyanaCT | 8/8 PASS — performed by `jn-oli` | [Retest #214](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214) |
+| Independent Team 5 SSC review | 18/18 PASS — performed by `DevyanaCT` | [Team 5 #118](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/118) |
+
+The external reviewer results are credited to `jn-oli`. DevyanaCT's personal Team 5 review is a separate cross-team contribution.
+
+---
+
+## 4. Current Source Explanation and Handoff Notes
+
+### A. Authentication — Prachi
+
+**Code entry points:**
+- `frontend/apps.js`
+- `frontend/react-app/src/App.jsx`
+- `frontend/react-app/src/firebase.js`
+
+**Relevant functions and behavior:**
+- `setupAuthControls()`
+- `handleGoogleLogin()`
+- `applyLoginPersistence()`
+- `showAuthError()`
+- `setAuthBusy()`
+- `startSession()`
+
+The original source trace explains how Google Sign-In handles account selection, successful credentials, popup dismissal, errors, and recovery.
+
+Week 12 targeted testing later recorded 6 primary PASS and 6 independent PASS.
+
+**Remaining:** Final personal explanation confirmation and any candidate-specific release requirements.
+
+### B. Theme and Accessibility — DevyanaCT
+
+**Code entry points:**
+- `frontend/react-app/src/ThemeToggle.jsx`
+- `frontend/react-app/src/theme.js`
+- `frontend/react-app/src/theme.css`
+- Theme Playwright test in `frontend/react-app/tests/`
+
+**Relevant functions:**
+- `readStoredTheme()`
+- `applyTheme()`
+- `toggleTheme()`
+- `ThemeToggle()`
+
+**Documented understanding:**
+- Theme initialization.
+- Light/dark switching.
+- Theme persistence after reload.
+- Browser storage fallback.
+- Accessible button labels.
+
+**Verification:**
+- 80 Playwright smoke PASS.
+- Dedicated theme-toggle test PASS.
+- Independent PR approval by `prachi2061`.
+
+**Status:** Historical Week 10 source explanation and PR review completed; final audit confirmation remains separate.
+
+### C. Firestore — DevyanaCT / Prachi
+
+**Responsibilities:**
+- Published-event data verification.
+- Firestore security-rules testing.
+- Permission-denied handling.
+- Error-message and Retry visibility.
+- Sample-event fallback.
+- Network recovery.
+
+**Verification:**
+- 40 security-rules PASS.
+- 18 independent automated Firestore PASS.
+- Manual permission-denied UI PASS.
+- Search and category filtering PASS.
+- Local handoff accepted November 30.
+
+**Remaining limitation:**
+- Separate manual terminal-error callback NOT RUN.
+- Actual manual Retry-button activation NOT RUN.
+- Complete production-provider recovery not independently established.
+
+**Owner decision:** The November 30 implementation-owner decision accepted existing automation for the bounded local Emulator handoff without requiring duplicate manual testing.
+
+### D. Build and Backup — Tulasa
+
+**Code entry points:**
+- Root `package.json`
+- Vite configuration
+- README setup instructions
+
+**Verification:**
+- Dependency installation.
+- Local Vite server.
+- Production build.
+- Playwright smoke suite.
+- Independent backup testing.
+
+**Status:** Previous setup and smoke-testing evidence recorded; exact final-demo backup revision and rehearsal still require confirmation.
+
+---
+
+## 5. Code We Need to Rewrite or Understand Better
+
+| Location / behavior we cannot explain or verify | Owner | Next step and check | Due point |
+|---|---|---|---|
+| Firestore terminal-error and Retry behavior | `DevyanaCT` / `prachi2061` | Maintain manual NOT RUN status. Existing automated evidence accepted for local handoff; additional production testing only if required. | Before final approval, if required |
+| Production Firestore failure recovery | `prachi2061` / Team 4 | Record acceptance of provider limitations or perform a named additional test. | Before final release decision |
+| Search/category refresh behavior | `prachi2061` / `DevyanaCT` | Requirement confirmed: search clears on reload; category returns to saved sign-up interest, otherwise All. Preserve evidence. | Requirement resolved |
+| Event Trip Planner route and UI limitations | `DevyanaCT` / frontend implementation owner | Preserve provider coverage limitations and verify behavior on selected demo revision if included. | Before final demonstration |
+| Candidate dependency advisories | `prachi2061` / build owner | Review candidate-specific findings and record fix or accepted risk. | Before final approval |
+| Final source explanation and backup confirmations | All relevant members | Confirm personal understanding, stewardship, and backup assignments. | Before final submission |
+| Final deployment and rehearsal | Team 4 | Verify exact demo SHA, account, presentation device, backup and full team rehearsal. | Before final presentation |
+| Final release decision | `prachi2061` / Team 4 | Record explicit APPROVE or HOLD decision in Issue #177. | Before claiming unconditional approval |
+
+---
+
+## 6. Review Notes
+
+**Expected result:**
+
+The audit should identify each student's roadmap slice, source responsibilities, AI use, code understanding, verification evidence, and backup or learning partner.
+
+**Actual result:**
+
+The original Week 10 audit documented theme implementation, authentication source traces, core QA, setup work, and known AI-assisted contributions.
+
+Since then:
+
+- Week 12 targeted Google Sign-In verification reported 6 primary PASS and 6 independent PASS.
+- DevyanaCT completed 18 independent automated Firestore PASS and manual permission-denied UI verification.
+- The local Firestore QA handoff was accepted November 30.
+- DevyanaCT completed RSVP QA (12 PASS) and Trip Planner verification within documented limits.
+- External reviewer `jn-oli` completed CampusVibes handoff (22/22 PASS) and corrected-documentation retest (8/8 PASS).
+- DevyanaCT independently reviewed Team 5 Smart Study Companion (18/18 PASS), capturing 28 screenshots.
+
+The final team rehearsal, exact selected-demo revision confirmation, candidate-specific security disposition, and unconditional MVP approval remain pending.
+
+**Cross-area dependency or handoff:**
+
+Authentication supports Dashboard access and session management. Firestore supplies published-event data to Discover, while security rules and network connectivity affect availability. Trip Planner depends on valid event locations and external map services. Final handoff depends on accurate setup documentation, ownership records, and a verified backup route.
+
+**Important limit or failure case not checked:**
+
+Manual Firestore terminal-error and Retry-click scenarios remain NOT RUN. Production-provider recovery has not been independently established. The independent Team 5 review did not include local setup, automated tests, or production RLS verification.
+
+**Roadmap Issue / next action:**
+
+- Confirm final code ownership and explain-back requirements.
+- Review candidate-specific dependency findings.
+- Confirm the selected final-demo deployment and backup revision.
+- Complete a full team rehearsal and record the actual results.
+- Record final team APPROVE or HOLD in [Issue #177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177).
+
+---
+
+## 7. Final Audit Summary
+
+| Area | Current result |
+|---|---|
+| Original Week 10 ownership audit | Documented |
+| Theme implementation and independent review | COMPLETED |
+| Core QA and authentication verification | Documented within tested scopes |
+| Firestore local automated QA | 18 PASS — ACCEPTED |
+| Manual Firestore permission-denied UI | PASS |
+| RSVP QA | 12 PASS |
+| Trip Planner QA | PASS within limitations |
+| Independent CampusVibes handoff | 22/22 PASS |
+| Corrected-documentation retest | 8/8 PASS |
+| Team 5 independent cross-team review | 18/18 PASS |
+| Final code ownership confirmations | PENDING |
+| Full team rehearsal | PENDING |
+| Final release approval | PENDING |
+
+**Final Status:** PARTIALLY COMPLETE — Existing code ownership, theme implementation, QA, documentation, and handoff evidence recorded. Final team confirmation and release acceptance remain pending.
+
+---
+
+## Maintenance Note
+
+This document updates the ownership and handoff reference for Weeks 14–16.
+
+The original Week 10 audit should remain available as historical evidence. Historical results retain their original dates and verification scope.
+
+Future changes should update this area map only when repository boundaries, primary responsibilities, backups, AI-use disclosures, or verification results change.
+
+Weekly Reports should link to the current audit rather than duplicate the entire ownership table.
