@@ -77,6 +77,61 @@ body:has(#appMain:not(.hidden) #page-suggest.active){background:linear-gradient(
 .suggestion-empty{display:grid;justify-items:center;gap:10px;padding:60px 15px;color:#90849f;font-size:13px}
 .suggestion-spin{animation:suggestion-spin 1s linear infinite}@keyframes suggestion-spin{to{transform:rotate(360deg)}}
 .suggestion-poster-control{min-width:0}.suggestion-poster-preview{margin:10px 0;display:grid;gap:10px;justify-items:start}.suggestion-poster-preview img,.suggestion-receipt-poster{display:block;width:100%;max-width:460px;max-height:280px;object-fit:contain;border:1px solid #e5dced;border-radius:8px;background:#f8f6fc}.suggestion-poster-help{display:block;color:#6d627b;line-height:1.6;margin-top:10px}.suggestion-poster-link{display:grid;gap:7px;justify-items:start;margin:12px 0;color:#6532b8;font-size:12px}.suggestion-poster-control [role=status]{display:flex;gap:7px;align-items:center;font-size:12px;color:#6532b8}.suggestion-poster-control>button{margin-top:8px}
+html[data-theme="dark"] #page-suggest{color:#ece8f4}
+html[data-theme="dark"] .suggestion-eyebrow{color:#d7c4ff}
+html[data-theme="dark"] .suggestion-heading h1,
+html[data-theme="dark"] .suggestion-list-heading h2,
+html[data-theme="dark"] .suggestion-receipt h3,
+html[data-theme="dark"] .suggestion-tip-heading h2{color:#ece8f4}
+html[data-theme="dark"] .suggestion-heading>div>p:last-child,
+html[data-theme="dark"] .suggestion-save-state,
+html[data-theme="dark"] .suggestion-tabs button,
+html[data-theme="dark"] .suggestion-form label,
+html[data-theme="dark"] .suggestion-field-title,
+html[data-theme="dark"] .suggestion-categories legend,
+html[data-theme="dark"] .suggestion-counter,
+html[data-theme="dark"] .suggestion-anonymous p,
+html[data-theme="dark"] .suggestion-actions>span,
+html[data-theme="dark"] .suggestion-tip-heading p,
+html[data-theme="dark"] .suggestion-tips li,
+html[data-theme="dark"] .suggestion-list-heading label,
+html[data-theme="dark"] .suggestion-scope,
+html[data-theme="dark"] .suggestion-receipt-meta,
+html[data-theme="dark"] .suggestion-decision label,
+html[data-theme="dark"] .suggestion-empty{color:#aaa2b8}
+html[data-theme="dark"] .suggestion-tabs{border-color:#3a334c}
+html[data-theme="dark"] .suggestion-tabs button[aria-current]{color:#d7c4ff;border-bottom-color:#b892ff}
+html[data-theme="dark"] .suggestion-form,
+html[data-theme="dark"] .suggestion-receipt,
+html[data-theme="dark"] .suggestion-tips{background:#1c1828;border-color:#3a334c;color:#ece8f4;box-shadow:none}
+html[data-theme="dark"] .suggestion-form input:not([type=checkbox]),
+html[data-theme="dark"] .suggestion-form textarea,
+html[data-theme="dark"] .suggestion-list select,
+html[data-theme="dark"] .suggestion-decision textarea,
+html[data-theme="dark"] .suggestion-upload,
+html[data-theme="dark"] .suggestion-poster-preview img,
+html[data-theme="dark"] .suggestion-receipt-poster{background:#161320;color:#ece8f4;border-color:#3a334c}
+html[data-theme="dark"] .suggestion-form input::placeholder,
+html[data-theme="dark"] .suggestion-form textarea::placeholder{color:#9b90ad}
+html[data-theme="dark"] .suggestion-form input:disabled{background:#221d2e;color:#9b90ad}
+html[data-theme="dark"] .suggestion-category-row button,
+html[data-theme="dark"] .suggestion-more button,
+html[data-theme="dark"] .suggestion-secondary{background:#161320;color:#d7cfe4;border-color:#3a334c}
+html[data-theme="dark"] .suggestion-category-row button[aria-pressed=true],
+html[data-theme="dark"] .suggestion-more button[aria-pressed=true]{background:#2a2438;color:#d7c4ff;border-color:#58426e}
+html[data-theme="dark"] .suggestion-input-icon>svg{color:#9b90ad}
+html[data-theme="dark"] .suggestion-anonymous input{background:#2a2438;border-color:#3a334c}
+html[data-theme="dark"] .suggestion-anonymous input:before{background:#ece8f4}
+html[data-theme="dark"] .suggestion-tip-heading>span{background:#2a2438}
+html[data-theme="dark"] .suggestion-tips li,
+html[data-theme="dark"] .suggestion-decision{border-color:#3a334c}
+html[data-theme="dark"] .suggestion-tip-photo>span{color:#d7c4ff;background:#1c1828cc}
+html[data-theme="dark"] .suggestion-error{background:#4b2031;border-color:#6b3144;color:#ffdbe2}
+html[data-theme="dark"] .suggestion-review-note{background:#2a2438;color:#d7cfe4}
+html[data-theme="dark"] .suggestion-description{color:#ece8f4}
+html[data-theme="dark"] .suggestion-status{background:#3a2f1c;color:#e0c48a}
+html[data-theme="dark"] .suggestion-status.approved{background:#163832;color:#7fd4c8}
+html[data-theme="dark"] .suggestion-status.declined{background:#4b2031;color:#ffdbe2}
 [data-theme=dark] .suggestion-poster-help{color:#cec0de}[data-theme=dark] .suggestion-poster-link,[data-theme=dark] .suggestion-poster-control [role=status]{color:#cbb4fa}
 @media(max-width:1050px){.suggestion-layout{grid-template-columns:minmax(0,2fr) minmax(240px,1fr);gap:18px}.suggestion-form{padding:22px}.suggestion-category-row{grid-template-columns:repeat(3,minmax(0,1fr))}.suggestion-pair{gap:16px}.suggestion-tips{padding:22px 18px 0}.suggestion-tip-photo{margin-left:-18px;margin-right:-18px}}
 @media(max-width:760px){.suggestion-layout{grid-template-columns:minmax(0,1fr)}.suggestion-heading h1{font-size:28px}.suggestion-heading{align-items:start;flex-direction:column;gap:8px}.suggestion-save-state{min-height:24px;max-width:none}.suggestion-tips{border-left:0;border-top:1px solid #e8e2f0;padding-top:22px}.suggestion-tip-photo{height:110px}.suggestion-tips ul{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}.suggestion-tabs{gap:18px}}
