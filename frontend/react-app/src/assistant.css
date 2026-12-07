@@ -86,4 +86,73 @@ body:has(#appMain:not(.hidden) #page-chat.active) .nav-inner{max-width:1448px}
 @media(max-width:900px){.assistant-workspace{grid-template-columns:minmax(0,1fr)}.assistant-heading h1{font-size:30px}.assistant-new{width:auto;flex-basis:auto;min-width:118px}.assistant-sidebar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.assistant-ready{grid-column:1/-1;min-height:76px}.assistant-greeting{grid-template-columns:minmax(0,1fr) 190px}.assistant-mascot{width:190px;height:145px}.assistant-prompts>button{flex-wrap:nowrap}.assistant-prompt-copy{flex:1}.assistant-prompt-icon{width:32px;height:32px;flex-basis:32px}.assistant-rail{top:210px}}
 @media(max-width:640px){body:has(#appMain:not(.hidden) #page-chat.active) .app-main{padding:22px 16px 40px}.assistant-rail{position:static;display:flex;flex-direction:row;justify-content:space-between;border:0;gap:2px;width:100%;margin:0 0 22px}.assistant-rail button{min-height:46px;width:48px;gap:5px;font-size:9px}.assistant-rail button svg{width:18px;height:18px}.assistant-heading{flex-wrap:wrap;align-items:center;gap:14px;margin-bottom:20px}.assistant-heading h1{font-size:26px;line-height:1.5}.assistant-heading p{font-size:11px}.assistant-new{margin-left:auto;min-height:37px;padding:8px 12px;font-size:11px}.assistant-panel{padding:19px 16px 20px}.assistant-greeting{grid-template-columns:minmax(0,1fr) 110px;gap:6px;min-height:155px}.assistant-mascot{width:110px;height:110px}.assistant-greeting-title{gap:7px;font-size:11px}.assistant-greeting-title>img{width:25px;height:29px;flex-basis:25px}.assistant-greeting-title>span{font-size:8px}.assistant-greeting-copy>p{font-size:11px;line-height:1.8;margin-top:10px}.assistant-prompts{grid-template-columns:minmax(0,1fr);gap:8px;margin-bottom:20px}.assistant-prompts>button{flex-wrap:nowrap;align-items:center;min-height:70px;padding:12px;gap:12px}.assistant-prompt-copy strong{font-size:12px}.assistant-prompt-copy small{font-size:10px}.assistant-prompts>button>svg{display:block}.assistant-prompt-icon{width:36px;height:36px;flex-basis:36px}.assistant-categories{gap:5px}.assistant-categories button{font-size:10px;padding:7px 9px;min-height:34px}.assistant-filters{gap:12px;margin-bottom:20px}.assistant-select-filters{gap:8px}.assistant-select-filters select{font-size:10px}.assistant-compose textarea{font-size:12px;min-height:56px}.assistant-input-modes{gap:12px}.assistant-input-modes button{font-size:10px;gap:4px}.assistant-character-count{font-size:8px}.assistant-send{min-width:72px;flex-basis:72px;font-size:10px;height:34px}.assistant-composer-tools{gap:6px}.assistant-footnote{font-size:9px;margin:14px 4px 24px;gap:8px}.assistant-sidebar{grid-template-columns:minmax(0,1fr)}.assistant-sidebar-section{padding:18px 19px 9px}.assistant-sidebar-section h2{font-size:13px}.assistant-sidebar-list button{font-size:12px;min-height:41px}.assistant-view-all{font-size:11px}.assistant-log{max-height:430px}.assistant-panel.has-conversation .assistant-log{min-height:210px}.assistant-message{gap:8px}.assistant-message-heading{gap:5px}.assistant-message-heading strong{font-size:11px}.assistant-avatar{width:23px;height:27px;flex-basis:23px}.assistant-event-results{grid-template-columns:minmax(0,1fr)}.assistant-dialog{padding:19px 16px}.assistant-dialog .assistant-event-results{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:360px){.assistant-panel{padding:16px 12px}.assistant-greeting{grid-template-columns:minmax(0,1fr) 88px}.assistant-mascot{width:88px;height:100px}.assistant-character-count{display:none}.assistant-send{margin-left:auto}.assistant-heading h1{font-size:24px}.assistant-categories button{padding:7px 8px}}
+html[data-theme="dark"] .campus-assistant{color:#d7cfe4}
+html[data-theme="dark"] .assistant-heading h1{color:#ece8f4}
+html[data-theme="dark"] .assistant-heading h1 span{color:#d7c4ff}
+html[data-theme="dark"] .assistant-heading p,
+html[data-theme="dark"] .assistant-footnote,
+html[data-theme="dark"] .assistant-sidebar-empty,
+html[data-theme="dark"] .assistant-character-count,
+html[data-theme="dark"] .assistant-source-label,
+html[data-theme="dark"] .assistant-greeting-copy>p,
+html[data-theme="dark"] .assistant-prompt-copy small,
+html[data-theme="dark"] .assistant-ready p,
+html[data-theme="dark"] .assistant-event-body p,
+html[data-theme="dark"] .assistant-event-body .assistant-event-host{color:#aaa2b8}
+html[data-theme="dark"] .assistant-panel,
+html[data-theme="dark"] .assistant-sidebar-section,
+html[data-theme="dark"] .assistant-dialog,
+html[data-theme="dark"] .assistant-compose,
+html[data-theme="dark"] .assistant-select-filters label{background:#1c1828;border-color:#3a334c;color:#ece8f4;box-shadow:none}
+html[data-theme="dark"] .assistant-mode,
+html[data-theme="dark"] .assistant-categories button,
+html[data-theme="dark"] .assistant-page-actions button,
+html[data-theme="dark"] .assistant-consent footer button,
+html[data-theme="dark"] .assistant-retry{background:#161320;border-color:#3a334c;color:#d7cfe4}
+html[data-theme="dark"] .assistant-mode button{color:#a49bb3}
+html[data-theme="dark"] .assistant-mode button[aria-pressed=true],
+html[data-theme="dark"] .assistant-categories button[aria-pressed=true]{background:#2a2438;color:#d7c4ff;border-color:#58426e}
+html[data-theme="dark"] .assistant-prompts>button{--prompt-bg:#221d2e;--prompt-ink:#cbb4fa;color:#d7cfe4}
+html[data-theme="dark"] .assistant-prompts>button:nth-child(2){--prompt-bg:#1a2624;--prompt-ink:#7fd4c8}
+html[data-theme="dark"] .assistant-prompts>button:nth-child(3){--prompt-bg:#2a221f;--prompt-ink:#e0b09e}
+html[data-theme="dark"] .assistant-prompt-icon{background:#2a2438}
+html[data-theme="dark"] .assistant-rail{border-color:#3a334c}
+html[data-theme="dark"] .assistant-rail button{color:#9b90ad}
+html[data-theme="dark"] .assistant-rail button:hover{background:#2a2438;color:#d7c4ff}
+html[data-theme="dark"] .assistant-greeting-title{color:#d7c4ff}
+html[data-theme="dark"] .assistant-greeting-title>span{background:#163832;color:#7fd4c8}
+html[data-theme="dark"] .assistant-select-filters select,
+html[data-theme="dark"] .assistant-compose textarea{color:#ece8f4}
+html[data-theme="dark"] .assistant-compose textarea::placeholder{color:#9b90ad}
+html[data-theme="dark"] .assistant-filter-summary,
+html[data-theme="dark"] .assistant-filter-summary button,
+html[data-theme="dark"] .assistant-working{color:#cbb4fa}
+html[data-theme="dark"] .assistant-input-modes button{color:#9b90ad}
+html[data-theme="dark"] .assistant-ready{background:#163832;border-color:#345850;color:#7fd4c8}
+html[data-theme="dark"] .assistant-ready h2,
+html[data-theme="dark"] .assistant-sidebar-section h2,
+html[data-theme="dark"] .assistant-event-body h2,
+html[data-theme="dark"] .assistant-message-text,
+html[data-theme="dark"] .assistant-dialog h2{color:#ece8f4}
+html[data-theme="dark"] .assistant-sidebar-list button{color:#aaa2b8;border-color:#3a334c}
+html[data-theme="dark"] .assistant-sidebar-list button:hover,
+html[data-theme="dark"] .assistant-sidebar-list button[aria-current=true],
+html[data-theme="dark"] .assistant-view-all,
+html[data-theme="dark"] .assistant-message-heading strong,
+html[data-theme="dark"] .assistant-event-open,
+html[data-theme="dark"] .assistant-consent a{color:#d7c4ff}
+html[data-theme="dark"] .assistant-message-user{background:#2a2438;border-color:#3a334c}
+html[data-theme="dark"] .assistant-message-user .assistant-message-heading strong{color:#b7aec6}
+html[data-theme="dark"] .assistant-icon-button{color:#b7aec6}
+html[data-theme="dark"] .assistant-icon-button:hover{background:#2a2438;border-color:#3a334c;color:#d7c4ff}
+html[data-theme="dark"] .assistant-error{background:#4b2031;border-color:#6b3144;color:#ffdbe2}
+html[data-theme="dark"] .assistant-retry{background:#2a2438;border-color:#6b3144;color:#ffdbe2}
+html[data-theme="dark"] .assistant-storage-warning,
+html[data-theme="dark"] .assistant-provider-notice{background:#2a2438;border-color:#6b5a3a;color:#e0c48a}
+html[data-theme="dark"] .assistant-event-row,
+html[data-theme="dark"] .assistant-history-list>div{border-color:#3a334c}
+html[data-theme="dark"] .assistant-history-list>div>button:first-child{color:#d7cfe4}
+html[data-theme="dark"] .assistant-copy-status{color:#7fd4c8}
+html[data-theme="dark"] .assistant-consent footer button:last-child{background:#167a70;border-color:#167a70;color:#fff}
+html[data-theme="dark"] .assistant-dialog::backdrop{background:#07060ccc}
 @media(prefers-reduced-motion:reduce){.assistant-spin{animation:none}}
