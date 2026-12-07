@@ -64,19 +64,18 @@ export function useAssistant(user, events, getSaved, account) {
           if (auth.currentUser?.uid !== user.id) throw new Error('Your account changed. Sign in again.');
           return token;
         } });
-        try { result=cleanAiReply(await aiRunner.current.ask({ text:text.trim(), history:aiHistory(prior.messages), filters, consent:true, adult:true }),events); }
-        catch (failure) {
-          if (!alive.current || turn !== generation.current) return;
-          if (!failure.fallback || failure.name === 'AbortError') throw failure;
-          setProviderNotice(`${failure.message} Showing a local-helper answer.`);
-          result={...await runner.current.ask(localRequest),source:'local'};
-        }
+        result=cleanAiReply(await aiRunner.current.ask({ text:text.trim(), history:aiHistory(prior.messages), filters, consent:true, adult:true }),events);
       } else result={...await runner.current.ask(localRequest),source:'local'};
       if (!alive.current || turn !== generation.current) return;
       const message = { ...result, id: crypto.randomUUID(), role:'assistant' };
       setSession(value => cleanSession({ ...value, messages: [...value.messages,message].slice(-MAX_MESSAGES), context: result.context },events));
       failed.current = null;
-    } catch (failure) { if (alive.current && turn === generation.current) setError(failure.message || 'The Assistant could not finish. Retry your question.'); }
+    } catch (failure) {
+      if (alive.current && turn === generation.current) {
+        setError(failure.message || 'The Assistant could not finish. Retry your question.');
+        if (mode === 'gemini' && failure.fallback) setProviderNotice('Gemini did not answer. Retry your question, or choose the local helper to search sample campus events.');
+      }
+    }
     finally { if (turn === generation.current) { lock.current = false; if (alive.current) setBusy(false); } }
   }
   function changeConversation(id) {

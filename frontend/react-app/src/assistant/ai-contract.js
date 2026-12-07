@@ -1,4 +1,4 @@
-export const GEMINI_MODEL = 'gemini-3.8-flash';
+export const GEMINI_MODEL = 'gemini-3.5-flash-lite';
 export const AI_DAILY_LIMIT = 20;
 export const AI_OUTPUT_TOKENS = 3072;
 export const AI_CONSENT_VERSION = 'gemini-free-v1';
