@@ -27,7 +27,7 @@ async function setup(){
   const page=await context.newPage();page.on('pageerror',error=>errors.push(error.message));return page;
 }
 async function enter(page,user,signup=true){
-  await page.goto(url);await page.waitForFunction(()=>window.campusFirebaseAuth?.auth);
+  await page.goto(url,{waitUntil:'domcontentloaded'});await page.waitForFunction(()=>window.campusFirebaseAuth?.auth);
   assert.ok(await page.evaluate(()=>window.campusFirebaseAuth.auth.emulatorConfig));assert.equal(await page.evaluate(()=>window.campusFirebaseAuth.auth.app.options.projectId),'demo-campusvibe-feed');
   if(signup){await page.locator('.auth-signup-small').click();for(const [id,value]of[['suName',user.name],['suEmail',user.email],['suPass',user.password],['suPass2',user.password]])await page.locator(`#${id}`).fill(value);await page.locator('#suInterest').selectOption('Tech');await page.locator('#signupForm button[type=submit]').click();await verifyEmulatorEmail(page);}
   else{await page.locator('#landingEmail').fill(user.email);await page.locator('#landingPass').fill(user.password);await page.locator('#landingLoginForm button[type=submit]').click();}
@@ -59,8 +59,20 @@ try{
   await page.reload();await expect(page.locator('.account-sync-status')).toHaveText('Saved to your account');await page.locator('#mainNav [data-page=chat]').click();
   await expect(page.getByRole('button',{name:'Gemini AI',exact:true})).toHaveAttribute('aria-pressed','true');
   await expect(page.getByRole('log').locator('[data-response-source=gemini]')).toHaveCount(2);
-  quota=true;await send(page,'How do I save an event?');await expect(page.locator('.assistant-provider-notice')).toContainText('local-helper answer');
-  await expect(page.getByRole('log').locator('[data-response-source=local]').last()).toContainText('only change your saved list');quota=false;
+  quota=true;await send(page,'Hi, how are you?');await expect(page.locator('.assistant-error')).toContainText('Free AI quota used.');
+  await expect(page.locator('.assistant-provider-notice')).toContainText('Gemini did not answer');
+  await expect(page.getByRole('log').locator('[data-response-source=local]')).toHaveCount(0);
+  await expect(page.getByRole('button',{name:'Gemini AI',exact:true})).toHaveAttribute('aria-pressed','true');
+  quota=false;await page.getByRole('button',{name:'Retry question',exact:true}).click();
+  await expect(page.getByRole('log').locator('[data-response-source=gemini]')).toHaveCount(3);
+  await expect(page.getByRole('log').locator('[data-chat-message=user]').filter({hasText:'Hi, how are you?'})).toHaveCount(1);
+  await expect(page.locator('.assistant-error')).toHaveCount(0);
+  quota=true;await send(page,'How do I save an event?');await expect(page.locator('.assistant-error')).toBeVisible();
+  await page.getByRole('button',{name:'Use local event helper',exact:true}).click();
+  await expect(page.getByRole('button',{name:'Local helper',exact:true})).toHaveAttribute('aria-pressed','true');
+  await send(page,'How do I save an event?');
+  await expect(page.getByRole('log').locator('[data-response-source=local]')).toContainText('only change your saved list');
+  quota=false;await consent(page);
   delayed=true;await send(page,'A delayed reply.');await expect.poll(()=>!!release).toBe(true);await page.getByRole('button',{name:'Stop response',exact:true}).click();
   await page.getByRole('button',{name:'New chat',exact:true}).click();delayed=false;release();
   await send(page,'A new independent question.');await expect(page.getByRole('log')).toContainText('conversational AI answer');await expect(page.getByRole('log')).not.toContainText('old response');
@@ -75,5 +87,5 @@ try{
   await expect(page.locator('.auth-signup-small')).toBeVisible();await enter(page,bob);
   await expect(page.getByRole('button',{name:'Local helper',exact:true})).toHaveAttribute('aria-pressed','true');await expect(page.getByRole('log')).not.toContainText('study week');
   assert.deepEqual(errors,[]);
-  console.log('PASS: local greetings and typo do not show event cards; mode switch stays next to composer; explicit age/privacy opt-in, no local/private history forwarding, AI follow-ups, saved source labels across reload, honest quota fallback, cancellation and stale-response isolation, account isolation and desktop/mobile fit. Gemini requests mocked: no model tokens consumed.');
+  console.log('PASS: local greetings and typo do not show event cards; explicit age/privacy opt-in, AI follow-ups, provider failure stays retryable without local event substitution, retry adds no duplicate question, explicit local-helper recovery, saved source labels, cancellation and stale-response isolation, account isolation and desktop/mobile fit. Gemini requests mocked: no model tokens consumed.');
 }finally{release?.();await browser.close();}
