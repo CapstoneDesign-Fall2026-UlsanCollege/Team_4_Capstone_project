@@ -1,9 +1,10 @@
 
 # Weekly Report
 
-**Team:** Team 4 — CampusVibes  
-**Week:** 14 — Final Demo Preparation and Verification  
-**Date:** December 5, 2026  
+**Team:** Team 4 — CampusVibes
+**Week:** 14 — Final Demo Preparation and Verification
+**Created Date:** December 5, 2026
+**Last Updated:** December 8, 2026
 **Status:** IN PROGRESS — Final rehearsal and release approval pending
 
 Use one shared report per team in Weeks 2-3, 5-14, and 16. Do not create a separate Weekly Report for each student. Weeks 1, 4, and 15 have special reports. Each student must add their own contribution entry and evidence to the team's report.
@@ -21,6 +22,12 @@ What did your team try to improve this week?
 - [x] Document the November 30 Firestore owner acceptance decision.
 - [x] Complete the independent Week 13 documentation handoff and corrected-documentation retest.
 - [x] Prepare the Week 14 Final Demo Script.
+- [x] Document Dark Mode contrast and theme inconsistency in Issue #220.
+- [x] Complete the bounded CSS-only correction through PR #221.
+- [x] Obtain independent teammate approval and scoped automated verification (8/8 PASS by prachi2061).
+- [x] Attach post-merge visual evidence to Issue #220.
+- [ ] Reconcile individual contribution receipts with the Final Readiness Checklist.
+- [ ] Complete author ownership explain-back for the Dark Mode correction.
 - [ ] Confirm the exact deployed revision selected for the final presentation.
 - [ ] Confirm the final demonstration account and approved login fallback.
 - [ ] Run the complete final-demo journey on the selected revision.
@@ -40,10 +47,14 @@ If it is not linked, it does not count.
 | Screenshot / demo | [CampusVibes Independent Testing #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211), [Firestore Evidence #166](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166), [RSVP QA #193](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/193), [Trip Planner QA #197](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/197) |
 | Test/check note | [November 30 Firestore Owner Decision](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166#issuecomment-7268808934), [November 30 Documentation Retest #214](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214), [December 2 Coordinator Review — Final Demo Roadmap](../Week11/MVP-Freeze-Final-Road%20Map.md) |
 | Document update | [Final Demo Roadmap](../Week11/MVP-Freeze-Final-Road%20Map.md), [Week 13 Weekly Report](../Week13/Weekly-Report.md), [Week 13 Work Checklist](../Week13/Work-Checklist.md), [Final Demo Script](./Final-Demo-Script.md) — Week 14 draft prepared, GitHub commit pending |
-| Current codebase area map / ownership audit | [Week 14 AI Use and Code Ownership Audit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/1b7b53217d0c64ab57b9d63558b7696f94799f7e/docs/Week14/ai-use-and-code-ownership-audit.md) |
-| Contribution Receipt Audit | [Contribution-receipt-audit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/1b7b53217d0c64ab57b9d63558b7696f94799f7e/docs/Week14/Contribution-Receipt-Audit.md) |
-| Week: 14-15 — Final Demo Readiness and Hardening | [Final Readiness Checklist](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/1b7b53217d0c64ab57b9d63558b7696f94799f7e/docs/Week14/Final%20Readiness%20Checklist.md) |
-| Sprint3 Quality Quick Checks |  [Sprint-Quality-Quick-Checks](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/1b7b53217d0c64ab57b9d63558b7696f94799f7e/docs/Week14/Sprint-quality-quick-checks.md)|
+| Contribution Receipt Audit | [Contribution Receipt Audit](./Contribution-Receipt-Audit.md) |
+| Final Readiness Checklist | [Final Readiness Checklist](./Final%20Readiness%20Checklist.md) |
+| Current codebase area map / ownership audit | [Week 14 AI Use and Code Ownership Audit](./ai-use-and-code-ownership-audit.md) |
+| Sprint 3 Quality Quick Checks | [Sprint Quality Quick Checks](./Sprint-quality-quick-checks.md) |
+| Dark Mode defect | [Issue #220](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/220) |
+| Bounded UI/UX hardening | [PR #221 — Dark Mode Correction](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/221) |
+| Independent Dark Mode verification | [PR #221 — Prachi's Independent Review](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/221) — 8/8 automated browser combinations PASS |
+| Post-merge visual evidence | [Issue #220 — Before and After Screenshots](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/220) |
 
 ## Individual contribution entries — one row per student
 
@@ -51,7 +62,7 @@ Keep this section inside the single shared team report. Each student must enter 
 
 | Student | What they did | Evidence link |
 |---|---|---|
-| `DevyanaCT` | **Week 14 — Final Demo Documentation and QA Handoff:** Prepared the Final Demo Script using the frozen CampusVibes MVP journey and existing verification evidence. Reviewed the remaining Firestore, production-provider, and release-approval limitations. Carried forward accepted local Firestore QA (18 PASS, 0 FAIL), RSVP QA (12 PASS, 0 FAIL), and Trip Planner testing within their documented scopes. Week 13 achievements included preparing the Setup Guide and documentation, coordinating external reviewer `jn-oli` (22/22 original manual PASS and 8/8 retest PASS), and personally reviewing Team 5 Smart Study Companion (18/18 PASS within documentation/live application scope). No new Week 14 runtime PASS is claimed. | [Firestore #166](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166), [Independent Handoff #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211), [Retest #214](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214), [Team 5 Review #118](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/118), [Final Demo Script](./Final-Demo-Script.md) — draft |
+| `DevyanaCT` | **Week 14 — Final Demo Documentation, QA Handoff and Bounded UI/UX Hardening:** Prepared the Final Demo Script and Weekly Report using the frozen CampusVibes MVP journey and existing verification evidence. Reviewed Firestore, production-provider, and release-approval limitations. Carried forward accepted local Firestore QA (18/18 PASS), RSVP QA (12/12 PASS), and Trip Planner testing within documented limits. Coordinated external reviewer `jn-oli` (22/22 original manual PASS and 8/8 documentation retest PASS). Personally reviewed Team 5 Smart Study Companion (18/18 PASS within documentation/live application scope). Identified Dark Mode contrast defects on Assistant and Suggest an Event pages through Issue #220 and implemented a focused CSS-only correction through PR #221 (124 additions, 0 deletions). Independent reviewer `prachi2061` approved the correction and recorded 8/8 automated browser combinations PASS. Post-merge visual screenshots were attached to Issue #220. This correction is classified as bounded Week 15 hardening outside the current frozen MVP demo path. No new runtime PASS is claimed for the selected November 18 MVP candidate. | [Firestore #166](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166), [Independent Handoff #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211), [Retest #214](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214), [Team 5 Review #118](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/118), [Final Demo Script](./Final-Demo-Script.md), [Dark Mode Issue #220](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/220), [Dark Mode PR #221](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/221), [Contribution Receipt Audit](./Contribution-Receipt-Audit.md) |
 | `ujjalpoudel75` | | |
 | `tulseyy8848` | |  |
 | `prachi2061` | | |
@@ -68,6 +79,9 @@ Keep this section inside the single shared team report. Each student must enter 
 | Candidate-specific dependency security findings require final disposition. | `prachi2061` / implementation owner | Review the pinned candidate's dependency audit and document fixes or accepted risks. |
 | Final code ownership and source explanation are not fully confirmed. | `prachi2061` / all team members | Confirm stewardship, backup responsibilities, and applicable code explain-back evidence. |
 | Final team approval remains conditional. | Team 4 coordinator | Collect team decisions and record APPROVE or HOLD in Issue #177. |
+| Contribution receipts are not fully reconciled with the Final Readiness Checklist. | All Team 4 members | Each student must link their actual roadmap-slice and area stewardship evidence or explicitly document missing receipts. |
+| The merged Dark Mode correction is not verified against the November 18 frozen candidate. | `DevyanaCT` / `prachi2061` | Record Issue #220 as bounded Week 15 hardening. If the affected pages enter the approved demo path, confirm the updated candidate and retest both themes. |
+| Author ownership explain-back and exact post-merge verification revision require documentation. | `DevyanaCT` | Record the CSS implementation explanation, actual manual verification results, tested deployment URL and SHA. |
 
 ## Decision record
 
@@ -79,6 +93,8 @@ Record only decisions that change scope, approach, ownership, or the next plan.
 | Accept existing Firestore automated evidence for the bounded local QA handoff. | The November 30 owner decision accepted the 18-case automated result without requiring duplicate manual terminal-error/Retry testing. Production-provider verification remains separate. | `prachi2061` / `DevyanaCT` | [Owner Decision #166](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166#issuecomment-7268808934) |
 | Treat independent documentation handoff as completed within its tested scope. | External reviewer `jn-oli` reported 22/22 manual PASS and 8/8 corrected-documentation retest PASS. | Team 4 / `jn-oli` | [Issue #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211), [Issue #214](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214) |
 | Keep final unconditional release approval pending. | Documentation completion and individual/local QA results do not replace a full team approval and final rehearsal record. | `prachi2061` / Team 4 | [Issue #177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177) |
+| Classify Issue #220 / PR #221 as bounded Week 15 UI/UX hardening. | Assistant and Suggest an Event are outside the current approved core demo path. The correction is limited to two CSS files and does not expand the frozen MVP scope. | `DevyanaCT` / Team 4 — confirmation pending | [Issue #220](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/220), [PR #221](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/221) |
+| Keep post-freeze supporting-feature corrections separate from candidate verification. | Later Dark Mode and Gemini support corrections do not establish new verification results for the November 18 frozen candidate. Any candidate change requires explicit approval and revision-specific retesting. | `prachi2061` / Team 4 | [Issue #220](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/220), [Issue #222](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/222), [PR #223](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/223) |
 
 ## Next week's bridge task
 
@@ -90,5 +106,8 @@ Record only decisions that change scope, approach, ownership, or the next plan.
 - Complete Week 14 evidence synchronization and individual contribution confirmations.
 - Record the explicit final team APPROVE or HOLD decision in Issue #177.
 - Carry only genuinely unresolved items into the next scheduled project milestone.
+- Reconcile the Contribution Receipt Audit with the Final Readiness Checklist.
+- Ensure every student links their individual roadmap-slice and area stewardship evidence.
+- Do not expand the final demo path without explicit team approval and candidate-specific retesting.
 
-**Week 14 Current Status:** IN PROGRESS — Documentation drafted and historical QA evidence available; final team rehearsal, release sign-off, and unconditional MVP approval not yet established.
+**Week 14 Current Status:** IN PROGRESS — Final demo documentation, historical QA evidence, independent handoff verification, and bounded UI/UX hardening are documented. Dark Mode PR #221 is merged with independent automated verification of 8/8 PASS. This correction does not establish a new runtime PASS for the November 18 frozen MVP candidate. Final candidate selection, contribution receipt reconciliation, full team rehearsal, and unconditional release approval remain pending.
