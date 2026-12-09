@@ -1,0 +1,50 @@
+
+> build
+> npm run build --workspace frontend/react-app --
+
+
+> campusvibes-react-shell@0.1.0 build
+> vite build
+
+[36mvite v6.4.6 [32mbuilding for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 3910 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mdist/[22m[32mindex.html                        [39m[1m[2m    1.11 kB[22m[1m[22m[2m Γöé gzip:   0.54 kB[22m
+[2mdist/[22m[32massets/worker-vW-h907G.js         [39m[1m[2m   41.18 kB[22m[1m[22m
+[2mdist/[22m[35massets/SharedFeed-6PH8J_e6.css    [39m[1m[2m    8.95 kB[22m[1m[22m[2m Γöé gzip:   2.12 kB[22m
+[2mdist/[22m[35massets/Suggestions-hbLO9otH.css   [39m[1m[2m   14.45 kB[22m[1m[22m[2m Γöé gzip:   3.42 kB[22m
+[2mdist/[22m[35massets/FeedEntry-BqfN1R9W.css     [39m[1m[2m   18.08 kB[22m[1m[22m[2m Γöé gzip:   4.28 kB[22m
+[2mdist/[22m[35massets/Profile-DSbgq13w.css       [39m[1m[2m   18.97 kB[22m[1m[22m[2m Γöé gzip:   4.45 kB[22m
+[2mdist/[22m[35massets/Assistant-BKYBhyow.css     [39m[1m[2m   24.32 kB[22m[1m[22m[2m Γöé gzip:   5.08 kB[22m
+[2mdist/[22m[35massets/index-Bc_QlRBV.css         [39m[1m[2m  133.67 kB[22m[1m[22m[2m Γöé gzip:  25.25 kB[22m
+[2mdist/[22m[36massets/chevron-right-DX_95ioF.js  [39m[1m[2m    0.34 kB[22m[1m[22m[2m Γöé gzip:   0.27 kB[22m
+[2mdist/[22m[36massets/send-CCYBa5l-.js           [39m[1m[2m    0.50 kB[22m[1m[22m[2m Γöé gzip:   0.36 kB[22m
+[2mdist/[22m[36massets/shield-check-DHcw4Kwc.js   [39m[1m[2m    0.53 kB[22m[1m[22m[2m Γöé gzip:   0.38 kB[22m
+[2mdist/[22m[36massets/trash-DDnB71Vc.js          [39m[1m[2m    1.26 kB[22m[1m[22m[2m Γöé gzip:   0.52 kB[22m
+[2mdist/[22m[36massets/map-pin-CaAJPvvk.js        [39m[1m[2m    1.39 kB[22m[1m[22m[2m Γöé gzip:   0.56 kB[22m
+[2mdist/[22m[36massets/pencil-BsjBpVkt.js         [39m[1m[2m    1.49 kB[22m[1m[22m[2m Γöé gzip:   0.62 kB[22m
+[2mdist/[22m[36massets/sparkles-CalpJU7J.js       [39m[1m[2m    1.52 kB[22m[1m[22m[2m Γöé gzip:   0.60 kB[22m
+[2mdist/[22m[36massets/Suggestions-mJU8ako_.js    [39m[1m[2m   25.10 kB[22m[1m[22m[2m Γöé gzip:   8.05 kB[22m
+[2mdist/[22m[36massets/Assistant-kAvgzC0r.js      [39m[1m[2m   28.66 kB[22m[1m[22m[2m Γöé gzip:   8.98 kB[22m
+[2mdist/[22m[36massets/FeedEntry-Sk7LP2tX.js      [39m[1m[2m   29.61 kB[22m[1m[22m[2m Γöé gzip:   9.39 kB[22m
+[2mdist/[22m[36massets/Profile-DEGWgO1O.js        [39m[1m[2m   29.76 kB[22m[1m[22m[2m Γöé gzip:   8.45 kB[22m
+[2mdist/[22m[36massets/SharedFeed-CCig8Zbg.js     [39m[1m[2m   30.81 kB[22m[1m[22m[2m Γöé gzip:  10.02 kB[22m
+[2mdist/[22m[36massets/index-DktbS432.js          [39m[1m[33m1,155.00 kB[39m[22m[2m Γöé gzip: 307.17 kB[22m
+npm.cmd : [33m
+At line:1 char:1
++ npm.cmd run build 2>&1 | Tee-Object -FilePath 
+"week14-security-build. ...
++ ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([33m:String) [], Remote 
+   Exception
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: 
+https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via 
+build.chunkSizeWarningLimit.[39m
+[32mΓ£ô built in 6.86s[39m
