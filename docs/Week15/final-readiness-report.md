@@ -10,7 +10,10 @@ Use this special report in Week 15. Link it in the team's Week 15 GitHub Issue.
 ## Team and links
 
 - **Team / project:** Team 4 — CampusVibes, Ulsan College Capstone Design.
-- **Demo or presentation link:** [CampusVibes Frozen Candidate](https://campusvibe-fnh5f79me-campus-vibe.vercel.app/) — selected presentation version still requires final confirmation. Updated PowerPoint prepared; final hosted presentation link not yet recorded.
+- **Demo or presentation link:** [CampusVibes Final Deployment](https://campusvibe-fnh5f79me-campus-vibe.vercel.app/) — CONFIRMED by Team 4 on December 12, 2026.
+- **Selected commit SHA:** `e5f1888aa4600ac2013d6bda34a55554ba68195f`
+- **Approved demo account:** `chandthakuridevyana@gmail.com`
+- **Live demo presenter:** `DevyanaCT`
 - **Repository / release link:** [CampusVibes GitHub Repository](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project) — frozen candidate `e5f1888aa4600ac2013d6bda34a55554ba68195f`.
 - **Final handoff guide link:** [Setup Guide](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/main/docs/Week13/Setup-guide.md), [Final Handoff Issue #177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177).
 - **Readiness checklist link:** [Final Readiness Checklist](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/8688ec6035474398cfa7a3e89526855175e87596/docs/Week15/Final%20Readiness%20Checklist.md).
@@ -22,7 +25,7 @@ Use this special report in Week 15. Link it in the team's Week 15 GitHub Issue.
 
 | Area | Ready? | Evidence or remaining action |
 |---|---|---|
-| Demo path | **No — final confirmation pending** | Core application testing has supporting evidence. Ujjal reported 9/9 manual PASS on December 9, including authentication, Dashboard, Discover, search/filter, Event Details, empty-search handling, session persistence, and logout. However, the exact tested runtime SHA was not verified, and a complete team rehearsal on the selected presentation build has not been recorded. [Core QA #138](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/138#issuecomment-7549518101) |
+| Demo path | **No — final rehearsal pending** | Team 4 confirmed the final deployment URL, commit SHA, and approved demo account on December 12. Previous core QA recorded 9/9 PASS by Ujjal. `DevyanaCT` is assigned to lead the final complete core-demo journey. Final exact-build rehearsal and results are still pending. [Core QA #138](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/138#issuecomment-7549518101) |
 | Presentation | **No — final rehearsal pending** | The Final Demo Script and PowerPoint presentation have been prepared. Speaking roles are proposed. A complete four-member rehearsal, actual duration, and final presentation-device confirmation are still needed. [Final Demo Script](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/main/docs/Week14/Final-Demo-Script.md) |
 | Setup and handoff | **No — final backup check pending** | README and Setup Guide have been reviewed. External reviewer `jn-oli` completed 22/22 original handoff checks and 8/8 documentation retests. Previous local setup and backup testing passed within recorded scopes. The exact final backup revision and presentation-device switch-over still require confirmation. [Handoff #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211), [Retest #214](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214) |
 | Codebase area map / support paths | **No — final sign-off pending** | The current ownership audit identifies implementation, UI/UX, QA, data, and build responsibilities. Final personal source explanations and named internal backup acceptance remain to be confirmed. [Ownership Audit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/main/docs/Week14/ai-use-and-code-ownership-audit.md) |
@@ -49,10 +52,10 @@ Use this special report in Week 15. Link it in the team's Week 15 GitHub Issue.
 
 ### Demo roles
 
-- **Ujjal (`ujjalpoudel75`):** Lead the live application demonstration, including login, Dashboard, Discover, search/filter, Event Details, refresh, and logout.
-- **Prachi (`prachi2061`):** Confirm deployment details, Firebase integration, approved demo scope, and the final release decision.
-- **Devyana (`DevyanaCT`):** Support final UI/UX and QA verification, prepare screenshots, explain testing evidence, and document accepted limitations.
-- **Tulasa (`tulseyy8848`):** Handle local setup, presentation-device support, and the backup environment.
+- **Devyana (`DevyanaCT`):** Lead the complete live demonstration: Login → Dashboard → Discover → Search/Filter → Event Details → Empty Search → Restore Listings → Refresh → Logout.
+- **Ujjal (`ujjalpoudel75`):** Support live-demo preparation, core QA review, troubleshooting, and regression checks.
+- **Prachi (`prachi2061`):** Confirm deployment details, Firebase integration, approved scope, and final release decision.
+- **Tulasa (`tulseyy8848`):** Manage local backup, build verification, presentation-device support, and fallback.
 
 ### Presentation roles
 
@@ -79,9 +82,11 @@ Use this special report in Week 15. Link it in the team's Week 15 GitHub Issue.
 
 | Action | Owner | Due before final gate | Status |
 |---|---|---|---|
-| Confirm final presentation URL and full deployed commit SHA | `prachi2061` | Before full team rehearsal | PENDING |
-| Run complete core demo journey on the selected build and record expected/actual results | `ujjalpoudel75` | Before final team rehearsal completion | PENDING — previous 9/9 QA evidence available |
-| Confirm Google Sign-In, session refresh, logout, and approved account fallback on presentation device | `ujjalpoudel75` / `prachi2061` | Before final demo | PENDING |
+| Confirm final presentation URL and full commit SHA | `prachi2061` / Team 4 | Before full team rehearsal | COMPLETE — December 12 |
+| Confirm approved demo account | `prachi2061` / Team 4 | Before full team rehearsal | COMPLETE |
+| Lead final complete core-demo verification and live demonstration | `DevyanaCT` | Before final team rehearsal | PENDING |
+| Support final demo regression review | `ujjalpoudel75` | Before final rehearsal | PENDING |
+| Verify approved-account login, session refresh, logout, and fallback on the presentation device | `DevyanaCT` / `prachi2061` | Before final demo | PENDING |
 | Verify local backup revision, startup, fallback path, and switch-over duration | `tulseyy8848` | Before final team rehearsal | PENDING |
 | Complete final UI/theme smoke checks and collect original screenshots of the selected build | `DevyanaCT` | Before final evidence submission | PENDING |
 | Confirm production Firestore limitations and accepted local QA scope | `prachi2061` / `DevyanaCT` | Before final approval | PENDING — local QA acceptance already documented |
@@ -111,7 +116,16 @@ Use this special report in Week 15. Link it in the team's Week 15 GitHub Issue.
 
 **Prepared for:** Team 4 — CampusVibes  
 **Reporting period:** Week 15  
-**Last evidence checkpoint reviewed:** December 9, 2026  
-**Report prepared:** December 12, 2026
+**Deployment confirmation:** December 12, 2026  
+**Last recorded release-decision checkpoint:** December 9, 2026  
+**Report updated:** December 12, 2026
 
-**Final note:** This report is a readiness assessment based on documented evidence. It does not claim a new test run, completed team rehearsal, or instructor approval.
+**Final Status:** PARTIALLY READY.
+
+**Completed:** Final deployment URL, selected commit SHA, and approved demo account confirmed by Team 4.
+
+**Assigned:** DevyanaCT will lead the final core-demo verification and live demonstration, supported by Ujjal.
+
+**Pending:** Complete team rehearsal, presentation-device verification, backup confirmation, security disposition, and final team APPROVE/HOLD decision in Issue #177.
+
+**Final note:** Deployment selection is complete, but unconditional MVP approval has not yet been recorded.
