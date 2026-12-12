@@ -117,6 +117,10 @@ If the live demo fails, we will show:
 
 - **Repository:** [CampusVibes — Team 4](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project)
 - **Frozen candidate deployment:** https://campusvibe-fnh5f79me-campus-vibe.vercel.app/
+- **Frozen candidate SHA for final rehearsal:** `e5f1888aa4600ac2013d6bda34a55554ba68195f`
+- **Candidate tag:** [`mvp-candidate-2026-11-18`](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/tree/mvp-candidate-2026-11-18)
+- **Revision-specific deployment binding:** [GitHub deployment #7861261466](https://api.github.com/repos/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/deployments/7861261466)
+- **Prachi coordinator selection:** Use this URL and full SHA for the final rehearsal unless the team records a different approved candidate. The presentation environment check and final team decision remain pending.
 - **Final Weekly Report:** [Week 13 Weekly Report](../Week13/Weekly-Report.md) — update with the Week 14–16 final report when available.
 - **Setup Guide:** [Week 13 Setup Guide](../Week13/Setup-guide.md)
 - **Handoff document:** [Final Handoff — Issue #177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177)
@@ -184,6 +188,8 @@ If the live demo fails, we will show:
 ## Final rehearsal checklist
 
 - [ ] Confirm the exact approved deployment and tested revision.
+- [x] Record the frozen candidate URL and full SHA for the final rehearsal: `e5f1888aa4600ac2013d6bda34a55554ba68195f` — https://campusvibe-fnh5f79me-campus-vibe.vercel.app/
+- [ ] Confirm that the presentation environment is running that exact revision.
 - [ ] Confirm the approved demo account and login fallback.
 - [ ] Verify the Dashboard, Discover, search/filter, details, empty-search recovery, refresh, and logout journey.
 - [ ] Verify the presentation laptop, browser, projector, and network.
