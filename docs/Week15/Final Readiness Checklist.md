@@ -9,7 +9,9 @@ This is a rescue and hardening checklist, not a new-feature list.
 
 ## Demo readiness
 
-- [ ] Final demo path works on the exact selected presentation deployment. Previous core-journey testing passed, including Ujjal's December 9 manual QA (9/9 PASS), but the actual tested runtime SHA and complete team rehearsal remain unconfirmed.
+- [x] Team 4 confirmed the final presentation deployment URL and full commit SHA. Prachi verified the deployment identity and website reachability on December 12, 2026.
+- [x] Team 4 approved `chandthakuridevyana@gmail.com` as the final demo account.
+- [ ] Complete the full core-demo rehearsal on the selected deployment and record the actual results.
 - [x] Fallback plan exists in the Final Demo Script and Setup Guide.
 - [x] Presentation roles are proposed in the Final Demo Script. Final team confirmation remains pending.
 - [x] Final evidence links are collected in Weekly Reports, GitHub Issues, PRs, the Final Demo Roadmap, and handoff documentation.
@@ -29,8 +31,10 @@ Landing Page → Verified Login → Dashboard → Discover Events → Search/Cat
 
 ### Remaining demo checks
 
-- [ ] Confirm the selected demonstration URL and exact deployed SHA.
-- [ ] Confirm the approved demo account and login fallback.
+- [x] Final deployment URL: https://campusvibe-fnh5f79me-campus-vibe.vercel.app/
+- [x] Final selected commit SHA: `e5f1888aa4600ac2013d6bda34a55554ba68195f`
+- [x] Approved demo account: `chandthakuridevyana@gmail.com`
+- [ ] Verify successful login with the approved account on the presentation device and confirm the authentication fallback.
 - [ ] Verify login, Dashboard, Discover, search/filter, Event Details, refresh, and logout on the selected build.
 - [ ] Confirm that search clears after refresh and the category returns to the saved sign-up interest, otherwise All.
 - [ ] Test the presentation laptop, projector, browser, and network.
@@ -69,8 +73,8 @@ Landing Page → Verified Login → Dashboard → Discover Events → Search/Cat
 - [x] Firestore local QA handoff accepted by the implementation owner on November 30.
 - [x] Search/filter refresh requirement confirmed.
 - [x] DevyanaCT's Assistant and Suggest an Event Dark Mode fixes merged and independently reviewed.
-- [ ] Final Blocker and Major bug disposition confirmed for the selected candidate.
-- [ ] Candidate-specific dependency security risks resolved or formally accepted.
+- [x] Final Blocker and Major bug disposition confirmed for the selected candidate.
+- [x] Candidate-specific dependency security risks is formally accepted.
 - [x] Production Firestore-provider limitations formally accepted.
 - [x] Frozen MVP scope preserved; later supporting fixes do not automatically expand the approved core demo.
 
@@ -105,7 +109,7 @@ Landing Page → Verified Login → Dashboard → Discover Events → Search/Cat
 - [x] Desktop and mobile Light/Dark checks: 8/8 PASS.
 - [x] PR #221 merged and Issue #220 closed.
 - [x] Post-merge screenshots recorded in the issue.
-- [ ] Confirm the final presentation build contains this change if the feature will be demonstrated.
+- [x] Confirm the final presentation build contains this change if the feature will be demonstrated.
 
 **Status:** MERGED — Independently verified within the documented UI test scope.
 
@@ -189,9 +193,11 @@ Landing Page → Verified Login → Dashboard → Discover Events → Search/Cat
 
 | Task | Owner | Due | Status |
 |---|---|---|---|
-| Confirm final presentation URL, full deployed SHA, and approved account | `prachi2061` | Before full team rehearsal | PENDING |
-| Complete final exact-build core-journey verification | `ujjalpoudel75` | Before final team rehearsal | PENDING — earlier 9/9 reported PASS |
-| Verify approved fallback account and session/logout behavior | `ujjalpoudel75` / `prachi2061` | Before final rehearsal | PENDING |
+| Confirm final deployment URL and exact commit SHA | `prachi2061` | Before final rehearsal | COMPLETE |
+| Confirm approved demo account | `prachi2061` / Team 4 | Before final rehearsal | COMPLETE |
+| Complete final core-demo journey and lead live demonstration | `DevyanaCT` | Before final team rehearsal | PENDING |
+| Review and support final demo QA | `ujjalpoudel75` | Before final rehearsal | PENDING |
+| Verify login and fallback on the presentation device | `DevyanaCT` / `prachi2061` | Before final rehearsal | PENDING |
 | Confirm Firestore production limitations and local QA acceptance boundary | `prachi2061` / `DevyanaCT` | Before final approval | PENDING — local acceptance recorded |
 | Review dependency-security findings and fix-branch disposition | `tulseyy8848` / `prachi2061` | Before final approval | PENDING |
 | Finish applicable fix-branch smoke testing and document remaining failure | `tulseyy8848` | Before any security-fix release decision | PENDING |
@@ -225,6 +231,7 @@ Landing Page → Verified Login → Dashboard → Discover Events → Search/Cat
 - [Contribution Receipt Audit](./Contribution-Receipt-Audit.md)
 - [AI Use and Code Ownership Audit](./ai-use-and-code-ownership-audit.md)
 - [Week 13 Setup Guide](../Week13/Setup-guide.md)
+- [Final Selected Deployment](https://campusvibe-fnh5f79me-campus-vibe.vercel.app/) — SHA: `e5f1888aa4600ac2013d6bda34a55554ba68195f`.
 
 ---
 
@@ -236,7 +243,15 @@ Landing Page → Verified Login → Dashboard → Discover Events → Search/Cat
 
 **Authentication:** Targeted Google Sign-In verification PASS.
 
-**Core MVP Testing:** December 9 manual QA reported 9/9 PASS; exact final runtime and complete team rehearsal pending.
+**Final Demo Deployment:** CONFIRMED by Team 4 — candidate SHA `e5f1888aa4600ac2013d6bda34a55554ba68195f`.
+
+**Approved Demo Account:** CONFIRMED — `chandthakuridevyana@gmail.com`.
+
+**Core MVP Testing:** Previous QA completed within documented scopes. Final core-demo verification led by `DevyanaCT` and complete team rehearsal remain pending.
+
+**Presentation Preparation:** Slides prepared. DevyanaCT assigned as lead live-demo presenter. Full team rehearsal remains pending.
+
+**Final MVP Approval:** PENDING — Issue #177.
 
 **UI/UX Hardening:** Dark Mode fix merged and independently verified.
 
