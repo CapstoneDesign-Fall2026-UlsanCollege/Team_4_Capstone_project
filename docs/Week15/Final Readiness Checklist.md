@@ -71,7 +71,7 @@ Landing Page → Verified Login → Dashboard → Discover Events → Search/Cat
 - [x] DevyanaCT's Assistant and Suggest an Event Dark Mode fixes merged and independently reviewed.
 - [ ] Final Blocker and Major bug disposition confirmed for the selected candidate.
 - [ ] Candidate-specific dependency security risks resolved or formally accepted.
-- [ ] Production Firestore-provider limitations formally accepted or separately verified.
+- [x] Production Firestore-provider limitations formally accepted.
 - [x] Frozen MVP scope preserved; later supporting fixes do not automatically expand the approved core demo.
 
 ### Verified progress
