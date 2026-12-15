@@ -2,49 +2,116 @@
 
 **Team:** Team 4 — CampusVibes  
 **Week:** 14–15 — Final Demo Readiness and Hardening  
-**Date:** December 12, 2026  
-**Status:** PARTIALLY READY — Core QA, documentation, and scoped handoff completed; final selected-build rehearsal, security disposition, and team approval pending.
+**Date:** December 15, 2026  
+**Status:** PARTIALLY READY — Individual core-demo QA complete; final deployment reconfirmation, team rehearsal, backup verification, risk disposition, and approval pending.
 
-This is a rescue and hardening checklist, not a new-feature list.
+This is a final verification and hardening checklist, not a new-feature list.
 
-## Demo readiness
+## 1. Demo Readiness
 
-- [x] Team 4 confirmed the final presentation deployment URL and full commit SHA. Prachi verified the deployment identity and website reachability on December 12, 2026.
-- [x] Team 4 approved `chandthakuridevyana@gmail.com` as the final demo account.
-- [ ] Complete the full core-demo rehearsal on the selected deployment and record the actual results.
-- [x] Fallback plan exists in the Final Demo Script and Setup Guide.
-- [x] Presentation roles are proposed in the Final Demo Script. Final team confirmation remains pending.
-- [x] Final evidence links are collected in Weekly Reports, GitHub Issues, PRs, the Final Demo Roadmap, and handoff documentation.
-- [x] Current codebase area map identifies implementation, QA, build, and documentation responsibilities, including support paths. Final personal stewardship and backup confirmations remain pending.
-- [x] The final presentation slides have been prepared with CampusVibes feature screenshots.
-- [ ] Complete one full four-member rehearsal and record the actual results.
-- [ ] Confirm the exact final demonstration deployment and commit SHA.
-- [ ] Verify the presentation device and backup against the selected revision.
+- [x] Team 4 previously selected a presentation deployment and full commit SHA on December 12, 2026.
+- [x] Approved demo account: `chandthakuridevyana@gmail.com`.
+- [x] DevyanaCT completed 11/11 individual core-demo checks on the previously selected deployment.
+- [x] Login, session refresh, and logout tested successfully on the actual presentation laptop.
+- [x] Light/Dark Mode switching verified as supporting UI testing.
+- [x] Original core-demo screenshots collected.
+- [x] Fallback plan documented in the Final Demo Script and Setup Guide.
+- [x] Final presentation slides prepared.
+- [x] Existing QA, documentation, and contribution evidence recorded.
+- [x] Codebase area map and responsibilities documented.
+- [ ] Reconfirm the final presentation deployment and exact deployed SHA.
+- [ ] Complete the full four-member presentation rehearsal.
+- [ ] Verify the final backup revision and switch-over.
+- [ ] Record actual rehearsal duration, browser version, and results.
+- [ ] Confirm final speaking roles.
+- [ ] Obtain final team release approval.
 
-### Demo path
+### Deployment Status
 
-**Frozen MVP core journey:**
+**Previously confirmed deployment:**
 
-Landing Page → Verified Login → Dashboard → Discover Events → Search/Category Filter → Event Details → Empty Search → Restore Listings → Session Refresh → Logout.
+https://campusvibe-fnh5f79me-campus-vibe.vercel.app/
 
-**Optional supporting features:** RSVP, Trip Planner, Campus Vibe-Feed, Profile, Assistant, and Theme Toggle may be demonstrated only when their functionality is verified on the selected presentation build.
+**Previously selected SHA:**
 
-### Remaining demo checks
+`e5f1888aa4600ac2013d6bda34a55554ba68195f`
 
-- [x] Final deployment URL: https://campusvibe-fnh5f79me-campus-vibe.vercel.app/
-- [x] Final selected commit SHA: `e5f1888aa4600ac2013d6bda34a55554ba68195f`
-- [x] Approved demo account: `chandthakuridevyana@gmail.com`
-- [ ] Verify successful login with the approved account on the presentation device and confirm the authentication fallback.
-- [ ] Verify login, Dashboard, Discover, search/filter, Event Details, refresh, and logout on the selected build.
-- [ ] Confirm that search clears after refresh and the category returns to the saved sign-up interest, otherwise All.
-- [ ] Test the presentation laptop, projector, browser, and network.
-- [ ] Confirm the backup revision and permitted fallback behavior.
-- [ ] Record the complete rehearsal's date, participants, browser version, actual duration, screenshots, and outcome.
-- [ ] Confirm speaking roles with all four members.
+**GitHub README deployment:**
 
-### Latest core QA evidence
+https://campusvibe-theta.vercel.app/
 
-**Tester:** `ujjalpoudel75`  
+**Final presentation URL:** PENDING TEAM RECONFIRMATION
+
+**Updated deployment SHA:** NOT VERIFIED
+
+The GitHub README deployment displays updated features that are not available on the previously selected deployment.
+
+The team must decide whether to retain the frozen candidate or approve the updated deployment.
+
+If the updated deployment is selected, its exact revision must be verified and the required core-demo journey must be retested on that deployment.
+
+The existing 11/11 PASS evidence applies to the previously tested deployment only.
+
+## 2. Core Demo Journey
+
+**Required MVP core path:**
+
+Landing Page → Verified Login → Dashboard → Discover Events → Event Search → Category Filter → Event Details → Empty Search → Restore Listings → Session Refresh → Logout.
+
+### Week 15 — DevyanaCT Individual QA
+
+**Tester:** @DevyanaCT  
+**Role:** Live Demo Lead / UI & QA  
+**Result:** 11/11 PASS  
+**Tested URL:** https://campusvibe-fnh5f79me-campus-vibe.vercel.app/  
+**Device:** Actual presentation laptop  
+**Browser / Version:** PENDING RECORD  
+**Actual runtime SHA:** NOT INDEPENDENTLY VERIFIED  
+**Evidence:** Original screenshots collected; Issue #228.
+
+- [x] Landing Page — PASS
+- [x] Login — PASS
+- [x] Dashboard — PASS
+- [x] Discover Events — PASS
+- [x] Event Search — PASS
+- [x] Category Filtering — PASS
+- [x] Event Details — PASS
+- [x] Empty Search — PASS
+- [x] Restore Event Listings — PASS
+- [x] Session Refresh — PASS
+- [x] Logout — PASS
+
+**Individual Core-Demo Result: 11 PASS, 0 reported FAIL.**
+
+All required individual core-demo steps were completed successfully on the previously selected deployment.
+
+### Supporting UI Verification
+
+- [x] Light Mode verified.
+- [x] Dark Mode switching verified.
+- [x] Theme switching tested on the actual presentation laptop.
+- [x] Dark-mode evidence collected.
+
+**Note:** Theme Toggle is an optional supporting feature and is not required for the frozen core-demo journey.
+
+### Remaining Demo Checks
+
+- [x] Complete individual core-demo verification.
+- [x] Verify login, session refresh, and logout on the presentation laptop.
+- [x] Collect original core-demo screenshots.
+- [x] Verify Light/Dark Mode switching as supporting QA.
+- [ ] Record actual browser version and complete screenshot evidence links.
+- [ ] Confirm the approved final deployment and runtime revision.
+- [ ] Repeat the core-demo journey if the team selects the updated deployment.
+- [ ] Confirm search/category state after refresh if required by the agreed demo acceptance criteria.
+- [ ] Test projector and presentation network connection.
+- [ ] Verify backup startup and switch-over.
+- [ ] Complete full four-member rehearsal.
+- [ ] Record actual rehearsal date, participants, duration, and outcome.
+
+### Previous Core QA Evidence
+
+**Tester:** @ujjalpoudel75  
 **Date:** December 9, 2026
 
 - Google Sign-In — PASS
@@ -59,221 +126,237 @@ Landing Page → Verified Login → Dashboard → Discover Events → Search/Cat
 
 **Result:** 9 PASS, 0 reported FAIL.
 
-**Limitation:** The actual tested URL, deployed runtime SHA, browser version, and screenshot record were not fully established in the December 9 report. The result therefore does not replace the final exact-build team rehearsal.
+**Limitation:** The previous report did not independently establish the tested runtime SHA, complete browser details, or final team rehearsal.
 
-**Evidence:** [Week 14 Core QA — Issue #138](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/138#issuecomment-7549518101)
+**Evidence:** [Core QA Issue #138](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/138)
 
 ---
 
-## Project readiness
+## 3. Project Readiness
 
-- [x] README and Setup Guide updated and independently reviewed.
-- [x] Final handoff documentation updated with existing QA results and known limitations.
-- [x] Previously reported Google authentication failure resolved within targeted retest scope.
-- [x] Firestore local QA handoff accepted by the implementation owner on November 30.
-- [x] Search/filter refresh requirement confirmed.
-- [x] DevyanaCT's Assistant and Suggest an Event Dark Mode fixes merged and independently reviewed.
-- [x] Final Blocker and Major bug disposition confirmed for the selected candidate.
-- [x] Candidate-specific dependency security risks is formally accepted.
-- [x] Production Firestore-provider limitations formally accepted.
-- [x] Frozen MVP scope preserved; later supporting fixes do not automatically expand the approved core demo.
+- [x] README and Setup Guide prepared and independently reviewed.
+- [x] Final handoff documentation updated.
+- [x] Previous Google authentication failure resolved within targeted retest scope.
+- [x] Firestore local QA handoff accepted.
+- [x] Search/filter checks completed within recorded QA scope.
+- [x] DevyanaCT's Assistant and Suggest Dark Mode fixes merged and independently reviewed.
+- [x] Individual core-demo QA completed — 11/11 PASS.
+- [x] Presentation-laptop login, refresh, and logout verified.
+- [x] Supporting Light/Dark Mode switching verified.
+- [x] Frozen MVP core scope documented.
+- [ ] Confirm the final presentation revision.
+- [ ] Reconcile dependency-security risk acceptance.
+- [ ] Reconcile production Firestore-provider limitation acceptance.
+- [ ] Record the final Blocker/Major issue disposition for the approved build.
+- [ ] Obtain the final team approval decision.
 
-### Verified progress
+### Verified Progress
 
-| Verification area | Result | Responsible member |
+| Verification Area | Result | Responsible Member |
 |---|---|---|
-| Google Sign-In | 6 primary PASS + 6 independent PASS | Ujjal / Tulasa |
-| Core journey — December 9 | 9/9 reported PASS | Ujjal |
+| Week 15 individual core demo | 11/11 PASS | DevyanaCT |
+| Presentation laptop login / refresh / logout | PASS | DevyanaCT |
+| Supporting Light/Dark Mode switching | PASS | DevyanaCT |
+| Google Sign-In targeted retests | 6 primary PASS + 6 independent PASS | Ujjal / Tulasa |
+| Week 14 core QA | 9/9 reported PASS | Ujjal |
 | Firestore local automation | 18/18 PASS | DevyanaCT |
-| Firestore manual permission-denied UI | PASS | DevyanaCT |
+| Firestore permission-denied UI | PASS | DevyanaCT |
 | Search and category filtering | PASS | DevyanaCT / Core QA |
 | RSVP manual QA | 12/12 PASS | DevyanaCT |
 | Event Trip Planner | PASS within documented limitations | DevyanaCT |
-| Independent CampusVibes handoff | 22/22 PASS | External reviewer `jn-oli` |
-| Documentation retest | 8/8 PASS | External reviewer `jn-oli` |
+| Independent CampusVibes handoff | 22/22 PASS | Externa-Reviewer jn-oli |
+| Documentation retest | 8/8 PASS | Externa-Reviewer jn-oli |
 | Assistant/Suggest Dark Mode | 8/8 independent browser checks PASS | DevyanaCT / Prachi |
-| Frozen-candidate Playwright smoke tests | 118 PASS, 0 FAIL | Tulasa |
-| Gemini supporting-feature repair | 3/3 real production requests PASS | Prachi |
+| Frozen-candidate smoke tests | 118 PASS, 0 FAIL | Tulasa |
+| Gemini supporting-feature repair | 3/3 production requests PASS | Prachi |
 
-**Note:** These are separate test scopes and revisions. Their results must not be combined into one overall application pass rate.
+**Evidence boundary:** These tests were completed under different scopes and revisions. They must not be combined into a single overall application pass rate or treated as a full-team rehearsal.
 
-### Week 14–15 hardening updates
+---
 
-**1. Dark Mode UI correction — DevyanaCT**
+## 4. Week 14–15 Hardening Updates
 
-- [x] Identified poor visibility and contrast on the Assistant and Suggest an Event pages.
+### 4.1 Dark Mode UI Correction — DevyanaCT
+
+- [x] Identified visibility and contrast problems on Assistant and Suggest an Event pages.
 - [x] Updated `frontend/react-app/src/assistant.css`.
 - [x] Updated `frontend/react-app/src/suggestions.css`.
-- [x] Added 124 lines of targeted CSS changes without unrelated application-logic changes.
-- [x] Independent review completed by `prachi2061`.
-- [x] Desktop and mobile Light/Dark checks: 8/8 PASS.
-- [x] PR #221 merged and Issue #220 closed.
-- [x] Post-merge screenshots recorded in the issue.
-- [x] Confirm the final presentation build contains this change if the feature will be demonstrated.
+- [x] Added 124 lines of targeted CSS changes.
+- [x] Independent review completed by @prachi2061.
+- [x] Desktop/mobile Light/Dark checks: 8/8 PASS.
+- [x] PR #221 merged.
+- [x] Issue #220 closed.
+- [x] Post-merge evidence recorded.
+- [x] Supporting Light/Dark Mode switching verified on the presentation laptop.
+- [x] Confirm the approved final deployment contains the merged correction if demonstrating Assistant or Suggest.
 
-**Status:** MERGED — Independently verified within the documented UI test scope.
+**Status:** MERGED — Independently verified within the documented UI testing scope.
 
-**Evidence:** [Dark Mode Issue #220](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/220), [PR #221](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/221)
+**Evidence:**
+- [Dark Mode Issue #220](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/220)
+- [Dark Mode PR #221](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/221)
 
-**2. Dependency security and build — Tulasa**
+### 4.2 Dependency Security and Build — Tulasa
 
-- [x] Frozen MVP candidate production build completed successfully.
-- [x] Frozen-candidate Playwright smoke tests: 118 PASS, 0 FAIL.
-- [x] Candidate dependency audit identified 4 vulnerabilities (3 high, 1 critical) in the recorded Week 14 check.
-- [x] Prepared a separate dependency-security fix branch.
-- [x] Updated dependencies and confirmed 0 vulnerabilities in the separate fix-branch audit.
-- [x] Updated production build passed.
-- [ ] Resolve the remaining independent-scrolling smoke-test failure on the fix branch and obtain a clean final full-suite result.
-- [ ] Confirm the security-fix branch's final review and release disposition.
-- [ ] Confirm whether the selected demonstration build contains the dependency changes.
+- [x] Frozen candidate production build completed.
+- [x] Frozen-candidate Playwright smoke suite: 118 PASS, 0 FAIL.
+- [x] Dependency audit identified 4 vulnerabilities: 3 high and 1 critical.
+- [x] Separate security-fix branch prepared.
+- [x] Fix-branch dependency audit reported 0 vulnerabilities.
+- [x] Updated fix-branch production build passed.
+- [ ] Resolve or explicitly disposition the remaining scrolling-test failure.
+- [ ] Confirm final fix-branch review.
+- [ ] Confirm whether dependency changes are included in the selected presentation build.
+- [ ] Record the team's actual security-risk acceptance or release decision.
 
-**Important:** The fix branch's zero-vulnerability result does not mean the original frozen candidate was fixed. The latest reported 156-test run on the fix branch included 155 PASS and 1 FAIL after an earlier full PASS run.
+**Important:** The separate fix branch reported 155 PASS and 1 FAIL in its latest documented 156-test run. Its zero-vulnerability audit does not establish that the original frozen candidate has been fixed.
 
-**Evidence:** [Security Fix Commit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/commit/77f21c7), [Security Fix Branch](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/tree/fix/week14-dependency-vulnerabilities)
+**Evidence:**
+- [Security Fix Commit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/commit/77f21c7)
+- [Security Fix Branch](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/tree/fix/week14-dependency-vulnerabilities)
 
-**3. Gemini reliability improvement — Prachi**
+### 4.3 Gemini Reliability Improvement — Prachi
 
 - [x] Gemini reliability issue investigated.
 - [x] Supporting repair merged through PR #223.
-- [x] December 7 production verification: 3/3 real Gemini requests PASS.
+- [x] December 7 production verification: 3/3 requests PASS.
 - [x] Related Issue #222 closed.
-- [ ] Confirm applicability to the final presentation revision if demonstrating Gemini.
-- [ ] Preserve the distinction between this supporting release and the frozen MVP candidate.
+- [x] Confirm whether the approved final presentation build contains the repair if Gemini is demonstrated.
 
-**Status:** Supporting-feature repair verified in its documented production deployment; not a replacement for full core-MVP approval.
+**Status:** Supporting-feature repair verified in its documented production scope. Not a substitute for frozen core-MVP approval.
 
-**Evidence:** [Gemini PR #223](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/223), [Issue #222](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/222)
+**Evidence:**
+- [Gemini PR #223](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/223)
+- [Gemini Issue #222](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/222)
 
-### Known limitations
+### 4.4 Known Limitations
 
 - Manual Firestore terminal-error callback — NOT RUN.
 - Actual manual Firestore Retry-button activation — NOT RUN.
-- Existing local automation was accepted for bounded handoff; production-provider failure recovery was not independently established.
-- Google Maps route availability depends on location and external provider support.
-- Some supporting-feature results belong to post-freeze releases, not the frozen November 18 candidate.
-- Candidate-specific dependency-security disposition remains pending.
-- Final presentation-device/backup revision confirmation remains pending.
-- Complete team rehearsal has not yet been recorded.
+- Local Firestore QA was accepted for bounded handoff; production recovery was not independently established.
+- Google Maps route availability depends on location and provider support.
+- Supporting-feature fixes may not exist in the previously frozen candidate.
+- Dependency-security disposition remains pending.
+- Updated deployment SHA remains unverified.
+- Final backup switch-over remains pending.
+- Full team rehearsal remains pending.
 - Unconditional MVP approval remains pending in Issue #177.
 
 ---
 
-## Contribution readiness
+## 5. Contribution Readiness
 
-- [x] Every student has existing contribution evidence in GitHub Issues, PRs, commits, Weekly Reports, or handoff records.
-- [x] Important PRs and Issues are linked.
-- [x] AI-use disclosures are included in the AI Use and Code Ownership Audit.
-- [x] Independent reviewer `jn-oli` completed CampusVibes documentation and live application checks.
-- [x] DevyanaCT completed an independent Team 5 Smart Study Companion review.
-- [x] Week 14 contribution audit includes the team's recent testing and hardening work.
+- [x] Existing contribution evidence recorded for all four students.
+- [x] Important PRs and Issues linked.
+- [x] AI-use disclosures recorded in the ownership audit.
+- [x] Independent reviewer jn-oli completed CampusVibes handoff checks.
+- [x] DevyanaCT completed an independent Team 5 review.
+- [x] Week 14 contribution audit records testing and hardening work.
+- [x] DevyanaCT completed Week 15 individual core-demo QA — 11/11 PASS.
 - [ ] Each student confirms their final Week 14–16 contribution entry.
-- [ ] Each student confirms their code/source explanation and assigned stewardship.
-- [ ] Final internal backup and support responsibilities are confirmed.
+- [ ] Each student confirms their code/source explanation.
+- [ ] Final backup and support responsibilities confirmed.
 
-### Individual contribution evidence
+### Individual Contribution Evidence
 
 | Student | Contribution / Evidence |
 |---|---|
-| `prachi2061` | Authentication and provider integration, frozen MVP coordination, Firebase handoff decisions, Gemini reliability repair, DevyanaCT's Dark Mode PR review, and release coordination. [Issue #177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177), [PR #223](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/223), [Week 14 Receipt](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/main/docs/Week14/evidence/prachi2061/week14-contribution-receipt.md) |
-| `ujjalpoudel75` | Core application regression testing, Google authentication verification, 9/9 Week 14 manual QA, previous presentation-device checks, individual rehearsal, and backup switch-over. [Issue #138](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/138#issuecomment-7549518101), [Issue #167](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/167) |
-| `DevyanaCT` | Theme and UI/UX implementation, Firestore automation (18 PASS), manual permission-denied QA, search/filter, RSVP (12 PASS), Trip Planner QA, Setup Guide, independent handoff coordination, and Team 5 cross-team review (18 PASS, 28 screenshots). Fixed Assistant/Suggest Dark Mode and obtained 8/8 independent verification. [Firestore #166](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166), [Handoff #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211), [Dark Mode PR #221](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/221), [Team 5 Review #118](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/118) |
-| `tulseyy8848` | Local development setup, candidate production build, 118-case smoke testing, independent authentication retest, dependency-security audit, security-fix branch, and backup verification. [Setup #118](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/118), [Security Fix Commit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/commit/77f21c7) |
+| `prachi2061` | Authentication, Firebase integration, release coordination, Gemini repair, Dark Mode PR review, and final deployment decision. [Issue #177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177) |
+| `ujjalpoudel75` | Core regression QA, authentication verification, Week 14 9/9 manual QA, troubleshooting, and final demo QA support. [Issue #138](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/138) |
+| `DevyanaCT` | UI/UX and theme implementation, Firestore QA (18/18 PASS), RSVP QA (12/12 PASS), Trip Planner QA, Setup Guide, independent handoff, Team 5 review, Dark Mode fix, and Week 15 individual core-demo QA (11/11 PASS). Verified login, refresh, logout, and Light/Dark Mode switching on the presentation laptop. Assigned live-demo lead. [Issue #228](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/228) |
+| `tulseyy8848` | Local setup, production build, 118-case smoke suite, independent authentication testing, dependency audit, security-fix branch, and backup preparation. [Setup Issue #118](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/118) |
 
-### Contribution evidence status
-
-**Existing receipts:** Documented for all four members.
-
-**Final ownership and Week 14–16 sign-off:** PENDING until confirmed by the individual students.
-
-**Evidence:** [Contribution Receipt Audit](./Contribution-Receipt-Audit.md), [Code Ownership Audit](./ai-use-and-code-ownership-audit.md)
+**Final ownership and Week 14–16 sign-off:** PENDING until each member confirms.
 
 ---
 
-## Last hardening tasks
+## 6. Last Hardening Tasks
 
-| Task | Owner | Due | Status |
-|---|---|---|---|
-| Confirm final deployment URL and exact commit SHA | `prachi2061` | Before final rehearsal | COMPLETE |
-| Confirm approved demo account | `prachi2061` / Team 4 | Before final rehearsal | COMPLETE |
-| Complete final core-demo journey and lead live demonstration | `DevyanaCT` | Before final team rehearsal | PENDING |
-| Review and support final demo QA | `ujjalpoudel75` | Before final rehearsal | PENDING |
-| Verify login and fallback on the presentation device | `DevyanaCT` / `prachi2061` | Before final rehearsal | PENDING |
-| Confirm Firestore production limitations and local QA acceptance boundary | `prachi2061` / `DevyanaCT` | Before final approval | PENDING — local acceptance recorded |
-| Review dependency-security findings and fix-branch disposition | `tulseyy8848` / `prachi2061` | Before final approval | PENDING |
-| Finish applicable fix-branch smoke testing and document remaining failure | `tulseyy8848` | Before any security-fix release decision | PENDING |
-| Verify the selected build's UI/theme and capture original screenshots | `DevyanaCT` | Before final evidence submission | PENDING |
-| Confirm QA documentation and final evidence links | `DevyanaCT` | Before final submission | PENDING |
-| Verify local backup revision and presentation-device setup | `tulseyy8848` / `ujjalpoudel75` | Before final rehearsal | PENDING |
-| Confirm each member's contribution and area ownership | All team members | Before final submission | PENDING |
-| Confirm final presentation roles | All team members | Before rehearsal | PENDING |
-| Complete full team rehearsal and record actual duration | All team members | Before final demonstration | PENDING |
-| Link final rehearsal, readiness report, and slide deck in the Week 15 Issue | Team 4 | Before Week 15 submission | PENDING |
-| Record actual team APPROVE or HOLD decision in Issue #177 | `prachi2061` / Team 4 | Before final release approval | PENDING |
+| Task | Owner | Status |
+|---|---|---|
+| Confirm previously selected deployment URL and SHA | Prachi / Team 4 | COMPLETE — December 12 |
+| Reconfirm final presentation URL and exact deployed revision | Prachi / Team 4 | PENDING |
+| Confirm approved demo account | Prachi / Team 4 | COMPLETE |
+| Complete individual core-demo journey | DevyanaCT | COMPLETE — 11/11 PASS |
+| Verify login, refresh, logout on presentation laptop | DevyanaCT | COMPLETE |
+| Verify supporting Light/Dark Mode switching | DevyanaCT | COMPLETE |
+| Collect original core-demo screenshots | DevyanaCT | COMPLETE — Collected |
+| Record browser version and screenshot evidence links | DevyanaCT | PENDING RECORD |
+| Repeat core-demo QA if a different URL is approved | DevyanaCT | CONDITIONAL |
+| Support final demo QA | Ujjal | PENDING |
+| Confirm Firestore production limitations | Prachi / DevyanaCT | DOCUMENTED |
+| Review dependency-security findings | Tulasa / Prachi | PENDING |
+| Complete applicable security-fix verification | Tulasa | PENDING |
+| Verify local backup revision and startup | Tulasa | PENDING |
+| Test backup switch-over and record duration | Tulasa | NOT RUN |
+| Confirm final code ownership | All four members | PENDING |
+| Confirm final speaking roles | All four members | PENDING |
+| Complete full four-member rehearsal | All four members | PENDING |
+| Record rehearsal duration and results | All four members | PENDING |
+| Link final slides, report, and rehearsal evidence | Team 4 | PENDING |
+| Record final APPROVE / CONDITIONAL APPROVE / HOLD | Prachi / Team 4 | PENDING — Issue #177 |
 
 ---
 
-## Important Evidence Links
+## 7. Important Evidence Links
 
 - [CampusVibes Repository](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project)
-- [Final MVP Handoff — Issue #177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177)
-- [Week 14 Core QA — Issue #138](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/138#issuecomment-7549518101)
+- [Final MVP Decision — Issue #177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177)
+- [Final Team Rehearsal — Issue #228](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/228)
+- [Core QA — Issue #138](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/138)
 - [Firestore QA — Issue #166](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166)
-- [Firestore Owner Decision](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166#issuecomment-7268808934)
 - [Google Authentication — Issue #167](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/167)
 - [RSVP QA — Issue #193](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/193)
 - [Trip Planner QA — Issue #197](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/197)
 - [Independent Handoff — Issue #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211)
 - [Documentation Retest — Issue #214](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214)
-- [Dark Mode Issue #220](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/220)
+- [Dark Mode — Issue #220](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/220)
 - [Dark Mode PR #221](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/221)
 - [Gemini Repair PR #223](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/223)
-- [Final Demo Script](./Final-Demo-Script.md)
-- [Contribution Receipt Audit](./Contribution-Receipt-Audit.md)
-- [AI Use and Code Ownership Audit](./ai-use-and-code-ownership-audit.md)
-- [Week 13 Setup Guide](../Week13/Setup-guide.md)
-- [Final Selected Deployment](https://campusvibe-fnh5f79me-campus-vibe.vercel.app/) — SHA: `e5f1888aa4600ac2013d6bda34a55554ba68195f`.
+- [Previously Selected Deployment](https://campusvibe-fnh5f79me-campus-vibe.vercel.app/)
+- [GitHub README Deployment](https://campusvibe-theta.vercel.app/)
 
 ---
 
-## Final Status
+## 8. Final Status
 
-**Documentation:** COMPLETED within independent handoff scope.
+**Documentation:** COMPLETE within independent handoff scope.
 
-**Firestore Local QA:** COMPLETED and accepted within documented local scope.
+**Firestore Local QA:** COMPLETE within documented local scope.
 
-**Authentication:** Targeted Google Sign-In verification PASS.
+**Authentication:** Targeted retests PASS.
 
-**Final Demo Deployment:** CONFIRMED by Team 4 — candidate SHA `e5f1888aa4600ac2013d6bda34a55554ba68195f`.
+**Individual Core-Demo QA:** COMPLETE — 11/11 PASS by DevyanaCT.
 
-**Approved Demo Account:** CONFIRMED — `chandthakuridevyana@gmail.com`.
+**Presentation Laptop Core Checks:** COMPLETE — Login, refresh, and logout PASS on the tested deployment.
 
-**Core MVP Testing:** Previous QA completed within documented scopes. Final core-demo verification led by `DevyanaCT` and complete team rehearsal remain pending.
+**Supporting UI/Theme Verification:** COMPLETE — Light/Dark Mode switching PASS.
 
-**Presentation Preparation:** Slides prepared. DevyanaCT assigned as lead live-demo presenter. Full team rehearsal remains pending.
+**Final Presentation Deployment:** PENDING RECONFIRMATION due to different features between the two deployment URLs.
+
+**Full Four-Member Rehearsal:** PENDING.
+
+**Backup Readiness:** Final switch-over NOT RUN.
+
+**Build and Security:** Frozen-candidate smoke tests passed; candidate dependency findings and separate fix-branch disposition remain unresolved.
 
 **Final MVP Approval:** PENDING — Issue #177.
 
-**UI/UX Hardening:** Dark Mode fix merged and independently verified.
-
-**Build and Security:** Frozen candidate build and 118-case smoke suite passed; original candidate dependency findings and separate fix-branch verification remain unresolved for final release.
-
-**Presentation Preparation:** Slides and Final Demo Script prepared; speaking-role confirmation and full team rehearsal pending.
-
-**Backup Readiness:** Previous verification recorded; final device, revision, and switch-over confirmation pending.
-
-**Final MVP Approval:** PENDING — Issue #177 remains open.
-
 ### Conclusion
 
-CampusVibes has substantial implemented functionality, documented QA results, independent testing, successful handoff evidence, and completed UI/UX improvements.
+CampusVibes has completed its Week 15 individual core-demo QA with 11/11 PASS by DevyanaCT on the previously selected deployment.
 
-The remaining work focuses on verifying the exact selected demonstration build, confirming backup readiness, reconciling dependency-security and production-provider limitations, completing a full team rehearsal, and recording the final release decision.
+The actual presentation laptop has been used for login, session refresh, logout, and supporting theme-switching checks.
 
-**Overall Readiness: PARTIALLY READY — Final approval not yet established.**
+The team must now confirm whether to retain the previously selected frozen deployment or approve the updated GitHub README deployment. If the deployment changes, the new revision and core-demo journey must be verified.
 
-**Final Reminder:** Do not introduce unnecessary new features into the frozen MVP or present historical testing, local automation, supporting-branch repairs, or enhanced presentation images as proof of unperformed final production tests.
+The remaining requirements are the full four-member rehearsal, backup switch-over, final security and production limitation decisions, and recorded team approval.
+
+**Overall Readiness: PARTIALLY READY — FINAL APPROVAL PENDING.**
+
+**Final Reminder:** Do not present individual QA, historical testing, supporting-branch repairs, or unverified deployment changes as proof of completed full-team rehearsal or unconditional release approval.
 
 ---
 
-**Last GitHub release-decision checkpoint reviewed:** December 9, 2026.  
-**Checklist updated:** December 12, 2026.
+**Checklist Updated:** December 15, 2026  
+**Final Team Decision:** PENDING
