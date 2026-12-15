@@ -25,7 +25,7 @@ Use this special report in Week 15. Link it in the team's Week 15 GitHub Issue.
 
 | Area | Ready? | Evidence or remaining action |
 |---|---|---|
-| Demo path | **No — final rehearsal pending** | Team 4 confirmed the final deployment URL, commit SHA, and approved demo account on December 12. Previous core QA recorded 9/9 PASS by Ujjal. `DevyanaCT` is assigned to lead the final complete core-demo journey. Final exact-build rehearsal and results are still pending. [Core QA #138](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/138#issuecomment-7549518101) |
+| Demo path | **Individual QA COMPLETE — Team rehearsal pending** | @DevyanaCT completed 11/11 core-demo checks, including Login, Dashboard, Discover, Search, Category Filtering, Event Details, Empty Search, Restore Listings, Session Refresh, and Logout. Original screenshot evidence was collected. The selected deployment is confirmed, but independent runtime SHA verification and the complete four-member rehearsal remain separate. [Issue #228](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/228) |
 | Presentation | **No — final rehearsal pending** | The Final Demo Script and PowerPoint presentation have been prepared. Speaking roles are proposed. A complete four-member rehearsal, actual duration, and final presentation-device confirmation are still needed. [Final Demo Script](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/main/docs/Week14/Final-Demo-Script.md) |
 | Setup and handoff | **No — final backup check pending** | README and Setup Guide have been reviewed. External reviewer `jn-oli` completed 22/22 original handoff checks and 8/8 documentation retests. Previous local setup and backup testing passed within recorded scopes. The exact final backup revision and presentation-device switch-over still require confirmation. [Handoff #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211), [Retest #214](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214) |
 | Codebase area map / support paths | **No — final sign-off pending** | The current ownership audit identifies implementation, UI/UX, QA, data, and build responsibilities. Final personal source explanations and named internal backup acceptance remain to be confirmed. [Ownership Audit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/main/docs/Week14/ai-use-and-code-ownership-audit.md) |
@@ -45,15 +45,15 @@ Use this special report in Week 15. Link it in the team's Week 15 GitHub Issue.
 | Dark-mode UI correction | 8/8 independent browser checks PASS; merged | [Issue #220](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/220), [PR #221](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/pull/221) |
 | Week 14 core manual QA | 9/9 reported PASS; runtime SHA not independently verified | [Core QA #138](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/138#issuecomment-7549518101) |
 | Frozen-candidate smoke testing | 118 PASS; dependency findings remain | [Week 14 Contribution Audit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/blob/main/docs/Week14/Contribution-Receipt-Audit.md) |
-
+| Week 15 complete core-demo QA | **11/11 PASS by @DevyanaCT** — individual testing; exact runtime SHA not independently verified | [Final Rehearsal Issue #228](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/228) |
 **Evidence boundary:** Historical and supporting-branch results are not substitutes for a full final rehearsal on the chosen presentation revision.
 
 ## Final roles and fallback plan
 
 ### Demo roles
 
-- **Devyana (`DevyanaCT`):** Lead the complete live demonstration: Login → Dashboard → Discover → Search/Filter → Event Details → Empty Search → Restore Listings → Refresh → Logout.
-- **Ujjal (`ujjalpoudel75`):** Support live-demo preparation, core QA review, troubleshooting, and regression checks.
+- **Ujjal:** Application features, QA support, and live-demo troubleshooting.
+- **Devyana:** Live demonstration, UI/UX, testing results, and independent handoff.
 - **Prachi (`prachi2061`):** Confirm deployment details, Firebase integration, approved scope, and final release decision.
 - **Tulasa (`tulseyy8848`):** Manage local backup, build verification, presentation-device support, and fallback.
 
@@ -84,7 +84,9 @@ Use this special report in Week 15. Link it in the team's Week 15 GitHub Issue.
 |---|---|---|---|
 | Confirm final presentation URL and full commit SHA | `prachi2061` / Team 4 | Before full team rehearsal | COMPLETE — December 12 |
 | Confirm approved demo account | `prachi2061` / Team 4 | Before full team rehearsal | COMPLETE |
-| Lead final complete core-demo verification and live demonstration | `DevyanaCT` | Before final team rehearsal | PENDING |
+| Complete individual core-demo verification | `DevyanaCT` | Before final team rehearsal | **COMPLETED — 11/11 PASS; Issue #228** |
+| Verify approved-account login, session refresh, and logout on the presentation device | `DevyanaCT` | Before final demo | **COMPLETE — Login, session refresh, and logout PASS on the actual presentation laptop.** |
+| Complete final UI/theme smoke checks and collect original screenshots of the selected build | `DevyanaCT` | Before final evidence submission | **COMPLETE — Light/Dark Mode switching verified on the presentation laptop. Core-demo screenshots collected; dark-mode evidence provided.** |
 | Support final demo regression review | `ujjalpoudel75` | Before final rehearsal | PENDING |
 | Verify approved-account login, session refresh, logout, and fallback on the presentation device | `DevyanaCT` / `prachi2061` | Before final demo | PENDING |
 | Verify local backup revision, startup, fallback path, and switch-over duration | `tulseyy8848` | Before final team rehearsal | PENDING |
@@ -120,12 +122,22 @@ Use this special report in Week 15. Link it in the team's Week 15 GitHub Issue.
 **Last recorded release-decision checkpoint:** December 9, 2026  
 **Report updated:** December 12, 2026
 
-**Final Status:** PARTIALLY READY.
+**Final Status:** PARTIALLY READY — Individual core-demo QA completed; team-level readiness pending.
 
-**Completed:** Final deployment URL, selected commit SHA, and approved demo account confirmed by Team 4.
+**Completed:**
+- Team-selected deployment URL and commit SHA confirmed.
+- Approved demo account confirmed.
+- DevyanaCT completed 11/11 individual core-demo checks.
+- Event Details, Empty Search, Restore Listings, Session Refresh, and Logout verified.
+- Original application screenshots collected for QA evidence.
+- Previous independent handoff and documentation verification completed within their recorded scopes.
 
-**Assigned:** DevyanaCT will lead the final core-demo verification and live demonstration, supported by Ujjal.
+**Pending:**
+- Complete four-member presentation rehearsal.
+- Presentation laptop, projector, and browser verification.
+- Local backup revision and switch-over timing.
+- Candidate-specific dependency/security risk disposition.
+- Final code ownership confirmations.
+- Actual team APPROVE, CONDITIONAL APPROVE, or HOLD decision in Issue #177.
 
-**Pending:** Complete team rehearsal, presentation-device verification, backup confirmation, security disposition, and final team APPROVE/HOLD decision in Issue #177.
-
-**Final note:** Deployment selection is complete, but unconditional MVP approval has not yet been recorded.
+**Conclusion:** CampusVibes has completed its Week 15 individual core-demo QA with 11/11 PASS by DevyanaCT. Final team rehearsal, backup verification, risk acceptance, and release approval remain pending.
