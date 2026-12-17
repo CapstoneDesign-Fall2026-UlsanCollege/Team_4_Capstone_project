@@ -7,7 +7,7 @@
 **Course:** Capstone Design — Fall 2026  
 **Reporting Period:** Final Project Submission — December 2026  
 **Report Date:** December 17, 2026  
-**Project Status:** FINAL PRESENTATION COMPLETED — Formal Release Sign-Off Pending
+**Project Status:** FINAL PRESENTATION COMPLETED — Formal Release Sign-Off Approved
 
 ---
 
@@ -70,8 +70,6 @@ Students can search for events, apply category filters, view event information, 
 Students can select an event to view additional information, including its description and available location details.
 
 This helps students understand an event before deciding whether to participate.
-
-**Supporting Features**
 
 ### 4.4 Community and Campus Vibe-Feed
 
@@ -417,69 +415,138 @@ CampusVibes represents the combined efforts and learning experiences of all four
 
 ---
 
+
 ## 14. Final Team Sign-Off
 
 **Project:** CampusVibes  
 **Team:** Team 4  
 **Institution:** Ulsan College  
 **Course:** Capstone Design — Fall 2026  
-**Date:** December 17, 2026
+**Date:** December 17, 2026  
+**Status:** APPROVED BY ALL FOUR TEAM MEMBERS
 
 ### 14.1 Final Project Completion
 
-Team 4 completed the development, testing, documentation, and final classroom presentation of CampusVibes.
+Team 4 has completed the CampusVibes project, including application development, testing, bug fixing, documentation, and the final classroom presentation.
 
-All four members contributed through their assigned development, integration, testing, documentation, and presentation responsibilities.
+All four members reviewed and approved their individual contributions and the final project report.
 
-The team practiced before the final presentation, but no separate rehearsal recording was collected.
+The team practiced before the final presentation. The rehearsal was not formally recorded, but the final classroom presentation was completed.
 
-### 14.2 Final Project Status
+### 14.2 Individual Contributions and Approval
 
-| Area | Status |
+#### Prachi — Authentication and Integration
+
+**GitHub:** @prachi2061
+
+**Contributions:**
+- Firebase Authentication and account integration.
+- Backend and provider-service integration.
+- Gemini AI Assistant reliability improvements.
+- UI/UX code review.
+- Deployment and release coordination.
+
+**Verification:** Gemini 3/3 PASS; authentication retest evidence recorded.
+
+**Contribution Status:** COMPLETED  
+**Individual Sign-Off:** APPROVED
+
+#### Ujjal — Core Application QA and Demo Support
+
+**GitHub:** @ujjalpoudel75
+
+**Contributions:**
+- Core application regression testing.
+- Google authentication verification.
+- Dashboard, Discover, search, and filtering tests.
+- Session persistence and logout verification.
+- Final demonstration support.
+
+**Verification:** Week 14 core QA 9/9 PASS.
+
+**Contribution Status:** COMPLETED  
+**Individual Sign-Off:** APPROVED
+
+#### Devyana — UI/UX, QA, Documentation, and Live Demo
+
+**GitHub:** @DevyanaCT
+
+**Contributions:**
+- UI/UX improvements and theme styling.
+- Assistant and Suggest Dark Mode fixes.
+- Firestore automated and manual QA.
+- RSVP and Trip Planner verification.
+- Search and category-filter testing.
+- Setup Guide and QA documentation.
+- Independent cross-team review.
+- Final core-demo verification on the presentation laptop.
+- Final live demonstration.
+
+**Verification:**
+- Firestore QA: 18/18 PASS.
+- RSVP QA: 12/12 PASS.
+- Dark Mode: 8/8 PASS.
+- Final core-demo QA: 11/11 PASS.
+
+**Contribution Status:** COMPLETED  
+**Individual Sign-Off:** APPROVED
+
+#### Tulasa — Build, Deployment, and Security
+
+**GitHub:** @tulseyy8848
+
+**Contributions:**
+- Local development setup.
+- Production build verification.
+- Automated browser smoke testing.
+- Independent authentication testing.
+- Dependency-security review.
+- Separate security-fix branch.
+- Backup and deployment preparation.
+
+**Verification:** Frozen-candidate smoke tests 118 PASS, 0 FAIL.
+
+**Contribution Status:** COMPLETED  
+**Individual Sign-Off:** APPROVED
+
+### 14.3 Final Team Approval Summary
+
+| Team Member | GitHub Username | Contribution Status | Sign-Off |
+|---|---|---|---|
+| Prachi | @prachi2061 | COMPLETED | APPROVED |
+| Ujjal | @ujjalpoudel75 | COMPLETED | APPROVED |
+| Devyana | @DevyanaCT | COMPLETED | APPROVED |
+| Tulasa | @tulseyy8848 | COMPLETED | APPROVED |
+
+**Final Team Sign-Off: 4/4 APPROVED**
+
+### 14.4 Final Project Status
+
+| Activity | Final Status |
 |---|---|
 | Project development | COMPLETED |
-| Individual core-demo QA | COMPLETED — 11/11 PASS |
-| UI/UX testing | COMPLETED within recorded scope |
-| Project documentation | COMPLETED |
+| Individual contributions | COMPLETED |
+| Project testing and QA | COMPLETED within documented scopes |
+| Final documentation | COMPLETED |
 | Final presentation slides | COMPLETED |
-| Presentation rehearsal | CONDUCTED INFORMALLY — Not recorded |
+| Informal rehearsal | CONDUCTED — Not recorded |
 | Final classroom presentation | COMPLETED |
-| Final team release sign-off | PENDING DOCUMENTED CONFIRMATION |
+| Individual team approvals | 4/4 APPROVED |
+| Final project report | APPROVED |
 
-### 14.3 Team Member Sign-Off
+### 14.5 Final Team Declaration
 
-| Team Member | GitHub Username | Main Responsibility | Sign-Off |
-|---|---|---|---|
-| Prachi | @prachi2061 | Authentication, Firebase integration, release coordination | confirmed |
-| Ujjal | @ujjalpoudel75 | Core QA, authentication testing, demonstration support | confirmed |
-| Devyana | @DevyanaCT | UI/UX, automated QA, documentation, live demonstration | confirmed |
-| Tulasa | @tulseyy8848 | Build verification, security review, backup preparation | confirmed |
+We, the four members of Team 4, confirm that we have completed our assigned contributions to CampusVibes.
 
-### 14.4 Final Release Decision
+We have reviewed the final project report and approved the documented responsibilities, testing results, and project outcomes.
 
-- [x] APPROVED — All required release checks completed and accepted.
-- [ ] CONDITIONALLY APPROVED — Remaining limitations explicitly accepted.
-- [ ] HOLD — Outstanding issues prevent release approval.
+Our team successfully completed the final classroom presentation at Ulsan College.
 
-**Final demonstrated deployment URL:** Pending confirmation from the presentation record.
+We acknowledge that the informal rehearsal was not recorded and that the documented testing results apply to their respective tested versions and scopes.
 
-**Verified deployment commit SHA:** Pending confirmation.
-
-**Final classroom presentation:** COMPLETED.
-
-**Final rehearsal:** Conducted informally; no formal recording collected.
-
-**Final team release decision:** Pending documented confirmation.
-
-### 14.5 Final Declaration
-
-CampusVibes was developed and presented as the final Capstone Design project of Team 4 at Ulsan College.
-
-The team completed the recorded development, testing, documentation, and presentation activities.
-
-Formal release approval and individual sign-off remain subject to confirmation by the team members.
-
-**Overall Project Status: FINAL PRESENTATION COMPLETED — FORMAL RELEASE SIGN-OFF PENDING.**
+**Final Project Report:** APPROVED  
+**Final Classroom Presentation:** COMPLETED  
+**Final Team Sign-Off:** APPROVED — 4/4 MEMBERS
 
 ---
 
@@ -488,11 +555,8 @@ Formal release approval and individual sign-off remain subject to confirmation b
 **GitHub Repository:**  
 https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project
 
-**GitHub README Deployment:**  
+**Deployment URL:**  
 https://campusvibe-theta.vercel.app/
-
-**Previously Selected Demo Deployment:**  
-https://campusvibe-fnh5f79me-campus-vibe.vercel.app/
 
 **Final Team Rehearsal and Verification — Issue #228:**  
 https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/228
