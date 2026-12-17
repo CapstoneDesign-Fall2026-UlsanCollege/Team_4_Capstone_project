@@ -10,13 +10,25 @@
     <a href="#verification-status">Verification</a> ·
     <a href="#project-structure">Architecture</a>
   </p>
+  <p>
+    <a href="https://campusvibe-theta.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Open_CampusVibes-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Open the CampusVibes live demo" /></a>
+    <a href="#explore-the-experience"><img src="https://img.shields.io/badge/Explore-Events_%7C_Feed_%7C_Assistant-EC4899?style=for-the-badge&logo=sparkles&logoColor=white" alt="Explore CampusVibes features" /></a>
+    <a href="#quick-start"><img src="https://img.shields.io/badge/Run_Locally-Node.js_24-06B6D4?style=for-the-badge&logo=node.js&logoColor=white" alt="Run CampusVibes locally with Node.js 24" /></a>
+    <a href="#verification-status"><img src="https://img.shields.io/badge/Scope-Verified_Boundaries-F59E0B?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Read CampusVibes verification boundaries" /></a>
+  </p>
 </div>
 
 CampusVibes is a student-focused campus activity platform for finding events, planning what to attend, and staying connected with the people and communities around you. The product brings event discovery, a shared campus feed, messaging, notifications, profiles, and a guided assistant into one approachable experience.
 
 <div align="center">
-  <a href="https://campusvibe-theta.vercel.app/"><strong>Open CampusVibes →</strong></a>
+  <strong>Choose your starting point</strong><br />
+  <a href="https://campusvibe-theta.vercel.app/">🎓 Try the live demo</a> ·
+  <a href="#core-demo-path">🧭 Follow the core journey</a> ·
+  <a href="#quick-start">🛠️ Run it locally</a> ·
+  <a href="#documentation-and-evidence">📚 Read the evidence</a>
 </div>
+
+---
 
 ## Product at a glance
 
