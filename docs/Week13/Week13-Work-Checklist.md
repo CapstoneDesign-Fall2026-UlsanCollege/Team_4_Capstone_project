@@ -1,11 +1,11 @@
+﻿
+# Week 13 Work Checklist â€” Prove the Handoff
 
-# Week 13 Work Checklist — Prove the Handoff
-
-**Class:** Thursday, 2026-11-26  
-**Homework due:** Wednesday, 2026-12-02, by end of day  
-**Team:** Team 4 — CampusVibes  
-**Last updated:** December 2, 2026  
-**Status:** WEEK 13 DOCUMENTATION AND SCOPED QA HANDOFF COMPLETED — Final MVP release approval pending
+**Class:** Thursday, 2026-11-26
+**Homework due:** Wednesday, 2026-12-02, by end of day
+**Team:** Team 4 â€” CampusVibes
+**Last updated:** December 2, 2026
+**Status:** WEEK 13 DOCUMENTATION AND SCOPED QA HANDOFF COMPLETED â€” Final MVP release approval pending
 
 > Keep the final demo promise fixed; improve the written route and let a new reader try it.
 
@@ -39,9 +39,9 @@ The exact November 28 independent review deployment commit remains unrecorded.
 - [AI Use and Code Ownership Audit](./Ai-use-audit-ownership.md)
 - [Week 12 Weekly Report](../Week12/Weekly-Report.md)
 - [Final Demo Roadmap](../Week11/MVP-Freeze-Final-Road%20Map.md)
-- [Firestore QA — Issue #166](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166)
-- [Authentication QA — Issue #167](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/167)
-- [Final Handoff — Issue #177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177)
+- [Firestore QA â€” Issue #166](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166)
+- [Authentication QA â€” Issue #167](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/167)
+- [Final Handoff â€” Issue #177](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/177)
 
 **Meets:** The team can identify the frozen MVP promise and its supporting evidence.
 
@@ -82,7 +82,7 @@ Following independent reviewer feedback, a Team 4 teammate improved the Setup Gu
 - [Setup Guide](./Setup-guide.md)
 - [Architecture Sketch](./Architecture-Sketch.md)
 - [Ownership Audit](./Ai-use-audit-ownership.md)
-- [Independent Handoff — Issue #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211)
+- [Independent Handoff â€” Issue #211](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/211)
 
 **Meets:** A new reader can find the application's purpose and starting point.
 
@@ -114,7 +114,7 @@ Following independent reviewer feedback, a Team 4 teammate improved the Setup Gu
 | Session persistence | Reported PASS | Issue #211 |
 | Logout | Reported PASS | Issue #211 |
 | Event Trip Planner | PASS with limitations | Issue #197 |
-| Firestore automated recovery | 18 PASS, 0 FAIL — local scope | Issue #166 |
+| Firestore automated recovery | 18 PASS, 0 FAIL â€” local scope | Issue #166 |
 | Production Firestore failure verification | Separate acceptance required | Issue #177 |
 | Independent local setup by external reviewer | NOT RUN | Issue #211 |
 | Automated testing by external reviewer | NOT RUN | Issue #211 |
@@ -135,18 +135,18 @@ Following independent reviewer feedback, a Team 4 teammate improved the Setup Gu
 
 ### Independent reviewer information
 
-**Reviewer:** Oli J.N. Taj (`jn-oli`)  
-**Team:** Team 5  
-**Project reviewed:** CampusVibes — Team 4  
-**Date:** November 28, 2026  
-**OS:** Windows 11  
-**Browser:** Google Chrome  
-**Environment:** Live deployment  
+**Reviewer:** Oli J.N. Taj (`jn-oli`)
+**Team:** Team 5
+**Project reviewed:** CampusVibes â€” Team 4
+**Date:** November 28, 2026
+**OS:** Windows 11
+**Browser:** Google Chrome
+**Environment:** Live deployment
 **URL:** https://campusvibe-theta.vercel.app/
 
 ### Handoff route
 
-README → Setup Guide → Live Application → Guest Demo → Event Discovery → Registration → Dashboard → Saved Events → RSVP → Session Persistence → Logout.
+README â†’ Setup Guide â†’ Live Application â†’ Guest Demo â†’ Event Discovery â†’ Registration â†’ Dashboard â†’ Saved Events â†’ RSVP â†’ Session Persistence â†’ Logout.
 
 The reviewer also located the Architecture Sketch, code ownership map, source code areas, testing commands, and backup support contacts.
 
@@ -160,9 +160,9 @@ The reviewer also located the Architecture Sketch, code ownership map, source co
 | Authenticated Student Journey | 10 | 0 |
 | **Total** | **22** | **0** |
 
-**Result:** 22/22 manual PASS — November 28, 2026.
+**Result:** 22/22 manual PASS â€” November 28, 2026.
 
-**Tester:** `jn-oli` — external reviewer.
+**Tester:** `jn-oli` â€” external reviewer.
 
 **Testing boundary:** Live application and documentation only. Local installation, automated test execution, and complete production Firestore security verification were not performed.
 
@@ -191,12 +191,12 @@ The reviewer also located the Architecture Sketch, code ownership map, source co
 
 ### Independent GitHub contribution
 
-**Reviewer:** `jn-oli`  
-**Branch:** `docs/week13-peer-test-jn-oli`  
-**Pull request:** #212  
-**Reviewer:** `DevyanaCT`  
-**Approver / merger:** `prachi2061`  
-**PR scope:** Documentation only  
+**Reviewer:** `jn-oli`
+**Branch:** `docs/week13-peer-test-jn-oli`
+**Pull request:** #212
+**Reviewer:** `DevyanaCT`
+**Approver / merger:** `prachi2061`
+**PR scope:** Documentation only
 **PR status:** MERGED
 
 ### Observed results
@@ -245,16 +245,16 @@ Independent feedback identified improvements concerning:
 
 The Setup Guide was improved by a Team 4 teammate.
 
-### November 30 — Independent documentation retest
+### November 30 â€” Independent documentation retest
 
-**Reviewer:** `jn-oli`  
-**Result:** 8/8 PASS, 0 FAIL  
-**Assistance required:** None  
+**Reviewer:** `jn-oli`
+**Result:** 8/8 PASS, 0 FAIL
+**Assistance required:** None
 **Remaining documentation concerns:** None reported
 
 The corrected instructions were independently retested. This result is separate from the original November 28 manual handoff result of 22/22 PASS.
 
-**Evidence:** [Documentation Retest — Issue #214](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214)
+**Evidence:** [Documentation Retest â€” Issue #214](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214)
 
 ### Risk and fallback review
 
@@ -278,25 +278,25 @@ The corrected instructions were independently retested. This result is separate 
 
 ---
 
-## 7. November 30 — Firestore QA Owner Decision and Handoff
+## 7. November 30 â€” Firestore QA Owner Decision and Handoff
 
-**Tester:** `DevyanaCT`  
-**Decision owner:** `prachi2061`  
-**Status:** LOCAL QA HANDOFF COMPLETE — Final release acceptance pending
+**Tester:** `DevyanaCT`
+**Decision owner:** `prachi2061`
+**Status:** LOCAL QA HANDOFF COMPLETE â€” Final release acceptance pending
 
-- [x] Completed independent local Firestore automation — **18 PASS, 0 FAIL**.
+- [x] Completed independent local Firestore automation â€” **18 PASS, 0 FAIL**.
 - [x] Verified the manual permission-denied error UI.
 - [x] Confirmed the Retry control was visible.
 - [x] Confirmed sample event listings remained accessible.
-- [x] Restored original local Firestore rules — HTTP 200.
+- [x] Restored original local Firestore rules â€” HTTP 200.
 - [x] Observed normal Discover recovery.
 - [x] Verified search and category filtering.
 - [x] Received confirmation of search/filter refresh requirements.
 - [x] Received owner acceptance of automated tests for local QA handoff.
-- [ ] Manual terminal-error callback — NOT RUN.
-- [ ] Actual manual Retry-button activation — NOT RUN.
-- [ ] Production-provider failure acceptance — separate in #177.
-- [ ] Final release approval — pending.
+- [ ] Manual terminal-error callback â€” NOT RUN.
+- [ ] Actual manual Retry-button activation â€” NOT RUN.
+- [ ] Production-provider failure acceptance â€” separate in #177.
+- [ ] Final release approval â€” pending.
 
 ### Confirmed search/filter behavior
 
@@ -314,21 +314,21 @@ Additional duplicate manual testing is not required for that bounded handoff.
 
 ### Evidence
 
-- [Firestore QA — Issue #166](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166)
+- [Firestore QA â€” Issue #166](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166)
 - [November 30 Owner Decision](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166#issuecomment-7268808934)
-- [Firestore Follow-Up — Issue #206](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/206#issuecomment-7268816421)
-- [Automated QA Evidence — 18 PASS](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166#issuecomment-7003471002)
+- [Firestore Follow-Up â€” Issue #206](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/206#issuecomment-7268816421)
+- [Automated QA Evidence â€” 18 PASS](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/166#issuecomment-7003471002)
 
 ---
 
-## 8. December 2 — Independent Cross-Team Review (Team 5)
+## 8. December 2 â€” Independent Cross-Team Review (Team 5)
 
-**Reviewer:** `DevyanaCT` — Team 4  
-**Reviewed Project:** Smart Study Companion — Team 5  
-**Date:** December 2, 2026  
-**Environment:** Windows 11 / Google Chrome  
-**Scope:** Documentation and live application review  
-**Status:** COMPLETED — 18/18 PASS within selected scope
+**Reviewer:** `DevyanaCT` â€” Team 4
+**Reviewed Project:** Smart Study Companion â€” Team 5
+**Date:** December 2, 2026
+**Environment:** Windows 11 / Google Chrome
+**Scope:** Documentation and live application review
+**Status:** COMPLETED â€” 18/18 PASS within selected scope
 
 ### Documentation review
 
@@ -366,10 +366,10 @@ Additional duplicate manual testing is not required for that bounded handoff.
 
 ### Testing boundaries
 
-- [ ] Local setup verification — 6 NOT RUN.
-- [ ] Automated test execution — NOT RUN.
-- [ ] Production Supabase database/RLS verification — NOT RUN.
-- [ ] Exact deployed revision verification — NOT RUN.
+- [ ] Local setup verification â€” 6 NOT RUN.
+- [ ] Automated test execution â€” NOT RUN.
+- [ ] Production Supabase database/RLS verification â€” NOT RUN.
+- [ ] Exact deployed revision verification â€” NOT RUN.
 
 ### Results summary
 
@@ -380,14 +380,14 @@ Additional duplicate manual testing is not required for that bounded handoff.
 | Local setup | 0 | 0 | 6 |
 | **Total** | **18** | **0** | **6** |
 
-**Final result:** PASS — Independent documentation and live application review completed within the selected scope.
+**Final result:** PASS â€” Independent documentation and live application review completed within the selected scope.
 
 **Important:** This review was personally completed by `DevyanaCT`. It is separate from `jn-oli`'s review of CampusVibes.
 
 It does not establish local development readiness, production RLS security, or unconditional approval.
 
 **Evidence:**
-- [Team 5 Independent Review — Issue #118](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/118)
+- [Team 5 Independent Review â€” Issue #118](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/118)
 
 ---
 
@@ -401,15 +401,15 @@ It does not establish local development readiness, production RLS security, or u
 - [x] Peer Test Notes PR #212 was merged.
 - [x] Setup Guide improvements were completed.
 - [x] Setup Guide improvement PR was submitted.
-- [x] Corrected documentation retest completed — 8/8 PASS.
+- [x] Corrected documentation retest completed â€” 8/8 PASS.
 - [x] Firestore local QA handoff accepted November 30.
 - [x] Search/filter refresh requirement confirmed.
-- [x] Independent Team 5 cross-team review completed — 18/18 PASS.
+- [x] Independent Team 5 cross-team review completed â€” 18/18 PASS.
 - [x] Remaining testing limitations documented.
 - [ ] Confirm the Setup Guide improvement PR's merge status from its exact URL.
 - [ ] Confirm all team members' Week 13 contribution entries.
 - [ ] Confirm documentation-fix homework submission evidence before the deadline.
-- [ ] Final whole-MVP approval — separate in Issue #177.
+- [ ] Final whole-MVP approval â€” separate in Issue #177.
 
 ---
 
@@ -422,13 +422,13 @@ It does not establish local development readiness, production RLS security, or u
 | Architecture Sketch | AVAILABLE |
 | AI Use and Code Ownership Audit | AVAILABLE |
 | CampusVibes independent handoff | COMPLETED |
-| Original independent manual review | 22/22 PASS — `jn-oli` |
+| Original independent manual review | 22/22 PASS â€” `jn-oli` |
 | Independent Peer Test Notes | COMPLETED |
 | Peer Test Notes PR #212 | MERGED |
 | Setup Guide improvements | COMPLETED |
-| Setup Guide improvement PR | SUBMITTED — Merge confirmation pending |
-| Corrected documentation retest | 8/8 PASS — `jn-oli` |
-| Firestore local automated QA | 18/18 PASS — Accepted for local handoff |
+| Setup Guide improvement PR | SUBMITTED â€” Merge confirmation pending |
+| Corrected documentation retest | 8/8 PASS â€” `jn-oli` |
+| Firestore local automated QA | 18/18 PASS â€” Accepted for local handoff |
 | Manual Firestore terminal-error and Retry-click tests | NOT RUN |
 | Search/filter refresh requirement | CONFIRMED |
 | RSVP manual QA | 12/12 PASS |
@@ -436,7 +436,7 @@ It does not establish local development readiness, production RLS security, or u
 | Team 5 cross-team review by `DevyanaCT` | 7/7 documentation PASS; 11/11 live PASS |
 | Team 5 local setup checks | 6 NOT RUN |
 | Team 5 automated and production RLS checks | NOT RUN |
-| Final MVP approval | PENDING — Issue #177 |
+| Final MVP approval | PENDING â€” Issue #177 |
 
 ---
 
@@ -456,15 +456,15 @@ These activities support the Week 13 documentation and independent handoff requi
 
 ---
 
-**Team:** Team 4 — CampusVibes  
-**External CampusVibes Reviewer:** `jn-oli` — Team 5  
-**Original Setup Guide Author:** `DevyanaCT`  
-**Original Handoff Date:** November 28, 2026  
-**Documentation Retest Date:** November 30, 2026  
-**Cross-Team Review Date:** December 2, 2026  
-**Last Updated:** December 2, 2026  
-**CampusVibes Handoff:** 22/22 PASS  
-**Corrected Documentation Retest:** 8/8 PASS  
-**Team 5 Independent Review:** 18/18 PASS within selected scope  
-**Firestore QA:** LOCAL HANDOFF ACCEPTED  
-**Final MVP Status:** CONDITIONALLY APPROVED — Final release decision pending in #177
+**Team:** Team 4 â€” CampusVibes
+**External CampusVibes Reviewer:** `jn-oli` â€” Team 5
+**Original Setup Guide Author:** `DevyanaCT`
+**Original Handoff Date:** November 28, 2026
+**Documentation Retest Date:** November 30, 2026
+**Cross-Team Review Date:** December 2, 2026
+**Last Updated:** December 2, 2026
+**CampusVibes Handoff:** 22/22 PASS
+**Corrected Documentation Retest:** 8/8 PASS
+**Team 5 Independent Review:** 18/18 PASS within selected scope
+**Firestore QA:** LOCAL HANDOFF ACCEPTED
+**Final MVP Status:** CONDITIONALLY APPROVED â€” Final release decision pending in #177
